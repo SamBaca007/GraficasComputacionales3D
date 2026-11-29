@@ -7,8 +7,12 @@
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
 <title>GraficasComputacionales3D: GraficasComputacionales3D/ThirdParties/DirectXTK/Src/Geometry.h Source File</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="dynsections.js"></script>
 <script type="text/javascript" src="codefolding.js"></script>
 <script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
 <script type="text/javascript" src="cookie.js"></script>
 <link href="search/search.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="search/searchdata.js"></script>
@@ -40,7 +44,7 @@ document.addEventListener('DOMContentLoaded', codefold.init);
 <script type="application/json" id="doxygen-config">
 {
   "relPath": "",
-  "generateTreeView": false,
+  "generateTreeView": true,
   "searchEngine": true,
   "serverBasedSearch": false,
   "disableIndex": false,
@@ -71,6 +75,21 @@ document.addEventListener('DOMContentLoaded', codefold.init);
     </li>
   </ul>
 </div><!-- main-nav -->
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded',() => { initNavTree('_geometry_8h_source.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
 <!-- window showing the filter options -->
 <div id="MSearchSelectWindow">
 </div>
@@ -89,12 +108,6 @@ document.addEventListener('DOMContentLoaded', codefold.init);
 </div>
 </div>
 
-<div id="nav-path" class="navpath">
-  <ul>
-<li class="navelem"><a href="dir_5a1ebc351386c6a8a02c6bc6c09c13d1.html">GraficasComputacionales3D</a></li><li class="navelem"><a href="dir_34239c5273054c4a43711ed6f5e71911.html">ThirdParties</a></li><li class="navelem"><a href="dir_3ce12abf98c1169433d2fd95295b81f2.html">DirectXTK</a></li><li class="navelem"><a href="dir_13751bc8bae2f6876d40231a73a95b49.html">Src</a></li>  </ul>
-</div>
-</div><!-- top -->
-<div id="doc-content">
 <div class="header">
   <div class="headertitle"><div class="title">Geometry.h</div></div>
 </div><!--header-->
@@ -129,25 +142,29 @@ document.addEventListener('DOMContentLoaded', codefold.init);
 <div class="line"><a id="l00028" name="l00028"></a><span class="lineno">   28</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="namespace_direct_x.html#aed456b18229398e18b20249d21ea498a">ComputeTeapot</a>(<a class="code hl_typedef" href="namespace_direct_x.html#af3432e34bd1a1c00128486cf3d943a4a">VertexCollection</a>&amp; vertices, <a class="code hl_typedef" href="namespace_direct_x.html#ab4ae8730a806f6fb24396a198ae6a635">IndexCollection</a>&amp; indices, <span class="keywordtype">float</span> size, <span class="keywordtype">size_t</span> tessellation, <span class="keywordtype">bool</span> rhcoords);</div>
 <div class="line"><a id="l00029" name="l00029"></a><span class="lineno">   29</span>}</div>
 <div class="ttc" id="a_vertex_types_8h_html"><div class="ttname"><a href="_vertex_types_8h.html">VertexTypes.h</a></div></div>
-<div class="ttc" id="anamespace_direct_x_html"><div class="ttname"><a href="namespace_direct_x.html">DirectX</a></div><div class="ttdef"><b>Definition</b> SoundCommon.h:50</div></div>
-<div class="ttc" id="anamespace_direct_x_html_a03af093ae27bede080af71edf7f90773"><div class="ttname"><a href="namespace_direct_x.html#a03af093ae27bede080af71edf7f90773">DirectX::ComputeCone</a></div><div class="ttdeci">void ComputeCone(VertexCollection &amp;vertices, IndexCollection &amp;indices, float diameter, float height, size_t tessellation, bool rhcoords)</div><div class="ttdef"><b>Definition</b> Geometry.cpp:661</div></div>
-<div class="ttc" id="anamespace_direct_x_html_a243afe763fe8ac1c8d8d68924d5a6f5f"><div class="ttname"><a href="namespace_direct_x.html#a243afe763fe8ac1c8d8d68924d5a6f5f">DirectX::ComputeSphere</a></div><div class="ttdeci">void ComputeSphere(VertexCollection &amp;vertices, IndexCollection &amp;indices, float diameter, size_t tessellation, bool rhcoords, bool invertn)</div><div class="ttdef"><b>Definition</b> Geometry.cpp:147</div></div>
-<div class="ttc" id="anamespace_direct_x_html_a4db09aa201c9018061b4e16ee21dd30a"><div class="ttname"><a href="namespace_direct_x.html#a4db09aa201c9018061b4e16ee21dd30a">DirectX::ComputeCylinder</a></div><div class="ttdeci">void ComputeCylinder(VertexCollection &amp;vertices, IndexCollection &amp;indices, float height, float diameter, size_t tessellation, bool rhcoords)</div><div class="ttdef"><b>Definition</b> Geometry.cpp:612</div></div>
-<div class="ttc" id="anamespace_direct_x_html_a53ff47a84699de2eea1d5e1700787f05"><div class="ttname"><a href="namespace_direct_x.html#a53ff47a84699de2eea1d5e1700787f05">DirectX::ComputeTetrahedron</a></div><div class="ttdeci">void ComputeTetrahedron(VertexCollection &amp;vertices, IndexCollection &amp;indices, float size, bool rhcoords)</div><div class="ttdef"><b>Definition</b> Geometry.cpp:779</div></div>
-<div class="ttc" id="anamespace_direct_x_html_a5e52bff45dcd372c5cd5829879dcfa78"><div class="ttname"><a href="namespace_direct_x.html#a5e52bff45dcd372c5cd5829879dcfa78">DirectX::ComputeGeoSphere</a></div><div class="ttdeci">void ComputeGeoSphere(VertexCollection &amp;vertices, IndexCollection &amp;indices, float diameter, size_t tessellation, bool rhcoords)</div><div class="ttdef"><b>Definition</b> Geometry.cpp:222</div></div>
-<div class="ttc" id="anamespace_direct_x_html_a6885650f06f472cd3e45668fd3491a5c"><div class="ttname"><a href="namespace_direct_x.html#a6885650f06f472cd3e45668fd3491a5c">DirectX::ComputeDodecahedron</a></div><div class="ttdeci">void ComputeDodecahedron(VertexCollection &amp;vertices, IndexCollection &amp;indices, float size, bool rhcoords)</div><div class="ttdef"><b>Definition</b> Geometry.cpp:905</div></div>
-<div class="ttc" id="anamespace_direct_x_html_a966a3303e3095a09b0f0bd7f112e2430"><div class="ttname"><a href="namespace_direct_x.html#a966a3303e3095a09b0f0bd7f112e2430">DirectX::ComputeBox</a></div><div class="ttdeci">void ComputeBox(VertexCollection &amp;vertices, IndexCollection &amp;indices, const XMFLOAT3 &amp;size, bool rhcoords, bool invertn)</div><div class="ttdef"><b>Definition</b> Geometry.cpp:71</div></div>
-<div class="ttc" id="anamespace_direct_x_html_a9bf47fc3bacb9ae4dfb01be680799795"><div class="ttname"><a href="namespace_direct_x.html#a9bf47fc3bacb9ae4dfb01be680799795">DirectX::ComputeTorus</a></div><div class="ttdeci">void ComputeTorus(VertexCollection &amp;vertices, IndexCollection &amp;indices, float diameter, float thickness, size_t tessellation, bool rhcoords)</div><div class="ttdef"><b>Definition</b> Geometry.cpp:715</div></div>
-<div class="ttc" id="anamespace_direct_x_html_ab4ae8730a806f6fb24396a198ae6a635"><div class="ttname"><a href="namespace_direct_x.html#ab4ae8730a806f6fb24396a198ae6a635">DirectX::IndexCollection</a></div><div class="ttdeci">std::vector&lt; uint16_t &gt; IndexCollection</div><div class="ttdef"><b>Definition</b> Geometry.h:16</div></div>
-<div class="ttc" id="anamespace_direct_x_html_acbb07af59eb98b6a849a8bf14bbcb322"><div class="ttname"><a href="namespace_direct_x.html#acbb07af59eb98b6a849a8bf14bbcb322">DirectX::ComputeIcosahedron</a></div><div class="ttdeci">void ComputeIcosahedron(VertexCollection &amp;vertices, IndexCollection &amp;indices, float size, bool rhcoords)</div><div class="ttdef"><b>Definition</b> Geometry.cpp:1036</div></div>
-<div class="ttc" id="anamespace_direct_x_html_aed456b18229398e18b20249d21ea498a"><div class="ttname"><a href="namespace_direct_x.html#aed456b18229398e18b20249d21ea498a">DirectX::ComputeTeapot</a></div><div class="ttdeci">void ComputeTeapot(VertexCollection &amp;vertices, IndexCollection &amp;indices, float size, size_t tessellation, bool rhcoords)</div><div class="ttdef"><b>Definition</b> Geometry.cpp:1157</div></div>
-<div class="ttc" id="anamespace_direct_x_html_af285ffae58340b9f118bf85cffce2582"><div class="ttname"><a href="namespace_direct_x.html#af285ffae58340b9f118bf85cffce2582">DirectX::ComputeOctahedron</a></div><div class="ttdeci">void ComputeOctahedron(VertexCollection &amp;vertices, IndexCollection &amp;indices, float size, bool rhcoords)</div><div class="ttdef"><b>Definition</b> Geometry.cpp:839</div></div>
-<div class="ttc" id="anamespace_direct_x_html_af3432e34bd1a1c00128486cf3d943a4a"><div class="ttname"><a href="namespace_direct_x.html#af3432e34bd1a1c00128486cf3d943a4a">DirectX::VertexCollection</a></div><div class="ttdeci">std::vector&lt; DirectX::VertexPositionNormalTexture &gt; VertexCollection</div><div class="ttdef"><b>Definition</b> Geometry.h:15</div></div>
+<div class="ttc" id="anamespace_direct_x_html"><div class="ttname"><a href="namespace_direct_x.html">DirectX</a></div><div class="ttdef"><b>Definition</b> <a href="_sound_common_8h_source.html#l00049">SoundCommon.h:50</a></div></div>
+<div class="ttc" id="anamespace_direct_x_html_a03af093ae27bede080af71edf7f90773"><div class="ttname"><a href="namespace_direct_x.html#a03af093ae27bede080af71edf7f90773">DirectX::ComputeCone</a></div><div class="ttdeci">void ComputeCone(VertexCollection &amp;vertices, IndexCollection &amp;indices, float diameter, float height, size_t tessellation, bool rhcoords)</div><div class="ttdef"><b>Definition</b> <a href="_geometry_8cpp_source.html#l00661">Geometry.cpp:661</a></div></div>
+<div class="ttc" id="anamespace_direct_x_html_a243afe763fe8ac1c8d8d68924d5a6f5f"><div class="ttname"><a href="namespace_direct_x.html#a243afe763fe8ac1c8d8d68924d5a6f5f">DirectX::ComputeSphere</a></div><div class="ttdeci">void ComputeSphere(VertexCollection &amp;vertices, IndexCollection &amp;indices, float diameter, size_t tessellation, bool rhcoords, bool invertn)</div><div class="ttdef"><b>Definition</b> <a href="_geometry_8cpp_source.html#l00147">Geometry.cpp:147</a></div></div>
+<div class="ttc" id="anamespace_direct_x_html_a4db09aa201c9018061b4e16ee21dd30a"><div class="ttname"><a href="namespace_direct_x.html#a4db09aa201c9018061b4e16ee21dd30a">DirectX::ComputeCylinder</a></div><div class="ttdeci">void ComputeCylinder(VertexCollection &amp;vertices, IndexCollection &amp;indices, float height, float diameter, size_t tessellation, bool rhcoords)</div><div class="ttdef"><b>Definition</b> <a href="_geometry_8cpp_source.html#l00612">Geometry.cpp:612</a></div></div>
+<div class="ttc" id="anamespace_direct_x_html_a53ff47a84699de2eea1d5e1700787f05"><div class="ttname"><a href="namespace_direct_x.html#a53ff47a84699de2eea1d5e1700787f05">DirectX::ComputeTetrahedron</a></div><div class="ttdeci">void ComputeTetrahedron(VertexCollection &amp;vertices, IndexCollection &amp;indices, float size, bool rhcoords)</div><div class="ttdef"><b>Definition</b> <a href="_geometry_8cpp_source.html#l00779">Geometry.cpp:779</a></div></div>
+<div class="ttc" id="anamespace_direct_x_html_a5e52bff45dcd372c5cd5829879dcfa78"><div class="ttname"><a href="namespace_direct_x.html#a5e52bff45dcd372c5cd5829879dcfa78">DirectX::ComputeGeoSphere</a></div><div class="ttdeci">void ComputeGeoSphere(VertexCollection &amp;vertices, IndexCollection &amp;indices, float diameter, size_t tessellation, bool rhcoords)</div><div class="ttdef"><b>Definition</b> <a href="_geometry_8cpp_source.html#l00222">Geometry.cpp:222</a></div></div>
+<div class="ttc" id="anamespace_direct_x_html_a6885650f06f472cd3e45668fd3491a5c"><div class="ttname"><a href="namespace_direct_x.html#a6885650f06f472cd3e45668fd3491a5c">DirectX::ComputeDodecahedron</a></div><div class="ttdeci">void ComputeDodecahedron(VertexCollection &amp;vertices, IndexCollection &amp;indices, float size, bool rhcoords)</div><div class="ttdef"><b>Definition</b> <a href="_geometry_8cpp_source.html#l00905">Geometry.cpp:905</a></div></div>
+<div class="ttc" id="anamespace_direct_x_html_a966a3303e3095a09b0f0bd7f112e2430"><div class="ttname"><a href="namespace_direct_x.html#a966a3303e3095a09b0f0bd7f112e2430">DirectX::ComputeBox</a></div><div class="ttdeci">void ComputeBox(VertexCollection &amp;vertices, IndexCollection &amp;indices, const XMFLOAT3 &amp;size, bool rhcoords, bool invertn)</div><div class="ttdef"><b>Definition</b> <a href="_geometry_8cpp_source.html#l00071">Geometry.cpp:71</a></div></div>
+<div class="ttc" id="anamespace_direct_x_html_a9bf47fc3bacb9ae4dfb01be680799795"><div class="ttname"><a href="namespace_direct_x.html#a9bf47fc3bacb9ae4dfb01be680799795">DirectX::ComputeTorus</a></div><div class="ttdeci">void ComputeTorus(VertexCollection &amp;vertices, IndexCollection &amp;indices, float diameter, float thickness, size_t tessellation, bool rhcoords)</div><div class="ttdef"><b>Definition</b> <a href="_geometry_8cpp_source.html#l00715">Geometry.cpp:715</a></div></div>
+<div class="ttc" id="anamespace_direct_x_html_ab4ae8730a806f6fb24396a198ae6a635"><div class="ttname"><a href="namespace_direct_x.html#ab4ae8730a806f6fb24396a198ae6a635">DirectX::IndexCollection</a></div><div class="ttdeci">std::vector&lt; uint16_t &gt; IndexCollection</div><div class="ttdef"><b>Definition</b> <a href="#l00016">Geometry.h:16</a></div></div>
+<div class="ttc" id="anamespace_direct_x_html_acbb07af59eb98b6a849a8bf14bbcb322"><div class="ttname"><a href="namespace_direct_x.html#acbb07af59eb98b6a849a8bf14bbcb322">DirectX::ComputeIcosahedron</a></div><div class="ttdeci">void ComputeIcosahedron(VertexCollection &amp;vertices, IndexCollection &amp;indices, float size, bool rhcoords)</div><div class="ttdef"><b>Definition</b> <a href="_geometry_8cpp_source.html#l01036">Geometry.cpp:1036</a></div></div>
+<div class="ttc" id="anamespace_direct_x_html_aed456b18229398e18b20249d21ea498a"><div class="ttname"><a href="namespace_direct_x.html#aed456b18229398e18b20249d21ea498a">DirectX::ComputeTeapot</a></div><div class="ttdeci">void ComputeTeapot(VertexCollection &amp;vertices, IndexCollection &amp;indices, float size, size_t tessellation, bool rhcoords)</div><div class="ttdef"><b>Definition</b> <a href="_geometry_8cpp_source.html#l01157">Geometry.cpp:1157</a></div></div>
+<div class="ttc" id="anamespace_direct_x_html_af285ffae58340b9f118bf85cffce2582"><div class="ttname"><a href="namespace_direct_x.html#af285ffae58340b9f118bf85cffce2582">DirectX::ComputeOctahedron</a></div><div class="ttdeci">void ComputeOctahedron(VertexCollection &amp;vertices, IndexCollection &amp;indices, float size, bool rhcoords)</div><div class="ttdef"><b>Definition</b> <a href="_geometry_8cpp_source.html#l00839">Geometry.cpp:839</a></div></div>
+<div class="ttc" id="anamespace_direct_x_html_af3432e34bd1a1c00128486cf3d943a4a"><div class="ttname"><a href="namespace_direct_x.html#af3432e34bd1a1c00128486cf3d943a4a">DirectX::VertexCollection</a></div><div class="ttdeci">std::vector&lt; DirectX::VertexPositionNormalTexture &gt; VertexCollection</div><div class="ttdef"><b>Definition</b> <a href="#l00015">Geometry.h:15</a></div></div>
 </div><!-- fragment --></div><!-- contents -->
-<!-- start footer part -->
-<hr class="footer"/><address class="footer"><small>
-Generated by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.18.0
-</small></address>
 </div><!-- doc-content -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="dir_5a1ebc351386c6a8a02c6bc6c09c13d1.html">GraficasComputacionales3D</a></li><li class="navelem"><a href="dir_34239c5273054c4a43711ed6f5e71911.html">ThirdParties</a></li><li class="navelem"><a href="dir_3ce12abf98c1169433d2fd95295b81f2.html">DirectXTK</a></li><li class="navelem"><a href="dir_13751bc8bae2f6876d40231a73a95b49.html">Src</a></li><li class="navelem"><a href="_geometry_8h.html">Geometry.h</a></li>
+    <li class="footer">Generated by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.18.0 </li>
+  </ul>
+</div>
 </body>
 </html>

@@ -7,8 +7,12 @@
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
 <title>GraficasComputacionales3D: Class Members - Functions</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="dynsections.js"></script>
 <script type="text/javascript" src="codefolding.js"></script>
 <script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
 <script type="text/javascript" src="cookie.js"></script>
 <link href="search/search.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="search/searchdata.js"></script>
@@ -40,7 +44,7 @@ document.addEventListener('DOMContentLoaded', codefold.init);
 <script type="application/json" id="doxygen-config">
 {
   "relPath": "",
-  "generateTreeView": false,
+  "generateTreeView": true,
   "searchEngine": true,
   "serverBasedSearch": false,
   "disableIndex": false,
@@ -72,6 +76,19 @@ document.addEventListener('DOMContentLoaded', codefold.init);
   </ul>
 </div><!-- main-nav -->
 </div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded',() => { initNavTree('functions_func_g.html','',''); });
+</script>
+<div id="container">
 <div id="doc-content">
 <!-- window showing the filter options -->
 <div id="MSearchSelectWindow">
@@ -117,6 +134,7 @@ document.addEventListener('DOMContentLoaded', codefold.init);
 <li>GetDefaultCharacter()&#160;:&#160;<a class="el" href="class_direct_x_1_1_d_x11_1_1_sprite_font.html#a4e933d836b7a5c3593eac85b86d3f3f8">DirectX::DX11::SpriteFont</a></li>
 <li>GetDefaultNormalTexture()&#160;:&#160;<a class="el" href="class_direct_x_1_1_effect_base.html#a3e3fb0e8774acf4fd54cebb8982e71e5">DirectX::EffectBase&lt; Traits &gt;</a>, <a class="el" href="class_direct_x_1_1_effect_device_resources.html#a9f1a9d747d7f7663b7dddec818273f26">DirectX::EffectDeviceResources</a></li>
 <li>GetDefaultTexture()&#160;:&#160;<a class="el" href="class_direct_x_1_1_effect_base.html#a4a4b49105ab68a5a0e5552a6f3414215">DirectX::EffectBase&lt; Traits &gt;</a>, <a class="el" href="class_direct_x_1_1_effect_device_resources.html#a183a9e3bf9d3e8ae36777e697ff57853">DirectX::EffectDeviceResources</a></li>
+<li>getDepthStencilView()&#160;:&#160;<a class="el" href="class_depth_stencil_view.html#a534843a28d720867dcfff93bf5792ba6">DepthStencilView</a></li>
 <li>GetDevice()&#160;:&#160;<a class="el" href="class_direct_x_1_1_d_x11_1_1_d_g_s_l_effect_factory.html#a49fd9cbbd8b4e8d76e9481622cffdf07">DirectX::DX11::DGSLEffectFactory</a>, <a class="el" href="class_direct_x_1_1_d_x11_1_1_effect_factory.html#a654e2c69861e17daf4b49a0c6bee18d5">DirectX::DX11::EffectFactory</a>, <a class="el" href="class_direct_x_1_1_d_x11_1_1_n_p_r_effect_factory.html#a540453ed76c965a86a1142ee986e01ef">DirectX::DX11::NPREffectFactory</a>, <a class="el" href="class_direct_x_1_1_d_x11_1_1_p_b_r_effect_factory.html#a9250e0a5468c12ec889a08d964f11703">DirectX::DX11::PBREffectFactory</a></li>
 <li>getDevice()&#160;:&#160;<a class="el" href="class_device.html#a5a8f488c1070f5a8b7274872b0526d22">Device</a></li>
 <li>getDeviceAdress()&#160;:&#160;<a class="el" href="class_device.html#a8a579d6d75bf68790192bf3d7a393099">Device</a></li>
@@ -125,6 +143,7 @@ document.addEventListener('DOMContentLoaded', codefold.init);
 <li>GetDeviceFeatureLevel()&#160;:&#160;<a class="el" href="class_direct_x_1_1_effect_base.html#a7dd14880766ef272c78a9a3e052a731c">DirectX::EffectBase&lt; Traits &gt;</a>, <a class="el" href="class_direct_x_1_1_effect_device_resources.html#acdad338474610006d802344a9295eb53">DirectX::EffectDeviceResources</a></li>
 <li>GetFormat()&#160;:&#160;<a class="el" href="class_direct_x_1_1_dynamic_sound_effect_instance.html#a852170003fb3beee0a5c659502dc2c4c">DirectX::DynamicSoundEffectInstance</a>, <a class="el" href="class_dynamic_sound_effect_instance_1_1_impl.html#a83c9d1694abdae81750383165f5de543">DirectX::DynamicSoundEffectInstance::Impl</a>, <a class="el" href="class_direct_x_1_1_sound_effect.html#a38cf9c28f4cb87ae5567875b823f00dc">DirectX::SoundEffect</a>, <a class="el" href="class_direct_x_1_1_wave_bank.html#ad79fd9e7c7e09b13553c513a180210df">DirectX::WaveBank</a>, <a class="el" href="class_direct_x_1_1_wave_bank_reader.html#a50ed0b658fddf6af82f9fc74e96c5b7a">DirectX::WaveBankReader</a>, <a class="el" href="class_wave_bank_reader_1_1_impl.html#a97c95839347c8e53ee541021d718b967">DirectX::WaveBankReader::Impl</a></li>
 <li>GetHandle()&#160;:&#160;<a class="el" href="class_window.html#a1488783acfb9d0b126186c00a3b32f5e">Window</a></li>
+<li>getInputLayout()&#160;:&#160;<a class="el" href="class_input_layout.html#a31d9546d970a22157f7a726cf8e91eb5">InputLayout</a></li>
 <li>GetInterface()&#160;:&#160;<a class="el" href="class_direct_x_1_1_audio_engine.html#abfa4d7653ba348c5fc12c99eec4cfea4">DirectX::AudioEngine</a></li>
 <li>GetLastState()&#160;:&#160;<a class="el" href="class_direct_x_1_1_game_pad_1_1_button_state_tracker.html#a130c30785eddd181736aae1c9eb39f0d">DirectX::GamePad::ButtonStateTracker</a>, <a class="el" href="class_direct_x_1_1_keyboard_1_1_keyboard_state_tracker.html#a785c4a46072cd7ba33e356f867c0c653">DirectX::Keyboard::KeyboardStateTracker</a>, <a class="el" href="class_direct_x_1_1_mouse_1_1_button_state_tracker.html#aa2b568b323cd540d534c5946ebca06dd">DirectX::Mouse::ButtonStateTracker</a></li>
 <li>GetLineSpacing()&#160;:&#160;<a class="el" href="class_direct_x_1_1_d_x11_1_1_sprite_font.html#ad6e5a9b386fe609addffcca5f0803881">DirectX::DX11::SpriteFont</a></li>
@@ -136,7 +155,9 @@ document.addEventListener('DOMContentLoaded', codefold.init);
 <li>GetOutputSampleRate()&#160;:&#160;<a class="el" href="class_direct_x_1_1_audio_engine.html#a1432d7ab96bb4a7ed803b5d9066ca592">DirectX::AudioEngine</a></li>
 <li>GetPendingBufferCount()&#160;:&#160;<a class="el" href="class_direct_x_1_1_dynamic_sound_effect_instance.html#ab8e3b9ab1548c894bf314df20e2faf15">DirectX::DynamicSoundEffectInstance</a>, <a class="el" href="class_direct_x_1_1_sound_effect_instance_base.html#a120c79d8616ba1cdded6d8a62b126678">DirectX::SoundEffectInstanceBase</a></li>
 <li>GetPrivateData()&#160;:&#160;<a class="el" href="class_direct_x_1_1_wave_bank.html#ababdc921e8f1068da16f73a009c85aac">DirectX::WaveBank</a></li>
+<li>getRasterizerState()&#160;:&#160;<a class="el" href="class_rasterizer_state.html#a6e1fcf954a8ff6413d4932b192b67610">RasterizerState</a></li>
 <li>GetRendererDetails()&#160;:&#160;<a class="el" href="class_direct_x_1_1_audio_engine.html#acb8d425f9d00c32de882b4b9ccb89946">DirectX::AudioEngine</a></li>
+<li>getRenderTargetView()&#160;:&#160;<a class="el" href="class_render_target_view.html#ad633d9c26f6ac4b44918dd4a3a69c8f8">RenderTargetView</a></li>
 <li>GetReverbVoice()&#160;:&#160;<a class="el" href="class_direct_x_1_1_audio_engine.html#a297fa5fe8499f3187a8bf1d958969b49">DirectX::AudioEngine</a></li>
 <li>GetRotation()&#160;:&#160;<a class="el" href="class_direct_x_1_1_d_x11_1_1_sprite_batch.html#a3e4c7df1353ae557eb3b93d478c135cd">DirectX::DX11::SpriteBatch</a></li>
 <li>GetSampleDuration()&#160;:&#160;<a class="el" href="class_direct_x_1_1_dynamic_sound_effect_instance.html#aa9ae53d9c35abc8274c1f356d589bf08">DirectX::DynamicSoundEffectInstance</a>, <a class="el" href="class_direct_x_1_1_sound_effect.html#a57e5365f25c8f631a8b4476e04c2c1fa">DirectX::SoundEffect</a>, <a class="el" href="class_direct_x_1_1_wave_bank.html#aaed856ce698c1b7480be7ea7dfa182dd">DirectX::WaveBank</a></li>
@@ -158,10 +179,13 @@ document.addEventListener('DOMContentLoaded', codefold.init);
 <li>GraphicsMemory()&#160;:&#160;<a class="el" href="class_direct_x_1_1_d_x11_1_1_graphics_memory.html#abdd1f4c9180a53163a79532adf4d502d">DirectX::DX11::GraphicsMemory</a></li>
 </ul>
 </div><!-- contents -->
-<!-- start footer part -->
-<hr class="footer"/><address class="footer"><small>
-Generated by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.18.0
-</small></address>
 </div><!-- doc-content -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="footer">Generated by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.18.0 </li>
+  </ul>
+</div>
 </body>
 </html>

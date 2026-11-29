@@ -7,8 +7,12 @@
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
 <title>GraficasComputacionales3D: GraficasComputacionales3D/ThirdParties/DirectXTK/Inc/SpriteBatch.h Source File</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="dynsections.js"></script>
 <script type="text/javascript" src="codefolding.js"></script>
 <script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
 <script type="text/javascript" src="cookie.js"></script>
 <link href="search/search.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="search/searchdata.js"></script>
@@ -40,7 +44,7 @@ document.addEventListener('DOMContentLoaded', codefold.init);
 <script type="application/json" id="doxygen-config">
 {
   "relPath": "",
-  "generateTreeView": false,
+  "generateTreeView": true,
   "searchEngine": true,
   "serverBasedSearch": false,
   "disableIndex": false,
@@ -71,6 +75,21 @@ document.addEventListener('DOMContentLoaded', codefold.init);
     </li>
   </ul>
 </div><!-- main-nav -->
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded',() => { initNavTree('_sprite_batch_8h_source.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
 <!-- window showing the filter options -->
 <div id="MSearchSelectWindow">
 </div>
@@ -89,12 +108,6 @@ document.addEventListener('DOMContentLoaded', codefold.init);
 </div>
 </div>
 
-<div id="nav-path" class="navpath">
-  <ul>
-<li class="navelem"><a href="dir_5a1ebc351386c6a8a02c6bc6c09c13d1.html">GraficasComputacionales3D</a></li><li class="navelem"><a href="dir_34239c5273054c4a43711ed6f5e71911.html">ThirdParties</a></li><li class="navelem"><a href="dir_3ce12abf98c1169433d2fd95295b81f2.html">DirectXTK</a></li><li class="navelem"><a href="dir_adfcde92c91ca93d737d962f24d58e1e.html">Inc</a></li>  </ul>
-</div>
-</div><!-- top -->
-<div id="doc-content">
 <div class="header">
   <div class="headertitle"><div class="title">SpriteBatch.h</div></div>
 </div><!--header-->
@@ -256,34 +269,38 @@ document.addEventListener('DOMContentLoaded', codefold.init);
 </div>
 <div class="line"><a id="l00150" name="l00150"></a><span class="lineno">  150</span>    }</div>
 <div class="line"><a id="l00151" name="l00151"></a><span class="lineno">  151</span>}</div>
-<div class="ttc" id="a_sound_common_8h_html_ad40e6cf0b6fc56ca63e1e1d41a96ef74"><div class="ttname"><a href="_sound_common_8h.html#ad40e6cf0b6fc56ca63e1e1d41a96ef74">DIRECTX_TOOLKIT_API</a></div><div class="ttdeci">#define DIRECTX_TOOLKIT_API</div><div class="ttdef"><b>Definition</b> SoundCommon.h:44</div></div>
-<div class="ttc" id="aclass_direct_x_1_1_d_x11_1_1_sprite_batch_html_a05a11d2b38758558c761b588deb0661a"><div class="ttname"><a href="class_direct_x_1_1_d_x11_1_1_sprite_batch.html#a05a11d2b38758558c761b588deb0661a">DirectX::DX11::SpriteBatch::Begin</a></div><div class="ttdeci">DIRECTX_TOOLKIT_API void XM_CALLCONV Begin(SpriteSortMode sortMode=SpriteSortMode_Deferred, _In_opt_ ID3D11BlendState *blendState=nullptr, _In_opt_ ID3D11SamplerState *samplerState=nullptr, _In_opt_ ID3D11DepthStencilState *depthStencilState=nullptr, _In_opt_ ID3D11RasterizerState *rasterizerState=nullptr, _In_ std::function&lt; void __cdecl()&gt; setCustomShaders=nullptr, FXMMATRIX transformMatrix=MatrixIdentity)</div><div class="ttdef"><b>Definition</b> SpriteBatch.cpp:1046</div></div>
-<div class="ttc" id="aclass_direct_x_1_1_d_x11_1_1_sprite_batch_html_a3e4c7df1353ae557eb3b93d478c135cd"><div class="ttname"><a href="class_direct_x_1_1_d_x11_1_1_sprite_batch.html#a3e4c7df1353ae557eb3b93d478c135cd">DirectX::DX11::SpriteBatch::GetRotation</a></div><div class="ttdeci">DIRECTX_TOOLKIT_API DXGI_MODE_ROTATION __cdecl GetRotation() const noexcept</div><div class="ttdef"><b>Definition</b> SpriteBatch.cpp:1195</div></div>
-<div class="ttc" id="aclass_direct_x_1_1_d_x11_1_1_sprite_batch_html_a45bb19a157a5273c55782b6711029974"><div class="ttname"><a href="class_direct_x_1_1_d_x11_1_1_sprite_batch.html#a45bb19a157a5273c55782b6711029974">DirectX::DX11::SpriteBatch::End</a></div><div class="ttdeci">DIRECTX_TOOLKIT_API void __cdecl End()</div><div class="ttdef"><b>Definition</b> SpriteBatch.cpp:1058</div></div>
-<div class="ttc" id="aclass_direct_x_1_1_d_x11_1_1_sprite_batch_html_a478ba1af8ec3e3721ada37f4dbb1b965"><div class="ttname"><a href="class_direct_x_1_1_d_x11_1_1_sprite_batch.html#a478ba1af8ec3e3721ada37f4dbb1b965">DirectX::DX11::SpriteBatch::SpriteBatch</a></div><div class="ttdeci">DIRECTX_TOOLKIT_API SpriteBatch(_In_ ID3D11DeviceContext *deviceContext)</div><div class="ttdef"><b>Definition</b> SpriteBatch.cpp:1035</div></div>
+<div class="ttc" id="a_sound_common_8h_html_ad40e6cf0b6fc56ca63e1e1d41a96ef74"><div class="ttname"><a href="_sound_common_8h.html#ad40e6cf0b6fc56ca63e1e1d41a96ef74">DIRECTX_TOOLKIT_API</a></div><div class="ttdeci">#define DIRECTX_TOOLKIT_API</div><div class="ttdef"><b>Definition</b> <a href="_sound_common_8h_source.html#l00044">SoundCommon.h:44</a></div></div>
+<div class="ttc" id="aclass_direct_x_1_1_d_x11_1_1_sprite_batch_html_a05a11d2b38758558c761b588deb0661a"><div class="ttname"><a href="class_direct_x_1_1_d_x11_1_1_sprite_batch.html#a05a11d2b38758558c761b588deb0661a">DirectX::DX11::SpriteBatch::Begin</a></div><div class="ttdeci">DIRECTX_TOOLKIT_API void XM_CALLCONV Begin(SpriteSortMode sortMode=SpriteSortMode_Deferred, _In_opt_ ID3D11BlendState *blendState=nullptr, _In_opt_ ID3D11SamplerState *samplerState=nullptr, _In_opt_ ID3D11DepthStencilState *depthStencilState=nullptr, _In_opt_ ID3D11RasterizerState *rasterizerState=nullptr, _In_ std::function&lt; void __cdecl()&gt; setCustomShaders=nullptr, FXMMATRIX transformMatrix=MatrixIdentity)</div><div class="ttdef"><b>Definition</b> <a href="_sprite_batch_8cpp_source.html#l01046">SpriteBatch.cpp:1046</a></div></div>
+<div class="ttc" id="aclass_direct_x_1_1_d_x11_1_1_sprite_batch_html_a3e4c7df1353ae557eb3b93d478c135cd"><div class="ttname"><a href="class_direct_x_1_1_d_x11_1_1_sprite_batch.html#a3e4c7df1353ae557eb3b93d478c135cd">DirectX::DX11::SpriteBatch::GetRotation</a></div><div class="ttdeci">DIRECTX_TOOLKIT_API DXGI_MODE_ROTATION __cdecl GetRotation() const noexcept</div><div class="ttdef"><b>Definition</b> <a href="_sprite_batch_8cpp_source.html#l01195">SpriteBatch.cpp:1195</a></div></div>
+<div class="ttc" id="aclass_direct_x_1_1_d_x11_1_1_sprite_batch_html_a45bb19a157a5273c55782b6711029974"><div class="ttname"><a href="class_direct_x_1_1_d_x11_1_1_sprite_batch.html#a45bb19a157a5273c55782b6711029974">DirectX::DX11::SpriteBatch::End</a></div><div class="ttdeci">DIRECTX_TOOLKIT_API void __cdecl End()</div><div class="ttdef"><b>Definition</b> <a href="_sprite_batch_8cpp_source.html#l01058">SpriteBatch.cpp:1058</a></div></div>
+<div class="ttc" id="aclass_direct_x_1_1_d_x11_1_1_sprite_batch_html_a478ba1af8ec3e3721ada37f4dbb1b965"><div class="ttname"><a href="class_direct_x_1_1_d_x11_1_1_sprite_batch.html#a478ba1af8ec3e3721ada37f4dbb1b965">DirectX::DX11::SpriteBatch::SpriteBatch</a></div><div class="ttdeci">DIRECTX_TOOLKIT_API SpriteBatch(_In_ ID3D11DeviceContext *deviceContext)</div><div class="ttdef"><b>Definition</b> <a href="_sprite_batch_8cpp_source.html#l01035">SpriteBatch.cpp:1035</a></div></div>
 <div class="ttc" id="aclass_direct_x_1_1_d_x11_1_1_sprite_batch_html_a747b73b87b330d8481f34bbe4a932ce2"><div class="ttname"><a href="class_direct_x_1_1_d_x11_1_1_sprite_batch.html#a747b73b87b330d8481f34bbe4a932ce2">DirectX::DX11::SpriteBatch::SpriteBatch</a></div><div class="ttdeci">DIRECTX_TOOLKIT_API SpriteBatch(SpriteBatch &amp;&amp;) noexcept</div></div>
-<div class="ttc" id="aclass_direct_x_1_1_d_x11_1_1_sprite_batch_html_ab3dd0d175bcdfc13edfb08067cd0c970"><div class="ttname"><a href="class_direct_x_1_1_d_x11_1_1_sprite_batch.html#ab3dd0d175bcdfc13edfb08067cd0c970">DirectX::DX11::SpriteBatch::SetRotation</a></div><div class="ttdeci">DIRECTX_TOOLKIT_API void __cdecl SetRotation(DXGI_MODE_ROTATION mode)</div><div class="ttdef"><b>Definition</b> SpriteBatch.cpp:1189</div></div>
-<div class="ttc" id="aclass_direct_x_1_1_d_x11_1_1_sprite_batch_html_ab6060f9f3829bfd9353ba70ef2a0430e"><div class="ttname"><a href="class_direct_x_1_1_d_x11_1_1_sprite_batch.html#ab6060f9f3829bfd9353ba70ef2a0430e">DirectX::DX11::SpriteBatch::GetViewportTransform</a></div><div class="ttdeci">DIRECTX_TOOLKIT_API void GetViewportTransform(_In_ ID3D11DeviceContext *deviceContext, XMMATRIX &amp;transformMatrix) const</div><div class="ttdef"><b>Definition</b> SpriteBatch.cpp:1209</div></div>
-<div class="ttc" id="aclass_direct_x_1_1_d_x11_1_1_sprite_batch_html_ab64cc748313aae6b2c373c282add144f"><div class="ttname"><a href="class_direct_x_1_1_d_x11_1_1_sprite_batch.html#ab64cc748313aae6b2c373c282add144f">DirectX::DX11::SpriteBatch::SetViewport</a></div><div class="ttdeci">DIRECTX_TOOLKIT_API void __cdecl SetViewport(const D3D11_VIEWPORT &amp;viewPort)</div><div class="ttdef"><b>Definition</b> SpriteBatch.cpp:1201</div></div>
+<div class="ttc" id="aclass_direct_x_1_1_d_x11_1_1_sprite_batch_html_ab3dd0d175bcdfc13edfb08067cd0c970"><div class="ttname"><a href="class_direct_x_1_1_d_x11_1_1_sprite_batch.html#ab3dd0d175bcdfc13edfb08067cd0c970">DirectX::DX11::SpriteBatch::SetRotation</a></div><div class="ttdeci">DIRECTX_TOOLKIT_API void __cdecl SetRotation(DXGI_MODE_ROTATION mode)</div><div class="ttdef"><b>Definition</b> <a href="_sprite_batch_8cpp_source.html#l01189">SpriteBatch.cpp:1189</a></div></div>
+<div class="ttc" id="aclass_direct_x_1_1_d_x11_1_1_sprite_batch_html_ab6060f9f3829bfd9353ba70ef2a0430e"><div class="ttname"><a href="class_direct_x_1_1_d_x11_1_1_sprite_batch.html#ab6060f9f3829bfd9353ba70ef2a0430e">DirectX::DX11::SpriteBatch::GetViewportTransform</a></div><div class="ttdeci">DIRECTX_TOOLKIT_API void GetViewportTransform(_In_ ID3D11DeviceContext *deviceContext, XMMATRIX &amp;transformMatrix) const</div><div class="ttdef"><b>Definition</b> <a href="_sprite_batch_8cpp_source.html#l01209">SpriteBatch.cpp:1209</a></div></div>
+<div class="ttc" id="aclass_direct_x_1_1_d_x11_1_1_sprite_batch_html_ab64cc748313aae6b2c373c282add144f"><div class="ttname"><a href="class_direct_x_1_1_d_x11_1_1_sprite_batch.html#ab64cc748313aae6b2c373c282add144f">DirectX::DX11::SpriteBatch::SetViewport</a></div><div class="ttdeci">DIRECTX_TOOLKIT_API void __cdecl SetViewport(const D3D11_VIEWPORT &amp;viewPort)</div><div class="ttdef"><b>Definition</b> <a href="_sprite_batch_8cpp_source.html#l01201">SpriteBatch.cpp:1201</a></div></div>
 <div class="ttc" id="aclass_direct_x_1_1_d_x11_1_1_sprite_batch_html_ae1ae1ec7aca8a40479c2e225e5a70d2c"><div class="ttname"><a href="class_direct_x_1_1_d_x11_1_1_sprite_batch.html#ae1ae1ec7aca8a40479c2e225e5a70d2c">DirectX::DX11::SpriteBatch::Draw</a></div><div class="ttdeci">DIRECTX_TOOLKIT_API void XM_CALLCONV Draw(_In_ ID3D11ShaderResourceView *texture, XMFLOAT2 const &amp;position, FXMVECTOR color=Colors::White)</div></div>
-<div class="ttc" id="anamespace_direct_x_1_1_d_x11_html_a63895738e53b7c9e39211bc977a93733"><div class="ttname"><a href="namespace_direct_x_1_1_d_x11.html#a63895738e53b7c9e39211bc977a93733">DirectX::DX11::SpriteEffects</a></div><div class="ttdeci">SpriteEffects</div><div class="ttdef"><b>Definition</b> SpriteBatch.h:59</div></div>
-<div class="ttc" id="anamespace_direct_x_1_1_d_x11_html_a63895738e53b7c9e39211bc977a93733a051c132053b06040ae47c1c452206b8c"><div class="ttname"><a href="namespace_direct_x_1_1_d_x11.html#a63895738e53b7c9e39211bc977a93733a051c132053b06040ae47c1c452206b8c">DirectX::DX11::SpriteEffects_FlipBoth</a></div><div class="ttdeci">@ SpriteEffects_FlipBoth</div><div class="ttdef"><b>Definition</b> SpriteBatch.h:63</div></div>
-<div class="ttc" id="anamespace_direct_x_1_1_d_x11_html_a63895738e53b7c9e39211bc977a93733a1e96c21d7cc7baa60b73ed26c98ecb83"><div class="ttname"><a href="namespace_direct_x_1_1_d_x11.html#a63895738e53b7c9e39211bc977a93733a1e96c21d7cc7baa60b73ed26c98ecb83">DirectX::DX11::SpriteEffects_None</a></div><div class="ttdeci">@ SpriteEffects_None</div><div class="ttdef"><b>Definition</b> SpriteBatch.h:60</div></div>
-<div class="ttc" id="anamespace_direct_x_1_1_d_x11_html_a63895738e53b7c9e39211bc977a93733a2291f3c4dfbdebe2763b55a9eee83f8a"><div class="ttname"><a href="namespace_direct_x_1_1_d_x11.html#a63895738e53b7c9e39211bc977a93733a2291f3c4dfbdebe2763b55a9eee83f8a">DirectX::DX11::SpriteEffects_FlipHorizontally</a></div><div class="ttdeci">@ SpriteEffects_FlipHorizontally</div><div class="ttdef"><b>Definition</b> SpriteBatch.h:61</div></div>
-<div class="ttc" id="anamespace_direct_x_1_1_d_x11_html_a63895738e53b7c9e39211bc977a93733a42cf76eb0e7655351a816f88c9e5546d"><div class="ttname"><a href="namespace_direct_x_1_1_d_x11.html#a63895738e53b7c9e39211bc977a93733a42cf76eb0e7655351a816f88c9e5546d">DirectX::DX11::SpriteEffects_FlipVertically</a></div><div class="ttdeci">@ SpriteEffects_FlipVertically</div><div class="ttdef"><b>Definition</b> SpriteBatch.h:62</div></div>
-<div class="ttc" id="anamespace_direct_x_1_1_d_x11_html_a840409207f19e3cfb78d62d054fc8dd0"><div class="ttname"><a href="namespace_direct_x_1_1_d_x11.html#a840409207f19e3cfb78d62d054fc8dd0">DirectX::DX11::SpriteSortMode</a></div><div class="ttdeci">SpriteSortMode</div><div class="ttdef"><b>Definition</b> SpriteBatch.h:50</div></div>
-<div class="ttc" id="anamespace_direct_x_1_1_d_x11_html_a840409207f19e3cfb78d62d054fc8dd0a2d53e34a894e4578affeafb86959b9b3"><div class="ttname"><a href="namespace_direct_x_1_1_d_x11.html#a840409207f19e3cfb78d62d054fc8dd0a2d53e34a894e4578affeafb86959b9b3">DirectX::DX11::SpriteSortMode_BackToFront</a></div><div class="ttdeci">@ SpriteSortMode_BackToFront</div><div class="ttdef"><b>Definition</b> SpriteBatch.h:54</div></div>
-<div class="ttc" id="anamespace_direct_x_1_1_d_x11_html_a840409207f19e3cfb78d62d054fc8dd0a55c8909f0daf982d76dde54d7d5a2724"><div class="ttname"><a href="namespace_direct_x_1_1_d_x11.html#a840409207f19e3cfb78d62d054fc8dd0a55c8909f0daf982d76dde54d7d5a2724">DirectX::DX11::SpriteSortMode_Deferred</a></div><div class="ttdeci">@ SpriteSortMode_Deferred</div><div class="ttdef"><b>Definition</b> SpriteBatch.h:51</div></div>
-<div class="ttc" id="anamespace_direct_x_1_1_d_x11_html_a840409207f19e3cfb78d62d054fc8dd0a8d7dc338a1d3bf07679d13120470681e"><div class="ttname"><a href="namespace_direct_x_1_1_d_x11.html#a840409207f19e3cfb78d62d054fc8dd0a8d7dc338a1d3bf07679d13120470681e">DirectX::DX11::SpriteSortMode_Texture</a></div><div class="ttdeci">@ SpriteSortMode_Texture</div><div class="ttdef"><b>Definition</b> SpriteBatch.h:53</div></div>
-<div class="ttc" id="anamespace_direct_x_1_1_d_x11_html_a840409207f19e3cfb78d62d054fc8dd0abdc998c6cc8cd1007cbee26bb111aba3"><div class="ttname"><a href="namespace_direct_x_1_1_d_x11.html#a840409207f19e3cfb78d62d054fc8dd0abdc998c6cc8cd1007cbee26bb111aba3">DirectX::DX11::SpriteSortMode_FrontToBack</a></div><div class="ttdeci">@ SpriteSortMode_FrontToBack</div><div class="ttdef"><b>Definition</b> SpriteBatch.h:55</div></div>
-<div class="ttc" id="anamespace_direct_x_1_1_d_x11_html_a840409207f19e3cfb78d62d054fc8dd0af33a3551c9e73d0c421f7f192de86277"><div class="ttname"><a href="namespace_direct_x_1_1_d_x11.html#a840409207f19e3cfb78d62d054fc8dd0af33a3551c9e73d0c421f7f192de86277">DirectX::DX11::SpriteSortMode_Immediate</a></div><div class="ttdeci">@ SpriteSortMode_Immediate</div><div class="ttdef"><b>Definition</b> SpriteBatch.h:52</div></div>
-<div class="ttc" id="anamespace_direct_x_html"><div class="ttname"><a href="namespace_direct_x.html">DirectX</a></div><div class="ttdef"><b>Definition</b> SoundCommon.h:50</div></div>
-<div class="ttc" id="anamespacestd_html"><div class="ttname"><a href="namespacestd.html">std</a></div><div class="ttdef"><b>Definition</b> SimpleMath.h:1023</div></div>
+<div class="ttc" id="anamespace_direct_x_1_1_d_x11_html_a63895738e53b7c9e39211bc977a93733"><div class="ttname"><a href="namespace_direct_x_1_1_d_x11.html#a63895738e53b7c9e39211bc977a93733">DirectX::DX11::SpriteEffects</a></div><div class="ttdeci">SpriteEffects</div><div class="ttdef"><b>Definition</b> <a href="#l00058">SpriteBatch.h:59</a></div></div>
+<div class="ttc" id="anamespace_direct_x_1_1_d_x11_html_a63895738e53b7c9e39211bc977a93733a051c132053b06040ae47c1c452206b8c"><div class="ttname"><a href="namespace_direct_x_1_1_d_x11.html#a63895738e53b7c9e39211bc977a93733a051c132053b06040ae47c1c452206b8c">DirectX::DX11::SpriteEffects_FlipBoth</a></div><div class="ttdeci">@ SpriteEffects_FlipBoth</div><div class="ttdef"><b>Definition</b> <a href="#l00063">SpriteBatch.h:63</a></div></div>
+<div class="ttc" id="anamespace_direct_x_1_1_d_x11_html_a63895738e53b7c9e39211bc977a93733a1e96c21d7cc7baa60b73ed26c98ecb83"><div class="ttname"><a href="namespace_direct_x_1_1_d_x11.html#a63895738e53b7c9e39211bc977a93733a1e96c21d7cc7baa60b73ed26c98ecb83">DirectX::DX11::SpriteEffects_None</a></div><div class="ttdeci">@ SpriteEffects_None</div><div class="ttdef"><b>Definition</b> <a href="#l00060">SpriteBatch.h:60</a></div></div>
+<div class="ttc" id="anamespace_direct_x_1_1_d_x11_html_a63895738e53b7c9e39211bc977a93733a2291f3c4dfbdebe2763b55a9eee83f8a"><div class="ttname"><a href="namespace_direct_x_1_1_d_x11.html#a63895738e53b7c9e39211bc977a93733a2291f3c4dfbdebe2763b55a9eee83f8a">DirectX::DX11::SpriteEffects_FlipHorizontally</a></div><div class="ttdeci">@ SpriteEffects_FlipHorizontally</div><div class="ttdef"><b>Definition</b> <a href="#l00061">SpriteBatch.h:61</a></div></div>
+<div class="ttc" id="anamespace_direct_x_1_1_d_x11_html_a63895738e53b7c9e39211bc977a93733a42cf76eb0e7655351a816f88c9e5546d"><div class="ttname"><a href="namespace_direct_x_1_1_d_x11.html#a63895738e53b7c9e39211bc977a93733a42cf76eb0e7655351a816f88c9e5546d">DirectX::DX11::SpriteEffects_FlipVertically</a></div><div class="ttdeci">@ SpriteEffects_FlipVertically</div><div class="ttdef"><b>Definition</b> <a href="#l00062">SpriteBatch.h:62</a></div></div>
+<div class="ttc" id="anamespace_direct_x_1_1_d_x11_html_a840409207f19e3cfb78d62d054fc8dd0"><div class="ttname"><a href="namespace_direct_x_1_1_d_x11.html#a840409207f19e3cfb78d62d054fc8dd0">DirectX::DX11::SpriteSortMode</a></div><div class="ttdeci">SpriteSortMode</div><div class="ttdef"><b>Definition</b> <a href="#l00049">SpriteBatch.h:50</a></div></div>
+<div class="ttc" id="anamespace_direct_x_1_1_d_x11_html_a840409207f19e3cfb78d62d054fc8dd0a2d53e34a894e4578affeafb86959b9b3"><div class="ttname"><a href="namespace_direct_x_1_1_d_x11.html#a840409207f19e3cfb78d62d054fc8dd0a2d53e34a894e4578affeafb86959b9b3">DirectX::DX11::SpriteSortMode_BackToFront</a></div><div class="ttdeci">@ SpriteSortMode_BackToFront</div><div class="ttdef"><b>Definition</b> <a href="#l00054">SpriteBatch.h:54</a></div></div>
+<div class="ttc" id="anamespace_direct_x_1_1_d_x11_html_a840409207f19e3cfb78d62d054fc8dd0a55c8909f0daf982d76dde54d7d5a2724"><div class="ttname"><a href="namespace_direct_x_1_1_d_x11.html#a840409207f19e3cfb78d62d054fc8dd0a55c8909f0daf982d76dde54d7d5a2724">DirectX::DX11::SpriteSortMode_Deferred</a></div><div class="ttdeci">@ SpriteSortMode_Deferred</div><div class="ttdef"><b>Definition</b> <a href="#l00051">SpriteBatch.h:51</a></div></div>
+<div class="ttc" id="anamespace_direct_x_1_1_d_x11_html_a840409207f19e3cfb78d62d054fc8dd0a8d7dc338a1d3bf07679d13120470681e"><div class="ttname"><a href="namespace_direct_x_1_1_d_x11.html#a840409207f19e3cfb78d62d054fc8dd0a8d7dc338a1d3bf07679d13120470681e">DirectX::DX11::SpriteSortMode_Texture</a></div><div class="ttdeci">@ SpriteSortMode_Texture</div><div class="ttdef"><b>Definition</b> <a href="#l00053">SpriteBatch.h:53</a></div></div>
+<div class="ttc" id="anamespace_direct_x_1_1_d_x11_html_a840409207f19e3cfb78d62d054fc8dd0abdc998c6cc8cd1007cbee26bb111aba3"><div class="ttname"><a href="namespace_direct_x_1_1_d_x11.html#a840409207f19e3cfb78d62d054fc8dd0abdc998c6cc8cd1007cbee26bb111aba3">DirectX::DX11::SpriteSortMode_FrontToBack</a></div><div class="ttdeci">@ SpriteSortMode_FrontToBack</div><div class="ttdef"><b>Definition</b> <a href="#l00055">SpriteBatch.h:55</a></div></div>
+<div class="ttc" id="anamespace_direct_x_1_1_d_x11_html_a840409207f19e3cfb78d62d054fc8dd0af33a3551c9e73d0c421f7f192de86277"><div class="ttname"><a href="namespace_direct_x_1_1_d_x11.html#a840409207f19e3cfb78d62d054fc8dd0af33a3551c9e73d0c421f7f192de86277">DirectX::DX11::SpriteSortMode_Immediate</a></div><div class="ttdeci">@ SpriteSortMode_Immediate</div><div class="ttdef"><b>Definition</b> <a href="#l00052">SpriteBatch.h:52</a></div></div>
+<div class="ttc" id="anamespace_direct_x_html"><div class="ttname"><a href="namespace_direct_x.html">DirectX</a></div><div class="ttdef"><b>Definition</b> <a href="_sound_common_8h_source.html#l00049">SoundCommon.h:50</a></div></div>
+<div class="ttc" id="anamespacestd_html"><div class="ttname"><a href="namespacestd.html">std</a></div><div class="ttdef"><b>Definition</b> <a href="_simple_math_8h_source.html#l01022">SimpleMath.h:1023</a></div></div>
 </div><!-- fragment --></div><!-- contents -->
-<!-- start footer part -->
-<hr class="footer"/><address class="footer"><small>
-Generated by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.18.0
-</small></address>
 </div><!-- doc-content -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="dir_5a1ebc351386c6a8a02c6bc6c09c13d1.html">GraficasComputacionales3D</a></li><li class="navelem"><a href="dir_34239c5273054c4a43711ed6f5e71911.html">ThirdParties</a></li><li class="navelem"><a href="dir_3ce12abf98c1169433d2fd95295b81f2.html">DirectXTK</a></li><li class="navelem"><a href="dir_adfcde92c91ca93d737d962f24d58e1e.html">Inc</a></li><li class="navelem"><a href="_sprite_batch_8h.html">SpriteBatch.h</a></li>
+    <li class="footer">Generated by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.18.0 </li>
+  </ul>
+</div>
 </body>
 </html>

@@ -7,8 +7,12 @@
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
 <title>GraficasComputacionales3D: GraficasComputacionales3D/Engine/include/Engine/MeshComponent.h Source File</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="dynsections.js"></script>
 <script type="text/javascript" src="codefolding.js"></script>
 <script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
 <script type="text/javascript" src="cookie.js"></script>
 <link href="search/search.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="search/searchdata.js"></script>
@@ -40,7 +44,7 @@ document.addEventListener('DOMContentLoaded', codefold.init);
 <script type="application/json" id="doxygen-config">
 {
   "relPath": "",
-  "generateTreeView": false,
+  "generateTreeView": true,
   "searchEngine": true,
   "serverBasedSearch": false,
   "disableIndex": false,
@@ -71,6 +75,21 @@ document.addEventListener('DOMContentLoaded', codefold.init);
     </li>
   </ul>
 </div><!-- main-nav -->
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded',() => { initNavTree('_mesh_component_8h_source.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
 <!-- window showing the filter options -->
 <div id="MSearchSelectWindow">
 </div>
@@ -89,12 +108,6 @@ document.addEventListener('DOMContentLoaded', codefold.init);
 </div>
 </div>
 
-<div id="nav-path" class="navpath">
-  <ul>
-<li class="navelem"><a href="dir_5a1ebc351386c6a8a02c6bc6c09c13d1.html">GraficasComputacionales3D</a></li><li class="navelem"><a href="dir_13e439800e3d07f2a744ad0aa3a61855.html">Engine</a></li><li class="navelem"><a href="dir_c4c82202326019cc58e5a31da99d6516.html">include</a></li><li class="navelem"><a href="dir_548f474212eab1c23fb0aa646cb1f833.html">Engine</a></li>  </ul>
-</div>
-</div><!-- top -->
-<div id="doc-content">
 <div class="header">
   <div class="headertitle"><div class="title">MeshComponent.h</div></div>
 </div><!--header-->
@@ -119,7 +132,7 @@ document.addEventListener('DOMContentLoaded', codefold.init);
 <div class="line"><a id="l00035" name="l00035"></a><span class="lineno">   35</span></div>
 <div class="line"><a id="l00039" name="l00039"></a><span class="lineno"><a class="line" href="class_mesh_component.html#a12fc8f322e5e13636ac873bffa69019d">   39</a></span>  std::vector&lt;Vertex&gt; <a class="code hl_variable" href="class_mesh_component.html#a12fc8f322e5e13636ac873bffa69019d">m_vertex</a>;</div>
 <div class="line"><a id="l00040" name="l00040"></a><span class="lineno">   40</span> </div>
-<div class="line"><a id="l00041" name="l00041"></a><span class="lineno">   41</span>  <span class="comment">// std::vector&lt;SkyboxVertex&gt; m_SkyVertex; ///&lt; Colección de vértices reservada para el Skybox (actualmente comentada).</span></div>
+<div class="line"><a id="l00041" name="l00041"></a><span class="lineno">   41</span>  <span class="comment">// std::vector&lt;SkyboxVertex&gt; m_SkyVertex; ///&lt; ColecciÃ³n de vÃ©rtices reservada para el Skybox (actualmente comentada).</span></div>
 <div class="line"><a id="l00042" name="l00042"></a><span class="lineno">   42</span></div>
 <div class="line"><a id="l00046" name="l00046"></a><span class="lineno"><a class="line" href="class_mesh_component.html#a3a6c10b4fdcd60870e052d1b62c72683">   46</a></span>  std::vector&lt;unsigned int&gt; <a class="code hl_variable" href="class_mesh_component.html#a3a6c10b4fdcd60870e052d1b62c72683">m_index</a>;</div>
 <div class="line"><a id="l00047" name="l00047"></a><span class="lineno">   47</span> </div>
@@ -129,18 +142,22 @@ document.addEventListener('DOMContentLoaded', codefold.init);
 <div class="line"><a id="l00051" name="l00051"></a><span class="lineno">   51</span>};</div>
 </div>
 <div class="ttc" id="a_prerequisites_8h_html"><div class="ttname"><a href="_prerequisites_8h.html">Prerequisites.h</a></div><div class="ttdoc">Archivo de cabecera principal con las dependencias y la API base del motor.</div></div>
-<div class="ttc" id="aclass_mesh_component_html_a12fc8f322e5e13636ac873bffa69019d"><div class="ttname"><a href="class_mesh_component.html#a12fc8f322e5e13636ac873bffa69019d">MeshComponent::m_vertex</a></div><div class="ttdeci">std::vector&lt; Vertex &gt; m_vertex</div><div class="ttdoc">Colección de vértices que conforman la geometría.</div><div class="ttdef"><b>Definition</b> MeshComponent.h:39</div></div>
-<div class="ttc" id="aclass_mesh_component_html_a1c9a3212ca4c3ebd52c536d8e874ea14"><div class="ttname"><a href="class_mesh_component.html#a1c9a3212ca4c3ebd52c536d8e874ea14">MeshComponent::m_numVertex</a></div><div class="ttdeci">int m_numVertex</div><div class="ttdoc">Cantidad total de vértices registrados en la malla.</div><div class="ttdef"><b>Definition</b> MeshComponent.h:48</div></div>
-<div class="ttc" id="aclass_mesh_component_html_a3a6c10b4fdcd60870e052d1b62c72683"><div class="ttname"><a href="class_mesh_component.html#a3a6c10b4fdcd60870e052d1b62c72683">MeshComponent::m_index</a></div><div class="ttdeci">std::vector&lt; unsigned int &gt; m_index</div><div class="ttdoc">Colección de índices que definen los triángulos de la geometría.</div><div class="ttdef"><b>Definition</b> MeshComponent.h:46</div></div>
-<div class="ttc" id="aclass_mesh_component_html_a6f23f9f4c0fb23ee33a3798708c9a741"><div class="ttname"><a href="class_mesh_component.html#a6f23f9f4c0fb23ee33a3798708c9a741">MeshComponent::MeshComponent</a></div><div class="ttdeci">MeshComponent()</div><div class="ttdoc">Constructor por defecto.</div><div class="ttdef"><b>Definition</b> MeshComponent.h:19</div></div>
-<div class="ttc" id="aclass_mesh_component_html_aa049bdc296f10d4700dceb2659c47051"><div class="ttname"><a href="class_mesh_component.html#aa049bdc296f10d4700dceb2659c47051">MeshComponent::m_numIndex</a></div><div class="ttdeci">int m_numIndex</div><div class="ttdoc">Cantidad total de índices registrados en la malla.</div><div class="ttdef"><b>Definition</b> MeshComponent.h:50</div></div>
-<div class="ttc" id="aclass_mesh_component_html_abef97d75bf23084872e799db799326ad"><div class="ttname"><a href="class_mesh_component.html#abef97d75bf23084872e799db799326ad">MeshComponent::m_localTransform</a></div><div class="ttdeci">DirectX::XMFLOAT4X4 m_localTransform</div><div class="ttdoc">Matriz de transformación local de la malla.</div><div class="ttdef"><b>Definition</b> MeshComponent.h:30</div></div>
-<div class="ttc" id="aclass_mesh_component_html_aca93105715e4c0db20da9bef44f9419e"><div class="ttname"><a href="class_mesh_component.html#aca93105715e4c0db20da9bef44f9419e">MeshComponent::m_name</a></div><div class="ttdeci">std::string m_name</div><div class="ttdoc">Nombre identificador de la malla (útil para debugging o búsqueda).</div><div class="ttdef"><b>Definition</b> MeshComponent.h:22</div></div>
+<div class="ttc" id="aclass_mesh_component_html_a12fc8f322e5e13636ac873bffa69019d"><div class="ttname"><a href="class_mesh_component.html#a12fc8f322e5e13636ac873bffa69019d">MeshComponent::m_vertex</a></div><div class="ttdeci">std::vector&lt; Vertex &gt; m_vertex</div><div class="ttdoc">ColecciÃ³n de vÃ©rtices que conforman la geometrÃ­a.</div><div class="ttdef"><b>Definition</b> <a href="#l00039">MeshComponent.h:39</a></div></div>
+<div class="ttc" id="aclass_mesh_component_html_a1c9a3212ca4c3ebd52c536d8e874ea14"><div class="ttname"><a href="class_mesh_component.html#a1c9a3212ca4c3ebd52c536d8e874ea14">MeshComponent::m_numVertex</a></div><div class="ttdeci">int m_numVertex</div><div class="ttdoc">Cantidad total de vÃ©rtices registrados en la malla.</div><div class="ttdef"><b>Definition</b> <a href="#l00048">MeshComponent.h:48</a></div></div>
+<div class="ttc" id="aclass_mesh_component_html_a3a6c10b4fdcd60870e052d1b62c72683"><div class="ttname"><a href="class_mesh_component.html#a3a6c10b4fdcd60870e052d1b62c72683">MeshComponent::m_index</a></div><div class="ttdeci">std::vector&lt; unsigned int &gt; m_index</div><div class="ttdoc">ColecciÃ³n de Ã­ndices que definen los triÃ¡ngulos de la geometrÃ­a.</div><div class="ttdef"><b>Definition</b> <a href="#l00046">MeshComponent.h:46</a></div></div>
+<div class="ttc" id="aclass_mesh_component_html_a6f23f9f4c0fb23ee33a3798708c9a741"><div class="ttname"><a href="class_mesh_component.html#a6f23f9f4c0fb23ee33a3798708c9a741">MeshComponent::MeshComponent</a></div><div class="ttdeci">MeshComponent()</div><div class="ttdoc">Constructor por defecto.</div><div class="ttdef"><b>Definition</b> <a href="#l00019">MeshComponent.h:19</a></div></div>
+<div class="ttc" id="aclass_mesh_component_html_aa049bdc296f10d4700dceb2659c47051"><div class="ttname"><a href="class_mesh_component.html#aa049bdc296f10d4700dceb2659c47051">MeshComponent::m_numIndex</a></div><div class="ttdeci">int m_numIndex</div><div class="ttdoc">Cantidad total de Ã­ndices registrados en la malla.</div><div class="ttdef"><b>Definition</b> <a href="#l00050">MeshComponent.h:50</a></div></div>
+<div class="ttc" id="aclass_mesh_component_html_abef97d75bf23084872e799db799326ad"><div class="ttname"><a href="class_mesh_component.html#abef97d75bf23084872e799db799326ad">MeshComponent::m_localTransform</a></div><div class="ttdeci">DirectX::XMFLOAT4X4 m_localTransform</div><div class="ttdoc">Matriz de transformaciÃ³n local de la malla.</div><div class="ttdef"><b>Definition</b> <a href="#l00030">MeshComponent.h:30</a></div></div>
+<div class="ttc" id="aclass_mesh_component_html_aca93105715e4c0db20da9bef44f9419e"><div class="ttname"><a href="class_mesh_component.html#aca93105715e4c0db20da9bef44f9419e">MeshComponent::m_name</a></div><div class="ttdeci">std::string m_name</div><div class="ttdoc">Nombre identificador de la malla (Ãºtil para debugging o bÃºsqueda).</div><div class="ttdef"><b>Definition</b> <a href="#l00022">MeshComponent.h:22</a></div></div>
 </div><!-- fragment --></div><!-- contents -->
-<!-- start footer part -->
-<hr class="footer"/><address class="footer"><small>
-Generated by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.18.0
-</small></address>
 </div><!-- doc-content -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="dir_5a1ebc351386c6a8a02c6bc6c09c13d1.html">GraficasComputacionales3D</a></li><li class="navelem"><a href="dir_13e439800e3d07f2a744ad0aa3a61855.html">Engine</a></li><li class="navelem"><a href="dir_c4c82202326019cc58e5a31da99d6516.html">include</a></li><li class="navelem"><a href="dir_548f474212eab1c23fb0aa646cb1f833.html">Engine</a></li><li class="navelem"><a href="_mesh_component_8h.html">MeshComponent.h</a></li>
+    <li class="footer">Generated by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.18.0 </li>
+  </ul>
+</div>
 </body>
 </html>

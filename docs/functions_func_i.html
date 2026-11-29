@@ -7,8 +7,12 @@
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
 <title>GraficasComputacionales3D: Class Members - Functions</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="dynsections.js"></script>
 <script type="text/javascript" src="codefolding.js"></script>
 <script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
 <script type="text/javascript" src="cookie.js"></script>
 <link href="search/search.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="search/searchdata.js"></script>
@@ -40,7 +44,7 @@ document.addEventListener('DOMContentLoaded', codefold.init);
 <script type="application/json" id="doxygen-config">
 {
   "relPath": "",
-  "generateTreeView": false,
+  "generateTreeView": true,
   "searchEngine": true,
   "serverBasedSearch": false,
   "disableIndex": false,
@@ -72,6 +76,19 @@ document.addEventListener('DOMContentLoaded', codefold.init);
   </ul>
 </div><!-- main-nav -->
 </div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded',() => { initNavTree('functions_func_i.html','',''); });
+</script>
+<div id="container">
 <div id="doc-content">
 <!-- window showing the filter options -->
 <div id="MSearchSelectWindow">
@@ -111,10 +128,11 @@ document.addEventListener('DOMContentLoaded', codefold.init);
 <li>Import()&#160;:&#160;<a class="el" href="class_make_sprite_font_1_1_bitmap_importer.html#a7bc0f1f864934cb26b73b65464fea19f">MakeSpriteFont.BitmapImporter</a>, <a class="el" href="interface_make_sprite_font_1_1_i_font_importer.html#a9af41060681895049cb15ab003455b64">MakeSpriteFont.IFontImporter</a>, <a class="el" href="class_make_sprite_font_1_1_true_type_importer.html#a85945f1d2263244e5fe97a4c9b72ac75">MakeSpriteFont.TrueTypeImporter</a></li>
 <li>InBounds()&#160;:&#160;<a class="el" href="struct_direct_x_1_1_simple_math_1_1_vector2.html#a5611d27cc4581ccdaac7b6e25b4668af">DirectX::SimpleMath::Vector2</a>, <a class="el" href="struct_direct_x_1_1_simple_math_1_1_vector3.html#a532e8b2e5d82f5caee51bdd15b120c15">DirectX::SimpleMath::Vector3</a>, <a class="el" href="struct_direct_x_1_1_simple_math_1_1_vector4.html#a7e97e4b025d8a35a31e0f725dce4e66a">DirectX::SimpleMath::Vector4</a></li>
 <li>Inflate()&#160;:&#160;<a class="el" href="struct_direct_x_1_1_simple_math_1_1_rectangle.html#a51f900cd437eb084a07c8dece9d079fa">DirectX::SimpleMath::Rectangle</a></li>
-<li>init()&#160;:&#160;<a class="el" href="class_buffer.html#a38292a603c7858826064b70a111ab9ad">Buffer</a>, <a class="el" href="class_device.html#aa563dc9fbfc6f57be78d9e8ba612a388">Device</a>, <a class="el" href="class_swap_chain.html#a5c6aa26a95d96e3998af61416d80c926">SwapChain</a>, <a class="el" href="class_texture2_d.html#a6a72b26f07d3ee9036517540d5f638e1">Texture2D</a></li>
+<li>init()&#160;:&#160;<a class="el" href="class_buffer.html#a38292a603c7858826064b70a111ab9ad">Buffer</a>, <a class="el" href="class_depth_stencil_view.html#a8e039e157c84b376bd86b7909875afd6">DepthStencilView</a>, <a class="el" href="class_device.html#aa563dc9fbfc6f57be78d9e8ba612a388">Device</a>, <a class="el" href="class_input_layout.html#a7621533fce77f2292a8e81ad1a8ae1b8">InputLayout</a>, <a class="el" href="class_rasterizer_state.html#a4504fec7e8a72ac1ca4c9c98bec2a642">RasterizerState</a>, <a class="el" href="class_render_target_view.html#add5e737ffa7f128b92c699199fc10f29">RenderTargetView</a>, <a class="el" href="class_shader_program.html#ae0aab1e13ba483c5e055b6bde5e5ca5f">ShaderProgram</a>, <a class="el" href="class_swap_chain.html#a5c6aa26a95d96e3998af61416d80c926">SwapChain</a>, <a class="el" href="class_texture2_d.html#a6a72b26f07d3ee9036517540d5f638e1">Texture2D</a></li>
 <li>Initialize()&#160;:&#160;<a class="el" href="class_d_g_s_l_effect_1_1_impl.html#a6c0a64694a4b455fca4c130978b9c46b">DGSLEffect::Impl</a>, <a class="el" href="class_audio_engine_1_1_impl.html#af770059965e4b06cdd70c912728ddd60">DirectX::AudioEngine::Impl</a>, <a class="el" href="class_graphics_memory_1_1_impl.html#ab1bc5bf727d6bb918f258513d87a60d3">DirectX::GraphicsMemory::Impl</a>, <a class="el" href="class_normal_map_effect_1_1_impl.html#aa0dcba55d687333cc964fc14b854a4cb">DirectX::NormalMapEffect::Impl</a>, <a class="el" href="class_n_p_r_effect_1_1_impl.html#a7ee8b1c4f1ece2d40f79af9e2aa4ef42">DirectX::NPREffect::Impl</a>, <a class="el" href="class_p_b_r_effect_1_1_impl.html#ac9f41bd5bc17162525f573ab0bbd755f">DirectX::PBREffect::Impl</a>, <a class="el" href="class_sound_effect_1_1_impl.html#aea61ab41467b8684d89a5fc2f5058d86">DirectX::SoundEffect::Impl</a>, <a class="el" href="class_direct_x_1_1_sound_effect_instance_base.html#a156ff051813b4b15be4f14fa74b94123">DirectX::SoundEffectInstanceBase</a>, <a class="el" href="class_wave_bank_1_1_impl.html#a020a069d17abad54bfba2944d648f643">DirectX::WaveBank::Impl</a>, <a class="el" href="class_engine.html#a975a728aa2c7b8b2a2cedfeed54c50cd">Engine</a>, <a class="el" href="class_geometric_primitive_1_1_impl.html#af50f7e41012f17b4b518968232560d87">GeometricPrimitive::Impl</a></li>
 <li>InitializeConstants()&#160;:&#160;<a class="el" href="struct_direct_x_1_1_effect_lights.html#ab53a1736191595296dcde27bbba13b89">DirectX::EffectLights</a></li>
 <li>InitTextureFromImage()&#160;:&#160;<a class="el" href="class_texture2_d.html#a8fafcbf99748c8f1920c3c8eb95f0d0f">Texture2D</a></li>
+<li>InputLayout()&#160;:&#160;<a class="el" href="class_input_layout.html#af5294c6ab534b1e388897c146f6c9b44">InputLayout</a></li>
 <li>Intersect()&#160;:&#160;<a class="el" href="struct_direct_x_1_1_simple_math_1_1_rectangle.html#a56047d2a29b08738913f76f7e2d61c8c">DirectX::SimpleMath::Rectangle</a></li>
 <li>Intersects()&#160;:&#160;<a class="el" href="class_direct_x_1_1_simple_math_1_1_ray.html#af27a1cbf6bfeb6077ec487965f828302">DirectX::SimpleMath::Ray</a>, <a class="el" href="struct_direct_x_1_1_simple_math_1_1_rectangle.html#aa50e9e88779d73eedfd6c128fac7cff9">DirectX::SimpleMath::Rectangle</a></li>
 <li>Inverse()&#160;:&#160;<a class="el" href="struct_direct_x_1_1_simple_math_1_1_quaternion.html#a41b60192a866716749245144aa1462bd">DirectX::SimpleMath::Quaternion</a></li>
@@ -165,10 +183,13 @@ document.addEventListener('DOMContentLoaded', codefold.init);
 <li>IVoiceNotify()&#160;:&#160;<a class="el" href="class_direct_x_1_1_i_voice_notify.html#a0bac93b06f7e6963d0bb9be930f76b3f">DirectX::IVoiceNotify</a></li>
 </ul>
 </div><!-- contents -->
-<!-- start footer part -->
-<hr class="footer"/><address class="footer"><small>
-Generated by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.18.0
-</small></address>
 </div><!-- doc-content -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="footer">Generated by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.18.0 </li>
+  </ul>
+</div>
 </body>
 </html>

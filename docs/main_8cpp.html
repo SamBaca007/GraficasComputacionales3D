@@ -7,8 +7,12 @@
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
 <title>GraficasComputacionales3D: GraficasComputacionales3D/Sandbox/source/main.cpp File Reference</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="dynsections.js"></script>
 <script type="text/javascript" src="codefolding.js"></script>
 <script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
 <script type="text/javascript" src="cookie.js"></script>
 <link href="search/search.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="search/searchdata.js"></script>
@@ -40,7 +44,7 @@ document.addEventListener('DOMContentLoaded', codefold.init);
 <script type="application/json" id="doxygen-config">
 {
   "relPath": "",
-  "generateTreeView": false,
+  "generateTreeView": true,
   "searchEngine": true,
   "serverBasedSearch": false,
   "disableIndex": false,
@@ -71,6 +75,21 @@ document.addEventListener('DOMContentLoaded', codefold.init);
     </li>
   </ul>
 </div><!-- main-nav -->
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded',() => { initNavTree('main_8cpp.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
 <!-- window showing the filter options -->
 <div id="MSearchSelectWindow">
 </div>
@@ -89,38 +108,33 @@ document.addEventListener('DOMContentLoaded', codefold.init);
 </div>
 </div>
 
-<div id="nav-path" class="navpath">
-  <ul>
-<li class="navelem"><a href="dir_5a1ebc351386c6a8a02c6bc6c09c13d1.html">GraficasComputacionales3D</a></li><li class="navelem"><a href="dir_108debd75050a077194b24102a2fd4e9.html">Sandbox</a></li><li class="navelem"><a href="dir_96ff14d205f76c8ab53aab5bf94ce715.html">source</a></li>  </ul>
-</div>
-</div><!-- top -->
-<div id="doc-content">
 <div class="header">
-  <div class="summary">
-<a href="#func-members">Functions</a> &#124;
-<a href="#var-members">Variables</a>  </div>
   <div class="headertitle"><div class="title">main.cpp File Reference</div></div>
 </div><!--header-->
 <div class="contents">
 
-<p>Punto de entrada de la aplicaciÛn.  
+<p>Punto de entrada de la aplicaci√≥n.  
 <a href="#details">More...</a></p>
 <div class="textblock"><code>#include &lt;<a class="el" href="_window_8h_source.html">Window.h</a>&gt;</code><br />
 <code>#include &lt;<a class="el" href="_engine_8h_source.html">Engine/Engine.h</a>&gt;</code><br />
-</div><table class="memberdecls">
+</div>
+<p><a href="main_8cpp_source.html">Go to the source code of this file.</a></p>
+<table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-func-members" class="groupheader"><a id="func-members" name="func-members"></a>
 Functions</h2></td></tr>
 <tr class="memitem:a30f09c31a633a320c7d5da7e4008c2b0" id="r_a30f09c31a633a320c7d5da7e4008c2b0"><td class="memItemLeft">int WINAPI&#160;</td><td class="memItemRight"><a class="el" href="#a30f09c31a633a320c7d5da7e4008c2b0">wWinMain</a> (HINSTANCE instance, HINSTANCE previousInstance, PWSTR commandLine, int showCommand)</td></tr>
-<tr class="memdesc:a30f09c31a633a320c7d5da7e4008c2b0"><td class="mdescLeft">&#160;</td><td class="mdescRight">Punto de entrada principal para aplicaciones Windows basadas en interfaz gr·fica (Unicode).  <br /></td></tr>
+<tr class="memdesc:a30f09c31a633a320c7d5da7e4008c2b0"><td class="mdescLeft">&#160;</td><td class="mdescRight">Punto de entrada principal para aplicaciones Windows basadas en interfaz gr√°fica (Unicode).  <br /></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-var-members" class="groupheader"><a id="var-members" name="var-members"></a>
 Variables</h2></td></tr>
 <tr class="memitem:a205b44210b652b9b865fdd602c16d537" id="r_a205b44210b652b9b865fdd602c16d537"><td class="memItemLeft">constexpr wchar_t&#160;</td><td class="memItemRight"><a class="el" href="#a205b44210b652b9b865fdd602c16d537">WINDOW_CLASS_NAME</a> [] = L&quot;Surreal <a class="el" href="class_engine.html">Engine</a> 3D&quot;</td></tr>
-<tr class="memdesc:a205b44210b652b9b865fdd602c16d537"><td class="mdescLeft">&#160;</td><td class="mdescRight">Nombre de la aplicaciÛn y tÌtulo por defecto de la ventana.  <br /></td></tr>
+<tr class="memdesc:a205b44210b652b9b865fdd602c16d537"><td class="mdescLeft">&#160;</td><td class="mdescRight">Nombre de la aplicaci√≥n y t√≠tulo por defecto de la ventana.  <br /></td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
-<div class="textblock"><p>Punto de entrada de la aplicaciÛn. </p>
-<p>Contiene la funciÛn principal de Windows (wWinMain) que inicializa la ventana, arranca el motor gr·fico y ejecuta el bucle principal (game loop) de la aplicaciÛn. </p>
+<div class="textblock"><p>Punto de entrada de la aplicaci√≥n. </p>
+<p>Contiene la funci√≥n principal de Windows (wWinMain) que inicializa la ventana, arranca el motor gr√°fico y ejecuta el bucle principal (game loop) de la aplicaci√≥n. </p>
+
+<p class="definition">Definition in file <a class="el" href="main_8cpp_source.html">main.cpp</a>.</p>
 </div><a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Function Documentation</h2>
 <a id="a30f09c31a633a320c7d5da7e4008c2b0" name="a30f09c31a633a320c7d5da7e4008c2b0"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a30f09c31a633a320c7d5da7e4008c2b0">&#9670;&#160;</a></span>wWinMain()</h2>
@@ -151,20 +165,22 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p>Punto de entrada principal para aplicaciones Windows basadas en interfaz gr·fica (Unicode). </p>
-<p>Configura las dimensiones del cliente, crea la ventana de Win32, inicializa el motor 3D y mantiene activo el bucle de mensajes y de renderizado hasta que el usuario cierra la aplicaciÛn.</p>
+<p>Punto de entrada principal para aplicaciones Windows basadas en interfaz gr√°fica (Unicode). </p>
+<p>Configura las dimensiones del cliente, crea la ventana de Win32, inicializa el motor 3D y mantiene activo el bucle de mensajes y de renderizado hasta que el usuario cierra la aplicaci√≥n.</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">instance</td><td>Identificador de la instancia actual de la aplicaciÛn. </td></tr>
+    <tr><td class="paramname">instance</td><td>Identificador de la instancia actual de la aplicaci√≥n. </td></tr>
     <tr><td class="paramname">previousInstance</td><td>Identificador de la instancia previa (obsoleto, siempre NULL en Win32 moderno). </td></tr>
-    <tr><td class="paramname">commandLine</td><td>Cadena con los argumentos pasados por lÌnea de comandos. </td></tr>
-    <tr><td class="paramname">showCommand</td><td>Bandera que indica cÛmo debe mostrarse la ventana inicialmente. </td></tr>
+    <tr><td class="paramname">commandLine</td><td>Cadena con los argumentos pasados por l√≠nea de comandos. </td></tr>
+    <tr><td class="paramname">showCommand</td><td>Bandera que indica c√≥mo debe mostrarse la ventana inicialmente. </td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section return"><dt>Returns</dt><dd>int CÛdigo de salida de la aplicaciÛn (0 si terminÛ correctamente, 1 en caso de error). </dd></dl>
-<p>Ancho del ·rea cliente de la ventana en pÌxeles.</p>
-<p>Alto del ·rea cliente de la ventana en pÌxeles.</p>
+<dl class="section return"><dt>Returns</dt><dd>int C√≥digo de salida de la aplicaci√≥n (0 si termin√≥ correctamente, 1 en caso de error). </dd></dl>
+<p>Ancho del √°rea cliente de la ventana en p√≠xeles.</p>
+<p>Alto del √°rea cliente de la ventana en p√≠xeles.</p>
+
+<p class="definition">Definition at line <a class="el" href="main_8cpp_source.html#l00027">27</a> of file <a class="el" href="main_8cpp_source.html">main.cpp</a>.</p>
 
 </div>
 </div>
@@ -189,15 +205,28 @@ Variables</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>Nombre de la aplicaciÛn y tÌtulo por defecto de la ventana. </p>
+<p>Nombre de la aplicaci√≥n y t√≠tulo por defecto de la ventana. </p>
+
+<p class="definition">Definition at line <a class="el" href="main_8cpp_source.html#l00013">13</a> of file <a class="el" href="main_8cpp_source.html">main.cpp</a>.</p>
 
 </div>
 </div>
 </div><!-- contents -->
-<!-- start footer part -->
-<hr class="footer"/><address class="footer"><small>
-Generated by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.18.0
-</small></address>
 </div><!-- doc-content -->
+<div id="page-nav" class="page-nav-panel">
+<div id="page-nav-resize-handle"></div>
+<div id="page-nav-tree">
+<div id="page-nav-contents">
+</div><!-- page-nav-contents -->
+</div><!-- page-nav-tree -->
+</div><!-- page-nav -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="dir_5a1ebc351386c6a8a02c6bc6c09c13d1.html">GraficasComputacionales3D</a></li><li class="navelem"><a href="dir_108debd75050a077194b24102a2fd4e9.html">Sandbox</a></li><li class="navelem"><a href="dir_96ff14d205f76c8ab53aab5bf94ce715.html">source</a></li><li class="navelem"><a href="main_8cpp.html">main.cpp</a></li>
+    <li class="footer">Generated by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.18.0 </li>
+  </ul>
+</div>
 </body>
 </html>

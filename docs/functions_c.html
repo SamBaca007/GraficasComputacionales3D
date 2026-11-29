@@ -7,8 +7,12 @@
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
 <title>GraficasComputacionales3D: Class Members</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="dynsections.js"></script>
 <script type="text/javascript" src="codefolding.js"></script>
 <script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
 <script type="text/javascript" src="cookie.js"></script>
 <link href="search/search.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="search/searchdata.js"></script>
@@ -40,7 +44,7 @@ document.addEventListener('DOMContentLoaded', codefold.init);
 <script type="application/json" id="doxygen-config">
 {
   "relPath": "",
-  "generateTreeView": false,
+  "generateTreeView": true,
   "searchEngine": true,
   "serverBasedSearch": false,
   "disableIndex": false,
@@ -72,6 +76,19 @@ document.addEventListener('DOMContentLoaded', codefold.init);
   </ul>
 </div><!-- main-nav -->
 </div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded',() => { initNavTree('functions_c.html','',''); });
+</script>
+<div id="container">
 <div id="doc-content">
 <!-- window showing the filter options -->
 <div id="MSearchSelectWindow">
@@ -136,7 +153,7 @@ document.addEventListener('DOMContentLoaded', codefold.init);
 <li>CommandLineParser()&#160;:&#160;<a class="el" href="class_make_sprite_font_1_1_command_line_parser.html#a9682b10b489f32607dff9268fb761bd0">MakeSpriteFont.CommandLineParser</a></li>
 <li>Commit()&#160;:&#160;<a class="el" href="class_direct_x_1_1_d_x11_1_1_graphics_memory.html#ad097e85761ae0af798ffd0dc44b3ec41">DirectX::DX11::GraphicsMemory</a>, <a class="el" href="class_graphics_memory_1_1_impl.html#a23a3c578137a77f1ab45cb862a08565c">DirectX::GraphicsMemory::Impl</a></li>
 <li>CommonStates()&#160;:&#160;<a class="el" href="class_direct_x_1_1_d_x11_1_1_common_states.html#a662305468e51629b7f612dbab0f75491">DirectX::DX11::CommonStates</a></li>
-<li>CompileShader()&#160;:&#160;<a class="el" href="struct_engine_1_1_implementation.html#a159d146450e59afcae602b307ed92a74">Engine::Implementation</a></li>
+<li>CompileShaderFromFile()&#160;:&#160;<a class="el" href="class_shader_program.html#a60a879857eb124bc22197daa69d7a41d">ShaderProgram</a></li>
 <li>ComputeTitleSafeArea()&#160;:&#160;<a class="el" href="class_direct_x_1_1_simple_math_1_1_viewport.html#acaf1bc781056a0f34bb87e4d93a0ad82">DirectX::SimpleMath::Viewport</a></li>
 <li>Concatenate()&#160;:&#160;<a class="el" href="struct_direct_x_1_1_simple_math_1_1_quaternion.html#ab1d8913fa56248a962e5b5f4375dd20d">DirectX::SimpleMath::Quaternion</a></li>
 <li>Conjugate()&#160;:&#160;<a class="el" href="struct_direct_x_1_1_simple_math_1_1_quaternion.html#af72ff609c7f22e7dd636438948fdfe39">DirectX::SimpleMath::Quaternion</a></li>
@@ -181,7 +198,7 @@ document.addEventListener('DOMContentLoaded', codefold.init);
 <li>CreateFromYawPitchRoll()&#160;:&#160;<a class="el" href="struct_direct_x_1_1_simple_math_1_1_matrix.html#a6a7d821e727fed5418d5168d6e4b6e61">DirectX::SimpleMath::Matrix</a>, <a class="el" href="struct_direct_x_1_1_simple_math_1_1_quaternion.html#a406309f2ce773535f0aadd74721148d5">DirectX::SimpleMath::Quaternion</a></li>
 <li>CreateGeoSphere()&#160;:&#160;<a class="el" href="class_direct_x_1_1_d_x11_1_1_geometric_primitive.html#a4869c6d57132b7a77fe07c65bbcd6039">DirectX::DX11::GeometricPrimitive</a></li>
 <li>CreateIcosahedron()&#160;:&#160;<a class="el" href="class_direct_x_1_1_d_x11_1_1_geometric_primitive.html#a9c6ed45352aa618032a5f748e238599f">DirectX::DX11::GeometricPrimitive</a></li>
-<li>CreateInputLayout()&#160;:&#160;<a class="el" href="class_device.html#a9fcf4093314a8d501973c07bcd9a6c9f">Device</a>, <a class="el" href="class_direct_x_1_1_d_x11_1_1_geometric_primitive.html#afecf4638e9e7fc07c1be73b740b42754">DirectX::DX11::GeometricPrimitive</a>, <a class="el" href="class_direct_x_1_1_d_x11_1_1_model_mesh_part.html#a259106964f6e79c02a1115ebbd6c90a4">DirectX::DX11::ModelMeshPart</a>, <a class="el" href="class_geometric_primitive_1_1_impl.html#a892eb43d46bec6a5d90e18f6b43a6d84">GeometricPrimitive::Impl</a></li>
+<li>CreateInputLayout()&#160;:&#160;<a class="el" href="class_device.html#a9fcf4093314a8d501973c07bcd9a6c9f">Device</a>, <a class="el" href="class_direct_x_1_1_d_x11_1_1_geometric_primitive.html#afecf4638e9e7fc07c1be73b740b42754">DirectX::DX11::GeometricPrimitive</a>, <a class="el" href="class_direct_x_1_1_d_x11_1_1_model_mesh_part.html#a259106964f6e79c02a1115ebbd6c90a4">DirectX::DX11::ModelMeshPart</a>, <a class="el" href="class_geometric_primitive_1_1_impl.html#a892eb43d46bec6a5d90e18f6b43a6d84">GeometricPrimitive::Impl</a>, <a class="el" href="class_shader_program.html#ac4a72fe80620a49c0bdd873426545ea2">ShaderProgram</a></li>
 <li>CreateInstance()&#160;:&#160;<a class="el" href="class_direct_x_1_1_sound_effect.html#ab6f641c321b0eeb3e696841f54de5922">DirectX::SoundEffect</a>, <a class="el" href="class_direct_x_1_1_wave_bank.html#af88c851d618c5c1cc308374a20f54e08">DirectX::WaveBank</a></li>
 <li>CreateLookAt()&#160;:&#160;<a class="el" href="struct_direct_x_1_1_simple_math_1_1_matrix.html#ae2c1ecc8c124e8dba96a881458d522ec">DirectX::SimpleMath::Matrix</a></li>
 <li>CreateOctahedron()&#160;:&#160;<a class="el" href="class_direct_x_1_1_d_x11_1_1_geometric_primitive.html#a75f10d94d5009fd4619838f883c0dbb8">DirectX::DX11::GeometricPrimitive</a></li>
@@ -199,6 +216,7 @@ document.addEventListener('DOMContentLoaded', codefold.init);
 <li>CreateRotationZ()&#160;:&#160;<a class="el" href="struct_direct_x_1_1_simple_math_1_1_matrix.html#ad146d109f2522a44f6d282e221874516">DirectX::SimpleMath::Matrix</a></li>
 <li>CreateSamplerState()&#160;:&#160;<a class="el" href="class_common_states_1_1_impl.html#a51e0276dc2b4e6d50e8b70bbc1e46500">DirectX::CommonStates::Impl</a></li>
 <li>CreateScale()&#160;:&#160;<a class="el" href="struct_direct_x_1_1_simple_math_1_1_matrix.html#a939fa5d2713bd823c124d02484ba6c9c">DirectX::SimpleMath::Matrix</a></li>
+<li>CreateShader()&#160;:&#160;<a class="el" href="class_shader_program.html#a1b6bfd6ba477fbd032e5816230b27c82">ShaderProgram</a></li>
 <li>CreateShadow()&#160;:&#160;<a class="el" href="struct_direct_x_1_1_simple_math_1_1_matrix.html#a5b61b25efd69ee25d7e8a3c19aaa9a49">DirectX::SimpleMath::Matrix</a></li>
 <li>CreateSphere()&#160;:&#160;<a class="el" href="class_direct_x_1_1_d_x11_1_1_geometric_primitive.html#a0b5584fc99b52855d8692433a10331fd">DirectX::DX11::GeometricPrimitive</a></li>
 <li>CreateStreamInstance()&#160;:&#160;<a class="el" href="class_direct_x_1_1_wave_bank.html#a3cadbda58a5cb5041f5fd8e19d2673af">DirectX::WaveBank</a></li>
@@ -220,10 +238,13 @@ document.addEventListener('DOMContentLoaded', codefold.init);
 <li>cullNone&#160;:&#160;<a class="el" href="class_common_states_1_1_impl.html#af95fd7f3cd98b93bc2a10f984c393e20">DirectX::CommonStates::Impl</a></li>
 </ul>
 </div><!-- contents -->
-<!-- start footer part -->
-<hr class="footer"/><address class="footer"><small>
-Generated by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.18.0
-</small></address>
 </div><!-- doc-content -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="footer">Generated by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.18.0 </li>
+  </ul>
+</div>
 </body>
 </html>

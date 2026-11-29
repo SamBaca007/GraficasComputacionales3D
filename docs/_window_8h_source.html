@@ -7,8 +7,12 @@
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
 <title>GraficasComputacionales3D: GraficasComputacionales3D/Sandbox/include/Window.h Source File</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="dynsections.js"></script>
 <script type="text/javascript" src="codefolding.js"></script>
 <script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
 <script type="text/javascript" src="cookie.js"></script>
 <link href="search/search.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="search/searchdata.js"></script>
@@ -40,7 +44,7 @@ document.addEventListener('DOMContentLoaded', codefold.init);
 <script type="application/json" id="doxygen-config">
 {
   "relPath": "",
-  "generateTreeView": false,
+  "generateTreeView": true,
   "searchEngine": true,
   "serverBasedSearch": false,
   "disableIndex": false,
@@ -71,6 +75,21 @@ document.addEventListener('DOMContentLoaded', codefold.init);
     </li>
   </ul>
 </div><!-- main-nav -->
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded',() => { initNavTree('_window_8h_source.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
 <!-- window showing the filter options -->
 <div id="MSearchSelectWindow">
 </div>
@@ -89,12 +108,6 @@ document.addEventListener('DOMContentLoaded', codefold.init);
 </div>
 </div>
 
-<div id="nav-path" class="navpath">
-  <ul>
-<li class="navelem"><a href="dir_5a1ebc351386c6a8a02c6bc6c09c13d1.html">GraficasComputacionales3D</a></li><li class="navelem"><a href="dir_108debd75050a077194b24102a2fd4e9.html">Sandbox</a></li><li class="navelem"><a href="dir_7fd97b203f291b166136967c71737fbc.html">include</a></li>  </ul>
-</div>
-</div><!-- top -->
-<div id="doc-content">
 <div class="header">
   <div class="headertitle"><div class="title">Window.h</div></div>
 </div><!--header-->
@@ -148,19 +161,23 @@ document.addEventListener('DOMContentLoaded', codefold.init);
 <div class="line"><a id="l00119" name="l00119"></a><span class="lineno">  119</span>  <span class="keywordtype">bool</span> m_classRegistered = false;  </div>
 <div class="line"><a id="l00120" name="l00120"></a><span class="lineno">  120</span>};</div>
 </div>
-<div class="ttc" id="aclass_window_html_a1488783acfb9d0b126186c00a3b32f5e"><div class="ttname"><a href="class_window.html#a1488783acfb9d0b126186c00a3b32f5e">Window::GetHandle</a></div><div class="ttdeci">HWND GetHandle() const noexcept</div><div class="ttdoc">Obtiene el handle nativo (HWND) de la ventana.</div><div class="ttdef"><b>Definition</b> Window.h:89</div></div>
-<div class="ttc" id="aclass_window_html_a1c7693e843d2e1906ffac5edf1c2eb0e"><div class="ttname"><a href="class_window.html#a1c7693e843d2e1906ffac5edf1c2eb0e">Window::ProcessMessages</a></div><div class="ttdeci">bool ProcessMessages() noexcept</div><div class="ttdoc">Extrae y procesa los mensajes de la cola de mensajes de Windows.</div><div class="ttdef"><b>Definition</b> Window.cpp:123</div></div>
+<div class="ttc" id="aclass_window_html_a1488783acfb9d0b126186c00a3b32f5e"><div class="ttname"><a href="class_window.html#a1488783acfb9d0b126186c00a3b32f5e">Window::GetHandle</a></div><div class="ttdeci">HWND GetHandle() const noexcept</div><div class="ttdoc">Obtiene el handle nativo (HWND) de la ventana.</div><div class="ttdef"><b>Definition</b> <a href="#l00089">Window.h:89</a></div></div>
+<div class="ttc" id="aclass_window_html_a1c7693e843d2e1906ffac5edf1c2eb0e"><div class="ttname"><a href="class_window.html#a1c7693e843d2e1906ffac5edf1c2eb0e">Window::ProcessMessages</a></div><div class="ttdeci">bool ProcessMessages() noexcept</div><div class="ttdoc">Extrae y procesa los mensajes de la cola de mensajes de Windows.</div><div class="ttdef"><b>Definition</b> <a href="_window_8cpp_source.html#l00123">Window.cpp:123</a></div></div>
 <div class="ttc" id="aclass_window_html_a685a2ed99afee9abe60252d5378c8078"><div class="ttname"><a href="class_window.html#a685a2ed99afee9abe60252d5378c8078">Window::Window</a></div><div class="ttdeci">Window()=default</div><div class="ttdoc">Constructor por defecto.</div></div>
-<div class="ttc" id="aclass_window_html_a6ddfbe568acb956a1bc0e55807c28e1a"><div class="ttname"><a href="class_window.html#a6ddfbe568acb956a1bc0e55807c28e1a">Window::Destroy</a></div><div class="ttdeci">void Destroy() noexcept</div><div class="ttdoc">Destruye la ventana y desregistra su clase en el sistema operativo.</div><div class="ttdef"><b>Definition</b> Window.cpp:103</div></div>
+<div class="ttc" id="aclass_window_html_a6ddfbe568acb956a1bc0e55807c28e1a"><div class="ttname"><a href="class_window.html#a6ddfbe568acb956a1bc0e55807c28e1a">Window::Destroy</a></div><div class="ttdeci">void Destroy() noexcept</div><div class="ttdoc">Destruye la ventana y desregistra su clase en el sistema operativo.</div><div class="ttdef"><b>Definition</b> <a href="_window_8cpp_source.html#l00103">Window.cpp:103</a></div></div>
 <div class="ttc" id="aclass_window_html_a8d5dc7c6e47b4f319b54a411e79fb30c"><div class="ttname"><a href="class_window.html#a8d5dc7c6e47b4f319b54a411e79fb30c">Window::operator=</a></div><div class="ttdeci">Window &amp; operator=(const Window &amp;)=delete</div></div>
-<div class="ttc" id="aclass_window_html_a9f66662f619ad6f27a36fb75e97b2d17"><div class="ttname"><a href="class_window.html#a9f66662f619ad6f27a36fb75e97b2d17">Window::Show</a></div><div class="ttdeci">void Show(int showCommand) noexcept</div><div class="ttdoc">Muestra u oculta la ventana según el comando especificado.</div><div class="ttdef"><b>Definition</b> Window.cpp:93</div></div>
-<div class="ttc" id="aclass_window_html_ac238aa8b8ead259b7f7c6a0c6329af31"><div class="ttname"><a href="class_window.html#ac238aa8b8ead259b7f7c6a0c6329af31">Window::Create</a></div><div class="ttdeci">bool Create(HINSTANCE instance, const wchar_t *title, UINT clientWidth, UINT clientHeight) noexcept</div><div class="ttdoc">Crea e inicializa la ventana de Windows.</div><div class="ttdef"><b>Definition</b> Window.cpp:28</div></div>
+<div class="ttc" id="aclass_window_html_a9f66662f619ad6f27a36fb75e97b2d17"><div class="ttname"><a href="class_window.html#a9f66662f619ad6f27a36fb75e97b2d17">Window::Show</a></div><div class="ttdeci">void Show(int showCommand) noexcept</div><div class="ttdoc">Muestra u oculta la ventana segÃºn el comando especificado.</div><div class="ttdef"><b>Definition</b> <a href="_window_8cpp_source.html#l00093">Window.cpp:93</a></div></div>
+<div class="ttc" id="aclass_window_html_ac238aa8b8ead259b7f7c6a0c6329af31"><div class="ttname"><a href="class_window.html#ac238aa8b8ead259b7f7c6a0c6329af31">Window::Create</a></div><div class="ttdeci">bool Create(HINSTANCE instance, const wchar_t *title, UINT clientWidth, UINT clientHeight) noexcept</div><div class="ttdoc">Crea e inicializa la ventana de Windows.</div><div class="ttdef"><b>Definition</b> <a href="_window_8cpp_source.html#l00028">Window.cpp:28</a></div></div>
 <div class="ttc" id="aclass_window_html_ac877b031e11ba0b517a8b1db3c315175"><div class="ttname"><a href="class_window.html#ac877b031e11ba0b517a8b1db3c315175">Window::Window</a></div><div class="ttdeci">Window(const Window &amp;)=delete</div></div>
 </div><!-- fragment --></div><!-- contents -->
-<!-- start footer part -->
-<hr class="footer"/><address class="footer"><small>
-Generated by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.18.0
-</small></address>
 </div><!-- doc-content -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="dir_5a1ebc351386c6a8a02c6bc6c09c13d1.html">GraficasComputacionales3D</a></li><li class="navelem"><a href="dir_108debd75050a077194b24102a2fd4e9.html">Sandbox</a></li><li class="navelem"><a href="dir_7fd97b203f291b166136967c71737fbc.html">include</a></li><li class="navelem"><a href="_window_8h.html">Window.h</a></li>
+    <li class="footer">Generated by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.18.0 </li>
+  </ul>
+</div>
 </body>
 </html>

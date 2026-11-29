@@ -7,8 +7,12 @@
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
 <title>GraficasComputacionales3D: Class Members - Variables</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="dynsections.js"></script>
 <script type="text/javascript" src="codefolding.js"></script>
 <script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
 <script type="text/javascript" src="cookie.js"></script>
 <link href="search/search.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="search/searchdata.js"></script>
@@ -40,7 +44,7 @@ document.addEventListener('DOMContentLoaded', codefold.init);
 <script type="application/json" id="doxygen-config">
 {
   "relPath": "",
-  "generateTreeView": false,
+  "generateTreeView": true,
   "searchEngine": true,
   "serverBasedSearch": false,
   "disableIndex": false,
@@ -72,6 +76,19 @@ document.addEventListener('DOMContentLoaded', codefold.init);
   </ul>
 </div><!-- main-nav -->
 </div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded',() => { initNavTree('functions_vars_m.html','',''); });
+</script>
+<div id="container">
 <div id="doc-content">
 <!-- window showing the filter options -->
 <div id="MSearchSelectWindow">
@@ -101,17 +118,21 @@ document.addEventListener('DOMContentLoaded', codefold.init);
 <li>m_async&#160;:&#160;<a class="el" href="class_wave_bank_reader_1_1_impl.html#ab8f389a1facf854c0f4732dc13ec367e">DirectX::WaveBankReader::Impl</a></li>
 <li>m_buffer&#160;:&#160;<a class="el" href="class_buffer.html#a7cd370bc7f3eba762ae7140804619bbf">Buffer</a></li>
 <li>m_data&#160;:&#160;<a class="el" href="class_wave_bank_reader_1_1_impl.html#a67df206186ec44d748c0ee8e445dc74b">DirectX::WaveBankReader::Impl</a></li>
+<li>m_DepthStencilView&#160;:&#160;<a class="el" href="class_depth_stencil_view.html#ae54a1341f2e84ec177db6ef5eb2e0465">DepthStencilView</a></li>
 <li>m_event&#160;:&#160;<a class="el" href="class_wave_bank_reader_1_1_impl.html#adf56e31e39352f85d3f913f08e0cfc3b">DirectX::WaveBankReader::Impl</a></li>
 <li>m_header&#160;:&#160;<a class="el" href="class_wave_bank_reader_1_1_impl.html#a6049cfcc1c1c5e6cae8d57ef3671fe3d">DirectX::WaveBankReader::Impl</a></li>
 <li>m_index&#160;:&#160;<a class="el" href="class_mesh_component.html#a3a6c10b4fdcd60870e052d1b62c72683">MeshComponent</a></li>
+<li>m_InputLayout&#160;:&#160;<a class="el" href="class_shader_program.html#abef5d376b2e4a531df8b15d00fe2af2b">ShaderProgram</a></li>
 <li>m_localTransform&#160;:&#160;<a class="el" href="class_mesh_component.html#abef97d75bf23084872e799db799326ad">MeshComponent</a></li>
 <li>m_name&#160;:&#160;<a class="el" href="class_mesh_component.html#aca93105715e4c0db20da9bef44f9419e">MeshComponent</a></li>
 <li>m_names&#160;:&#160;<a class="el" href="class_wave_bank_reader_1_1_impl.html#a30297e6512c5cfa4d6c8225c01a5a079">DirectX::WaveBankReader::Impl</a></li>
 <li>m_numIndex&#160;:&#160;<a class="el" href="class_mesh_component.html#aa049bdc296f10d4700dceb2659c47051">MeshComponent</a></li>
 <li>m_numVertex&#160;:&#160;<a class="el" href="class_mesh_component.html#a1c9a3212ca4c3ebd52c536d8e874ea14">MeshComponent</a></li>
+<li>m_PixelShader&#160;:&#160;<a class="el" href="class_shader_program.html#a30da3d39a0c85d072c9b2c604e8f1abd">ShaderProgram</a></li>
 <li>m_prepared&#160;:&#160;<a class="el" href="class_wave_bank_reader_1_1_impl.html#a9e75ee6e869da6ffebb1178ea6cec3ea">DirectX::WaveBankReader::Impl</a></li>
 <li>m_request&#160;:&#160;<a class="el" href="class_wave_bank_reader_1_1_impl.html#a3d37a0db5d9e58a48b896bd4ef8fe13c">DirectX::WaveBankReader::Impl</a></li>
 <li>m_vertex&#160;:&#160;<a class="el" href="class_mesh_component.html#a12fc8f322e5e13636ac873bffa69019d">MeshComponent</a></li>
+<li>m_VertexShader&#160;:&#160;<a class="el" href="class_shader_program.html#a1a50d5b877e711965c9c52eacf0f1840">ShaderProgram</a></li>
 <li>mapping&#160;:&#160;<a class="el" href="class_environment_map_effect_1_1_impl.html#aac34c5502f12728bcce02f70676d27a9">DirectX::EnvironmentMapEffect::Impl</a></li>
 <li>masterChannelMask&#160;:&#160;<a class="el" href="class_audio_engine_1_1_impl.html#aca16f7b349e93b2437713bf0327c08de">DirectX::AudioEngine::Impl</a></li>
 <li>masterChannels&#160;:&#160;<a class="el" href="class_audio_engine_1_1_impl.html#a18f6dc6bab102c6b3b94b1018697f98c">DirectX::AudioEngine::Impl</a></li>
@@ -203,10 +224,13 @@ document.addEventListener('DOMContentLoaded', codefold.init);
 <li>mX3DCalcFlags&#160;:&#160;<a class="el" href="class_audio_engine_1_1_impl.html#aebbe1ed0751e43b0206f8c91c474c1d6">DirectX::AudioEngine::Impl</a></li>
 </ul>
 </div><!-- contents -->
-<!-- start footer part -->
-<hr class="footer"/><address class="footer"><small>
-Generated by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.18.0
-</small></address>
 </div><!-- doc-content -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="footer">Generated by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.18.0 </li>
+  </ul>
+</div>
 </body>
 </html>

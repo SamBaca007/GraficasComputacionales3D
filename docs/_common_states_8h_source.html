@@ -7,8 +7,12 @@
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
 <title>GraficasComputacionales3D: GraficasComputacionales3D/ThirdParties/DirectXTK/Inc/CommonStates.h Source File</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="dynsections.js"></script>
 <script type="text/javascript" src="codefolding.js"></script>
 <script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
 <script type="text/javascript" src="cookie.js"></script>
 <link href="search/search.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="search/searchdata.js"></script>
@@ -40,7 +44,7 @@ document.addEventListener('DOMContentLoaded', codefold.init);
 <script type="application/json" id="doxygen-config">
 {
   "relPath": "",
-  "generateTreeView": false,
+  "generateTreeView": true,
   "searchEngine": true,
   "serverBasedSearch": false,
   "disableIndex": false,
@@ -71,6 +75,21 @@ document.addEventListener('DOMContentLoaded', codefold.init);
     </li>
   </ul>
 </div><!-- main-nav -->
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded',() => { initNavTree('_common_states_8h_source.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
 <!-- window showing the filter options -->
 <div id="MSearchSelectWindow">
 </div>
@@ -89,12 +108,6 @@ document.addEventListener('DOMContentLoaded', codefold.init);
 </div>
 </div>
 
-<div id="nav-path" class="navpath">
-  <ul>
-<li class="navelem"><a href="dir_5a1ebc351386c6a8a02c6bc6c09c13d1.html">GraficasComputacionales3D</a></li><li class="navelem"><a href="dir_34239c5273054c4a43711ed6f5e71911.html">ThirdParties</a></li><li class="navelem"><a href="dir_3ce12abf98c1169433d2fd95295b81f2.html">DirectXTK</a></li><li class="navelem"><a href="dir_adfcde92c91ca93d737d962f24d58e1e.html">Inc</a></li>  </ul>
-</div>
-</div><!-- top -->
-<div id="doc-content">
 <div class="header">
   <div class="headertitle"><div class="title">CommonStates.h</div></div>
 </div><!--header-->
@@ -191,36 +204,40 @@ document.addEventListener('DOMContentLoaded', codefold.init);
 </div>
 <div class="line"><a id="l00089" name="l00089"></a><span class="lineno">   89</span>    }</div>
 <div class="line"><a id="l00090" name="l00090"></a><span class="lineno">   90</span>}</div>
-<div class="ttc" id="a_sound_common_8h_html_ad40e6cf0b6fc56ca63e1e1d41a96ef74"><div class="ttname"><a href="_sound_common_8h.html#ad40e6cf0b6fc56ca63e1e1d41a96ef74">DIRECTX_TOOLKIT_API</a></div><div class="ttdeci">#define DIRECTX_TOOLKIT_API</div><div class="ttdef"><b>Definition</b> SoundCommon.h:44</div></div>
-<div class="ttc" id="aclass_direct_x_1_1_d_x11_1_1_common_states_html"><div class="ttname"><a href="class_direct_x_1_1_d_x11_1_1_common_states.html">DirectX::CommonStates</a></div><div class="ttdef"><b>Definition</b> CommonStates.h:44</div></div>
-<div class="ttc" id="aclass_direct_x_1_1_d_x11_1_1_common_states_html_a0878d8eee763d8a339fc1917aee36029"><div class="ttname"><a href="class_direct_x_1_1_d_x11_1_1_common_states.html#a0878d8eee763d8a339fc1917aee36029">DirectX::DX11::CommonStates::NonPremultiplied</a></div><div class="ttdeci">DIRECTX_TOOLKIT_API ID3D11BlendState *__cdecl NonPremultiplied() const</div><div class="ttdef"><b>Definition</b> CommonStates.cpp:234</div></div>
-<div class="ttc" id="aclass_direct_x_1_1_d_x11_1_1_common_states_html_a0989deb7dbe6fed9b1318c23b7335991"><div class="ttname"><a href="class_direct_x_1_1_d_x11_1_1_common_states.html#a0989deb7dbe6fed9b1318c23b7335991">DirectX::DX11::CommonStates::PointWrap</a></div><div class="ttdeci">DIRECTX_TOOLKIT_API ID3D11SamplerState *__cdecl PointWrap() const</div><div class="ttdef"><b>Definition</b> CommonStates.cpp:336</div></div>
-<div class="ttc" id="aclass_direct_x_1_1_d_x11_1_1_common_states_html_a0aadfcb2a4c85e5c922c84f799ba6e5d"><div class="ttname"><a href="class_direct_x_1_1_d_x11_1_1_common_states.html#a0aadfcb2a4c85e5c922c84f799ba6e5d">DirectX::DX11::CommonStates::Wireframe</a></div><div class="ttdeci">DIRECTX_TOOLKIT_API ID3D11RasterizerState *__cdecl Wireframe() const</div><div class="ttdef"><b>Definition</b> CommonStates.cpp:323</div></div>
-<div class="ttc" id="aclass_direct_x_1_1_d_x11_1_1_common_states_html_a10363e02ed3ef10f84522bf31dc8fec4"><div class="ttname"><a href="class_direct_x_1_1_d_x11_1_1_common_states.html#a10363e02ed3ef10f84522bf31dc8fec4">DirectX::DX11::CommonStates::DepthDefault</a></div><div class="ttdeci">DIRECTX_TOOLKIT_API ID3D11DepthStencilState *__cdecl DepthDefault() const</div><div class="ttdef"><b>Definition</b> CommonStates.cpp:256</div></div>
-<div class="ttc" id="aclass_direct_x_1_1_d_x11_1_1_common_states_html_a15ed5a0ee1178eb6ddb40b8ef0449d15"><div class="ttname"><a href="class_direct_x_1_1_d_x11_1_1_common_states.html#a15ed5a0ee1178eb6ddb40b8ef0449d15">DirectX::DX11::CommonStates::DepthReadReverseZ</a></div><div class="ttdeci">DIRECTX_TOOLKIT_API ID3D11DepthStencilState *__cdecl DepthReadReverseZ() const</div><div class="ttdef"><b>Definition</b> CommonStates.cpp:283</div></div>
-<div class="ttc" id="aclass_direct_x_1_1_d_x11_1_1_common_states_html_a44fd114ca1a400d6d33a073636648433"><div class="ttname"><a href="class_direct_x_1_1_d_x11_1_1_common_states.html#a44fd114ca1a400d6d33a073636648433">DirectX::DX11::CommonStates::PointClamp</a></div><div class="ttdeci">DIRECTX_TOOLKIT_API ID3D11SamplerState *__cdecl PointClamp() const</div><div class="ttdef"><b>Definition</b> CommonStates.cpp:345</div></div>
-<div class="ttc" id="aclass_direct_x_1_1_d_x11_1_1_common_states_html_a45d20cf718edb7080b3d21cff9a35669"><div class="ttname"><a href="class_direct_x_1_1_d_x11_1_1_common_states.html#a45d20cf718edb7080b3d21cff9a35669">DirectX::DX11::CommonStates::LinearClamp</a></div><div class="ttdeci">DIRECTX_TOOLKIT_API ID3D11SamplerState *__cdecl LinearClamp() const</div><div class="ttdef"><b>Definition</b> CommonStates.cpp:363</div></div>
+<div class="ttc" id="a_sound_common_8h_html_ad40e6cf0b6fc56ca63e1e1d41a96ef74"><div class="ttname"><a href="_sound_common_8h.html#ad40e6cf0b6fc56ca63e1e1d41a96ef74">DIRECTX_TOOLKIT_API</a></div><div class="ttdeci">#define DIRECTX_TOOLKIT_API</div><div class="ttdef"><b>Definition</b> <a href="_sound_common_8h_source.html#l00044">SoundCommon.h:44</a></div></div>
+<div class="ttc" id="aclass_direct_x_1_1_d_x11_1_1_common_states_html"><div class="ttname"><a href="class_direct_x_1_1_d_x11_1_1_common_states.html">DirectX::CommonStates</a></div><div class="ttdef"><b>Definition</b> <a href="#l00043">CommonStates.h:44</a></div></div>
+<div class="ttc" id="aclass_direct_x_1_1_d_x11_1_1_common_states_html_a0878d8eee763d8a339fc1917aee36029"><div class="ttname"><a href="class_direct_x_1_1_d_x11_1_1_common_states.html#a0878d8eee763d8a339fc1917aee36029">DirectX::DX11::CommonStates::NonPremultiplied</a></div><div class="ttdeci">DIRECTX_TOOLKIT_API ID3D11BlendState *__cdecl NonPremultiplied() const</div><div class="ttdef"><b>Definition</b> <a href="_common_states_8cpp_source.html#l00234">CommonStates.cpp:234</a></div></div>
+<div class="ttc" id="aclass_direct_x_1_1_d_x11_1_1_common_states_html_a0989deb7dbe6fed9b1318c23b7335991"><div class="ttname"><a href="class_direct_x_1_1_d_x11_1_1_common_states.html#a0989deb7dbe6fed9b1318c23b7335991">DirectX::DX11::CommonStates::PointWrap</a></div><div class="ttdeci">DIRECTX_TOOLKIT_API ID3D11SamplerState *__cdecl PointWrap() const</div><div class="ttdef"><b>Definition</b> <a href="_common_states_8cpp_source.html#l00336">CommonStates.cpp:336</a></div></div>
+<div class="ttc" id="aclass_direct_x_1_1_d_x11_1_1_common_states_html_a0aadfcb2a4c85e5c922c84f799ba6e5d"><div class="ttname"><a href="class_direct_x_1_1_d_x11_1_1_common_states.html#a0aadfcb2a4c85e5c922c84f799ba6e5d">DirectX::DX11::CommonStates::Wireframe</a></div><div class="ttdeci">DIRECTX_TOOLKIT_API ID3D11RasterizerState *__cdecl Wireframe() const</div><div class="ttdef"><b>Definition</b> <a href="_common_states_8cpp_source.html#l00323">CommonStates.cpp:323</a></div></div>
+<div class="ttc" id="aclass_direct_x_1_1_d_x11_1_1_common_states_html_a10363e02ed3ef10f84522bf31dc8fec4"><div class="ttname"><a href="class_direct_x_1_1_d_x11_1_1_common_states.html#a10363e02ed3ef10f84522bf31dc8fec4">DirectX::DX11::CommonStates::DepthDefault</a></div><div class="ttdeci">DIRECTX_TOOLKIT_API ID3D11DepthStencilState *__cdecl DepthDefault() const</div><div class="ttdef"><b>Definition</b> <a href="_common_states_8cpp_source.html#l00256">CommonStates.cpp:256</a></div></div>
+<div class="ttc" id="aclass_direct_x_1_1_d_x11_1_1_common_states_html_a15ed5a0ee1178eb6ddb40b8ef0449d15"><div class="ttname"><a href="class_direct_x_1_1_d_x11_1_1_common_states.html#a15ed5a0ee1178eb6ddb40b8ef0449d15">DirectX::DX11::CommonStates::DepthReadReverseZ</a></div><div class="ttdeci">DIRECTX_TOOLKIT_API ID3D11DepthStencilState *__cdecl DepthReadReverseZ() const</div><div class="ttdef"><b>Definition</b> <a href="_common_states_8cpp_source.html#l00283">CommonStates.cpp:283</a></div></div>
+<div class="ttc" id="aclass_direct_x_1_1_d_x11_1_1_common_states_html_a44fd114ca1a400d6d33a073636648433"><div class="ttname"><a href="class_direct_x_1_1_d_x11_1_1_common_states.html#a44fd114ca1a400d6d33a073636648433">DirectX::DX11::CommonStates::PointClamp</a></div><div class="ttdeci">DIRECTX_TOOLKIT_API ID3D11SamplerState *__cdecl PointClamp() const</div><div class="ttdef"><b>Definition</b> <a href="_common_states_8cpp_source.html#l00345">CommonStates.cpp:345</a></div></div>
+<div class="ttc" id="aclass_direct_x_1_1_d_x11_1_1_common_states_html_a45d20cf718edb7080b3d21cff9a35669"><div class="ttname"><a href="class_direct_x_1_1_d_x11_1_1_common_states.html#a45d20cf718edb7080b3d21cff9a35669">DirectX::DX11::CommonStates::LinearClamp</a></div><div class="ttdeci">DIRECTX_TOOLKIT_API ID3D11SamplerState *__cdecl LinearClamp() const</div><div class="ttdef"><b>Definition</b> <a href="_common_states_8cpp_source.html#l00363">CommonStates.cpp:363</a></div></div>
 <div class="ttc" id="aclass_direct_x_1_1_d_x11_1_1_common_states_html_a4ed616bcd479535fe9e3b5a308da2940"><div class="ttname"><a href="class_direct_x_1_1_d_x11_1_1_common_states.html#a4ed616bcd479535fe9e3b5a308da2940">DirectX::DX11::CommonStates::CommonStates</a></div><div class="ttdeci">DIRECTX_TOOLKIT_API CommonStates(CommonStates &amp;&amp;) noexcept</div></div>
-<div class="ttc" id="aclass_direct_x_1_1_d_x11_1_1_common_states_html_a662305468e51629b7f612dbab0f75491"><div class="ttname"><a href="class_direct_x_1_1_d_x11_1_1_common_states.html#a662305468e51629b7f612dbab0f75491">DirectX::DX11::CommonStates::CommonStates</a></div><div class="ttdeci">DIRECTX_TOOLKIT_API CommonStates(_In_ ID3D11Device *device)</div><div class="ttdef"><b>Definition</b> CommonStates.cpp:189</div></div>
-<div class="ttc" id="aclass_direct_x_1_1_d_x11_1_1_common_states_html_a6dc86b4b4b6198e862f21a21010128f9"><div class="ttname"><a href="class_direct_x_1_1_d_x11_1_1_common_states.html#a6dc86b4b4b6198e862f21a21010128f9">DirectX::DX11::CommonStates::DepthRead</a></div><div class="ttdeci">DIRECTX_TOOLKIT_API ID3D11DepthStencilState *__cdecl DepthRead() const</div><div class="ttdef"><b>Definition</b> CommonStates.cpp:265</div></div>
-<div class="ttc" id="aclass_direct_x_1_1_d_x11_1_1_common_states_html_a8c252a4eba819f3833cab266ad795908"><div class="ttname"><a href="class_direct_x_1_1_d_x11_1_1_common_states.html#a8c252a4eba819f3833cab266ad795908">DirectX::DX11::CommonStates::LinearWrap</a></div><div class="ttdeci">DIRECTX_TOOLKIT_API ID3D11SamplerState *__cdecl LinearWrap() const</div><div class="ttdef"><b>Definition</b> CommonStates.cpp:354</div></div>
-<div class="ttc" id="aclass_direct_x_1_1_d_x11_1_1_common_states_html_a940252b26baea4a98d95fcb3474079aa"><div class="ttname"><a href="class_direct_x_1_1_d_x11_1_1_common_states.html#a940252b26baea4a98d95fcb3474079aa">DirectX::DX11::CommonStates::AnisotropicWrap</a></div><div class="ttdeci">DIRECTX_TOOLKIT_API ID3D11SamplerState *__cdecl AnisotropicWrap() const</div><div class="ttdef"><b>Definition</b> CommonStates.cpp:372</div></div>
-<div class="ttc" id="aclass_direct_x_1_1_d_x11_1_1_common_states_html_aa656b9a4449887973370d25c910b2b4b"><div class="ttname"><a href="class_direct_x_1_1_d_x11_1_1_common_states.html#aa656b9a4449887973370d25c910b2b4b">DirectX::DX11::CommonStates::CullNone</a></div><div class="ttdeci">DIRECTX_TOOLKIT_API ID3D11RasterizerState *__cdecl CullNone() const</div><div class="ttdef"><b>Definition</b> CommonStates.cpp:296</div></div>
-<div class="ttc" id="aclass_direct_x_1_1_d_x11_1_1_common_states_html_aa97051e2150b1d508f80236853d10ed3"><div class="ttname"><a href="class_direct_x_1_1_d_x11_1_1_common_states.html#aa97051e2150b1d508f80236853d10ed3">DirectX::DX11::CommonStates::CullCounterClockwise</a></div><div class="ttdeci">DIRECTX_TOOLKIT_API ID3D11RasterizerState *__cdecl CullCounterClockwise() const</div><div class="ttdef"><b>Definition</b> CommonStates.cpp:314</div></div>
-<div class="ttc" id="aclass_direct_x_1_1_d_x11_1_1_common_states_html_ab86d9298b69e6841689a26952d7ae91d"><div class="ttname"><a href="class_direct_x_1_1_d_x11_1_1_common_states.html#ab86d9298b69e6841689a26952d7ae91d">DirectX::DX11::CommonStates::Opaque</a></div><div class="ttdeci">DIRECTX_TOOLKIT_API ID3D11BlendState *__cdecl Opaque() const</div><div class="ttdef"><b>Definition</b> CommonStates.cpp:207</div></div>
-<div class="ttc" id="aclass_direct_x_1_1_d_x11_1_1_common_states_html_ad03de5bb77ef98000217efd5e4d5cf30"><div class="ttname"><a href="class_direct_x_1_1_d_x11_1_1_common_states.html#ad03de5bb77ef98000217efd5e4d5cf30">DirectX::DX11::CommonStates::AlphaBlend</a></div><div class="ttdeci">DIRECTX_TOOLKIT_API ID3D11BlendState *__cdecl AlphaBlend() const</div><div class="ttdef"><b>Definition</b> CommonStates.cpp:216</div></div>
-<div class="ttc" id="aclass_direct_x_1_1_d_x11_1_1_common_states_html_adccf48da516f84645d961faa6c191502"><div class="ttname"><a href="class_direct_x_1_1_d_x11_1_1_common_states.html#adccf48da516f84645d961faa6c191502">DirectX::DX11::CommonStates::Additive</a></div><div class="ttdeci">DIRECTX_TOOLKIT_API ID3D11BlendState *__cdecl Additive() const</div><div class="ttdef"><b>Definition</b> CommonStates.cpp:225</div></div>
-<div class="ttc" id="aclass_direct_x_1_1_d_x11_1_1_common_states_html_ade2e7ca1e110320f7e8d9108878feac5"><div class="ttname"><a href="class_direct_x_1_1_d_x11_1_1_common_states.html#ade2e7ca1e110320f7e8d9108878feac5">DirectX::DX11::CommonStates::AnisotropicClamp</a></div><div class="ttdeci">DIRECTX_TOOLKIT_API ID3D11SamplerState *__cdecl AnisotropicClamp() const</div><div class="ttdef"><b>Definition</b> CommonStates.cpp:381</div></div>
-<div class="ttc" id="aclass_direct_x_1_1_d_x11_1_1_common_states_html_ae5c8aadfc4d35180424f0815fa1551f3"><div class="ttname"><a href="class_direct_x_1_1_d_x11_1_1_common_states.html#ae5c8aadfc4d35180424f0815fa1551f3">DirectX::DX11::CommonStates::DepthReverseZ</a></div><div class="ttdeci">DIRECTX_TOOLKIT_API ID3D11DepthStencilState *__cdecl DepthReverseZ() const</div><div class="ttdef"><b>Definition</b> CommonStates.cpp:274</div></div>
-<div class="ttc" id="aclass_direct_x_1_1_d_x11_1_1_common_states_html_ae730369007e07640eb4c6e661bc8f681"><div class="ttname"><a href="class_direct_x_1_1_d_x11_1_1_common_states.html#ae730369007e07640eb4c6e661bc8f681">DirectX::DX11::CommonStates::CullClockwise</a></div><div class="ttdeci">DIRECTX_TOOLKIT_API ID3D11RasterizerState *__cdecl CullClockwise() const</div><div class="ttdef"><b>Definition</b> CommonStates.cpp:305</div></div>
-<div class="ttc" id="aclass_direct_x_1_1_d_x11_1_1_common_states_html_aea93e2cf7b89038b47febdc99e435906"><div class="ttname"><a href="class_direct_x_1_1_d_x11_1_1_common_states.html#aea93e2cf7b89038b47febdc99e435906">DirectX::DX11::CommonStates::DepthNone</a></div><div class="ttdeci">DIRECTX_TOOLKIT_API ID3D11DepthStencilState *__cdecl DepthNone() const</div><div class="ttdef"><b>Definition</b> CommonStates.cpp:247</div></div>
-<div class="ttc" id="anamespace_direct_x_html"><div class="ttname"><a href="namespace_direct_x.html">DirectX</a></div><div class="ttdef"><b>Definition</b> SoundCommon.h:50</div></div>
-<div class="ttc" id="anamespacestd_html"><div class="ttname"><a href="namespacestd.html">std</a></div><div class="ttdef"><b>Definition</b> SimpleMath.h:1023</div></div>
+<div class="ttc" id="aclass_direct_x_1_1_d_x11_1_1_common_states_html_a662305468e51629b7f612dbab0f75491"><div class="ttname"><a href="class_direct_x_1_1_d_x11_1_1_common_states.html#a662305468e51629b7f612dbab0f75491">DirectX::DX11::CommonStates::CommonStates</a></div><div class="ttdeci">DIRECTX_TOOLKIT_API CommonStates(_In_ ID3D11Device *device)</div><div class="ttdef"><b>Definition</b> <a href="_common_states_8cpp_source.html#l00189">CommonStates.cpp:189</a></div></div>
+<div class="ttc" id="aclass_direct_x_1_1_d_x11_1_1_common_states_html_a6dc86b4b4b6198e862f21a21010128f9"><div class="ttname"><a href="class_direct_x_1_1_d_x11_1_1_common_states.html#a6dc86b4b4b6198e862f21a21010128f9">DirectX::DX11::CommonStates::DepthRead</a></div><div class="ttdeci">DIRECTX_TOOLKIT_API ID3D11DepthStencilState *__cdecl DepthRead() const</div><div class="ttdef"><b>Definition</b> <a href="_common_states_8cpp_source.html#l00265">CommonStates.cpp:265</a></div></div>
+<div class="ttc" id="aclass_direct_x_1_1_d_x11_1_1_common_states_html_a8c252a4eba819f3833cab266ad795908"><div class="ttname"><a href="class_direct_x_1_1_d_x11_1_1_common_states.html#a8c252a4eba819f3833cab266ad795908">DirectX::DX11::CommonStates::LinearWrap</a></div><div class="ttdeci">DIRECTX_TOOLKIT_API ID3D11SamplerState *__cdecl LinearWrap() const</div><div class="ttdef"><b>Definition</b> <a href="_common_states_8cpp_source.html#l00354">CommonStates.cpp:354</a></div></div>
+<div class="ttc" id="aclass_direct_x_1_1_d_x11_1_1_common_states_html_a940252b26baea4a98d95fcb3474079aa"><div class="ttname"><a href="class_direct_x_1_1_d_x11_1_1_common_states.html#a940252b26baea4a98d95fcb3474079aa">DirectX::DX11::CommonStates::AnisotropicWrap</a></div><div class="ttdeci">DIRECTX_TOOLKIT_API ID3D11SamplerState *__cdecl AnisotropicWrap() const</div><div class="ttdef"><b>Definition</b> <a href="_common_states_8cpp_source.html#l00372">CommonStates.cpp:372</a></div></div>
+<div class="ttc" id="aclass_direct_x_1_1_d_x11_1_1_common_states_html_aa656b9a4449887973370d25c910b2b4b"><div class="ttname"><a href="class_direct_x_1_1_d_x11_1_1_common_states.html#aa656b9a4449887973370d25c910b2b4b">DirectX::DX11::CommonStates::CullNone</a></div><div class="ttdeci">DIRECTX_TOOLKIT_API ID3D11RasterizerState *__cdecl CullNone() const</div><div class="ttdef"><b>Definition</b> <a href="_common_states_8cpp_source.html#l00296">CommonStates.cpp:296</a></div></div>
+<div class="ttc" id="aclass_direct_x_1_1_d_x11_1_1_common_states_html_aa97051e2150b1d508f80236853d10ed3"><div class="ttname"><a href="class_direct_x_1_1_d_x11_1_1_common_states.html#aa97051e2150b1d508f80236853d10ed3">DirectX::DX11::CommonStates::CullCounterClockwise</a></div><div class="ttdeci">DIRECTX_TOOLKIT_API ID3D11RasterizerState *__cdecl CullCounterClockwise() const</div><div class="ttdef"><b>Definition</b> <a href="_common_states_8cpp_source.html#l00314">CommonStates.cpp:314</a></div></div>
+<div class="ttc" id="aclass_direct_x_1_1_d_x11_1_1_common_states_html_ab86d9298b69e6841689a26952d7ae91d"><div class="ttname"><a href="class_direct_x_1_1_d_x11_1_1_common_states.html#ab86d9298b69e6841689a26952d7ae91d">DirectX::DX11::CommonStates::Opaque</a></div><div class="ttdeci">DIRECTX_TOOLKIT_API ID3D11BlendState *__cdecl Opaque() const</div><div class="ttdef"><b>Definition</b> <a href="_common_states_8cpp_source.html#l00207">CommonStates.cpp:207</a></div></div>
+<div class="ttc" id="aclass_direct_x_1_1_d_x11_1_1_common_states_html_ad03de5bb77ef98000217efd5e4d5cf30"><div class="ttname"><a href="class_direct_x_1_1_d_x11_1_1_common_states.html#ad03de5bb77ef98000217efd5e4d5cf30">DirectX::DX11::CommonStates::AlphaBlend</a></div><div class="ttdeci">DIRECTX_TOOLKIT_API ID3D11BlendState *__cdecl AlphaBlend() const</div><div class="ttdef"><b>Definition</b> <a href="_common_states_8cpp_source.html#l00216">CommonStates.cpp:216</a></div></div>
+<div class="ttc" id="aclass_direct_x_1_1_d_x11_1_1_common_states_html_adccf48da516f84645d961faa6c191502"><div class="ttname"><a href="class_direct_x_1_1_d_x11_1_1_common_states.html#adccf48da516f84645d961faa6c191502">DirectX::DX11::CommonStates::Additive</a></div><div class="ttdeci">DIRECTX_TOOLKIT_API ID3D11BlendState *__cdecl Additive() const</div><div class="ttdef"><b>Definition</b> <a href="_common_states_8cpp_source.html#l00225">CommonStates.cpp:225</a></div></div>
+<div class="ttc" id="aclass_direct_x_1_1_d_x11_1_1_common_states_html_ade2e7ca1e110320f7e8d9108878feac5"><div class="ttname"><a href="class_direct_x_1_1_d_x11_1_1_common_states.html#ade2e7ca1e110320f7e8d9108878feac5">DirectX::DX11::CommonStates::AnisotropicClamp</a></div><div class="ttdeci">DIRECTX_TOOLKIT_API ID3D11SamplerState *__cdecl AnisotropicClamp() const</div><div class="ttdef"><b>Definition</b> <a href="_common_states_8cpp_source.html#l00381">CommonStates.cpp:381</a></div></div>
+<div class="ttc" id="aclass_direct_x_1_1_d_x11_1_1_common_states_html_ae5c8aadfc4d35180424f0815fa1551f3"><div class="ttname"><a href="class_direct_x_1_1_d_x11_1_1_common_states.html#ae5c8aadfc4d35180424f0815fa1551f3">DirectX::DX11::CommonStates::DepthReverseZ</a></div><div class="ttdeci">DIRECTX_TOOLKIT_API ID3D11DepthStencilState *__cdecl DepthReverseZ() const</div><div class="ttdef"><b>Definition</b> <a href="_common_states_8cpp_source.html#l00274">CommonStates.cpp:274</a></div></div>
+<div class="ttc" id="aclass_direct_x_1_1_d_x11_1_1_common_states_html_ae730369007e07640eb4c6e661bc8f681"><div class="ttname"><a href="class_direct_x_1_1_d_x11_1_1_common_states.html#ae730369007e07640eb4c6e661bc8f681">DirectX::DX11::CommonStates::CullClockwise</a></div><div class="ttdeci">DIRECTX_TOOLKIT_API ID3D11RasterizerState *__cdecl CullClockwise() const</div><div class="ttdef"><b>Definition</b> <a href="_common_states_8cpp_source.html#l00305">CommonStates.cpp:305</a></div></div>
+<div class="ttc" id="aclass_direct_x_1_1_d_x11_1_1_common_states_html_aea93e2cf7b89038b47febdc99e435906"><div class="ttname"><a href="class_direct_x_1_1_d_x11_1_1_common_states.html#aea93e2cf7b89038b47febdc99e435906">DirectX::DX11::CommonStates::DepthNone</a></div><div class="ttdeci">DIRECTX_TOOLKIT_API ID3D11DepthStencilState *__cdecl DepthNone() const</div><div class="ttdef"><b>Definition</b> <a href="_common_states_8cpp_source.html#l00247">CommonStates.cpp:247</a></div></div>
+<div class="ttc" id="anamespace_direct_x_html"><div class="ttname"><a href="namespace_direct_x.html">DirectX</a></div><div class="ttdef"><b>Definition</b> <a href="_sound_common_8h_source.html#l00049">SoundCommon.h:50</a></div></div>
+<div class="ttc" id="anamespacestd_html"><div class="ttname"><a href="namespacestd.html">std</a></div><div class="ttdef"><b>Definition</b> <a href="_simple_math_8h_source.html#l01022">SimpleMath.h:1023</a></div></div>
 </div><!-- fragment --></div><!-- contents -->
-<!-- start footer part -->
-<hr class="footer"/><address class="footer"><small>
-Generated by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.18.0
-</small></address>
 </div><!-- doc-content -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="dir_5a1ebc351386c6a8a02c6bc6c09c13d1.html">GraficasComputacionales3D</a></li><li class="navelem"><a href="dir_34239c5273054c4a43711ed6f5e71911.html">ThirdParties</a></li><li class="navelem"><a href="dir_3ce12abf98c1169433d2fd95295b81f2.html">DirectXTK</a></li><li class="navelem"><a href="dir_adfcde92c91ca93d737d962f24d58e1e.html">Inc</a></li><li class="navelem"><a href="_common_states_8h.html">CommonStates.h</a></li>
+    <li class="footer">Generated by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.18.0 </li>
+  </ul>
+</div>
 </body>
 </html>

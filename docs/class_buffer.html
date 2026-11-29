@@ -7,8 +7,12 @@
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
 <title>GraficasComputacionales3D: Buffer Class Reference</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="dynsections.js"></script>
 <script type="text/javascript" src="codefolding.js"></script>
 <script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
 <script type="text/javascript" src="cookie.js"></script>
 <link href="search/search.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="search/searchdata.js"></script>
@@ -40,7 +44,7 @@ document.addEventListener('DOMContentLoaded', codefold.init);
 <script type="application/json" id="doxygen-config">
 {
   "relPath": "",
-  "generateTreeView": false,
+  "generateTreeView": true,
   "searchEngine": true,
   "serverBasedSearch": false,
   "disableIndex": false,
@@ -71,6 +75,21 @@ document.addEventListener('DOMContentLoaded', codefold.init);
     </li>
   </ul>
 </div><!-- main-nav -->
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded',() => { initNavTree('class_buffer.html','','class_buffer-members'); });
+</script>
+<div id="container">
+<div id="doc-content">
 <!-- window showing the filter options -->
 <div id="MSearchSelectWindow">
 </div>
@@ -89,13 +108,7 @@ document.addEventListener('DOMContentLoaded', codefold.init);
 </div>
 </div>
 
-</div><!-- top -->
-<div id="doc-content">
 <div class="header">
-  <div class="summary">
-<a href="#pub-methods">Public Member Functions</a> &#124;
-<a href="#pub-attribs">Public Attributes</a> &#124;
-<a href="class_buffer-members.html">List of all members</a>  </div>
   <div class="headertitle"><div class="title">Buffer Class Reference</div></div>
 </div><!--header-->
 <div class="contents">
@@ -112,21 +125,21 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:ae2f3fc08c4a74c7f3b4437af4dd03ed5" id="r_ae2f3fc08c4a74c7f3b4437af4dd03ed5"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#ae2f3fc08c4a74c7f3b4437af4dd03ed5">~Buffer</a> ()=default</td></tr>
 <tr class="memdesc:ae2f3fc08c4a74c7f3b4437af4dd03ed5"><td class="mdescLeft">&#160;</td><td class="mdescRight">Destructor por defecto.  <br /></td></tr>
 <tr class="memitem:a38292a603c7858826064b70a111ab9ad" id="r_a38292a603c7858826064b70a111ab9ad"><td class="memItemLeft">HRESULT&#160;</td><td class="memItemRight"><a class="el" href="#a38292a603c7858826064b70a111ab9ad">init</a> (<a class="el" href="class_device.html">Device</a> &amp;device, const <a class="el" href="class_mesh_component.html">MeshComponent</a> &amp;mesh, unsigned int bindFlag)</td></tr>
-<tr class="memdesc:a38292a603c7858826064b70a111ab9ad"><td class="mdescLeft">&#160;</td><td class="mdescRight">Inicializa un buffer a partir de la informaciÛn de un <a class="el" href="class_mesh_component.html" title="Componente que almacena la informaciÛn geomÈtrica de un modelo 3D.">MeshComponent</a>.  <br /></td></tr>
+<tr class="memdesc:a38292a603c7858826064b70a111ab9ad"><td class="mdescLeft">&#160;</td><td class="mdescRight">Inicializa un buffer a partir de la informaci√≥n de un <a class="el" href="class_mesh_component.html" title="Componente que almacena la informaci√≥n geom√©trica de un modelo 3D.">MeshComponent</a>.  <br /></td></tr>
 <tr class="memitem:a2191a1b19c8ceb1f7e3df9f1521ef717" id="r_a2191a1b19c8ceb1f7e3df9f1521ef717"><td class="memItemLeft">HRESULT&#160;</td><td class="memItemRight"><a class="el" href="#a2191a1b19c8ceb1f7e3df9f1521ef717">init</a> (<a class="el" href="class_device.html">Device</a> &amp;device, unsigned int ByteWidth)</td></tr>
-<tr class="memdesc:a2191a1b19c8ceb1f7e3df9f1521ef717"><td class="mdescLeft">&#160;</td><td class="mdescRight">Inicializa un buffer vacÌo especificando ˙nicamente su tamaÒo.  <br /></td></tr>
+<tr class="memdesc:a2191a1b19c8ceb1f7e3df9f1521ef717"><td class="mdescLeft">&#160;</td><td class="mdescRight">Inicializa un buffer vac√≠o especificando √∫nicamente su tama√±o.  <br /></td></tr>
 <tr class="memitem:a246363f9412b48c01dd7a75d08c793ca" id="r_a246363f9412b48c01dd7a75d08c793ca"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a246363f9412b48c01dd7a75d08c793ca">update</a> (<a class="el" href="class_device_context.html">DeviceContext</a> &amp;deviceContext, ID3D11Resource *pDstResource, unsigned int DstSubresource, const D3D11_BOX *pDstBox, const void *pSrcData, unsigned int SrcRowPitch, unsigned int SrcDepthPitch)</td></tr>
-<tr class="memdesc:a246363f9412b48c01dd7a75d08c793ca"><td class="mdescLeft">&#160;</td><td class="mdescRight">Actualiza los datos del buffer enviando nueva informaciÛn a la VRAM.  <br /></td></tr>
+<tr class="memdesc:a246363f9412b48c01dd7a75d08c793ca"><td class="mdescLeft">&#160;</td><td class="mdescRight">Actualiza los datos del buffer enviando nueva informaci√≥n a la VRAM.  <br /></td></tr>
 <tr class="memitem:a5beead86521e875016731a77c6af08f6" id="r_a5beead86521e875016731a77c6af08f6"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a5beead86521e875016731a77c6af08f6">render</a> (<a class="el" href="class_device_context.html">DeviceContext</a> &amp;deviceContext, unsigned int startSlot, unsigned int numBuffers, bool setPixelShader=false, DXGI_FORMAT format=DXGI_FORMAT_UNKNOWN)</td></tr>
-<tr class="memdesc:a5beead86521e875016731a77c6af08f6"><td class="mdescLeft">&#160;</td><td class="mdescRight">Enlaza el buffer al pipeline gr·fico para el renderizado.  <br /></td></tr>
+<tr class="memdesc:a5beead86521e875016731a77c6af08f6"><td class="mdescLeft">&#160;</td><td class="mdescRight">Enlaza el buffer al pipeline gr√°fico para el renderizado.  <br /></td></tr>
 <tr class="memitem:ac7345574d2ad0202f9e1e745df6519d3" id="r_ac7345574d2ad0202f9e1e745df6519d3"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#ac7345574d2ad0202f9e1e745df6519d3">destroy</a> ()</td></tr>
 <tr class="memdesc:ac7345574d2ad0202f9e1e745df6519d3"><td class="mdescLeft">&#160;</td><td class="mdescRight">Libera la memoria del buffer y destruye el recurso de Direct3D.  <br /></td></tr>
 <tr class="memitem:abad02cdf8a26777d2ccfa881c8525a0d" id="r_abad02cdf8a26777d2ccfa881c8525a0d"><td class="memItemLeft">HRESULT&#160;</td><td class="memItemRight"><a class="el" href="#abad02cdf8a26777d2ccfa881c8525a0d">CreateBuffer</a> (<a class="el" href="class_device.html">Device</a> &amp;device, D3D11_BUFFER_DESC &amp;desc, D3D11_SUBRESOURCE_DATA *initData)</td></tr>
-<tr class="memdesc:abad02cdf8a26777d2ccfa881c8525a0d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Crea directamente el buffer de D3D11 usando su descripciÛn y datos iniciales.  <br /></td></tr>
+<tr class="memdesc:abad02cdf8a26777d2ccfa881c8525a0d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Crea directamente el buffer de D3D11 usando su descripci√≥n y datos iniciales.  <br /></td></tr>
 <tr class="memitem:a93c0a1c188859e03effe5a87aeeabc49" id="r_a93c0a1c188859e03effe5a87aeeabc49"><td class="memItemLeft">ID3D11Buffer *&#160;</td><td class="memItemRight"><a class="el" href="#a93c0a1c188859e03effe5a87aeeabc49">getBuffer</a> ()</td></tr>
 <tr class="memdesc:a93c0a1c188859e03effe5a87aeeabc49"><td class="mdescLeft">&#160;</td><td class="mdescRight">Obtiene el puntero directo al recurso ID3D11Buffer.  <br /></td></tr>
 <tr class="memitem:a2ec18eeb2f2ea9d4d794eb9cb2143200" id="r_a2ec18eeb2f2ea9d4d794eb9cb2143200"><td class="memItemLeft">ID3D11Buffer **&#160;</td><td class="memItemRight"><a class="el" href="#a2ec18eeb2f2ea9d4d794eb9cb2143200">getBufferAddress</a> ()</td></tr>
-<tr class="memdesc:a2ec18eeb2f2ea9d4d794eb9cb2143200"><td class="mdescLeft">&#160;</td><td class="mdescRight">Obtiene la direcciÛn de memoria del puntero del buffer (ID3D11Buffer**).  <br /></td></tr>
+<tr class="memdesc:a2ec18eeb2f2ea9d4d794eb9cb2143200"><td class="mdescLeft">&#160;</td><td class="mdescRight">Obtiene la direcci√≥n de memoria del puntero del buffer (ID3D11Buffer**).  <br /></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pub-attribs" class="groupheader"><a id="pub-attribs" name="pub-attribs"></a>
 Public Attributes</h2></td></tr>
@@ -135,7 +148,9 @@ Public Attributes</h2></td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>Clase que representa y administra un <a class="el" href="class_buffer.html" title="Clase que representa y administra un Buffer de Direct3D 11.">Buffer</a> de Direct3D 11. </p>
-<p>Facilita la creaciÛn, actualizaciÛn y enlace (binding) de diferentes tipos de buffers (<a class="el" href="struct_vertex.html" title="RepresentaciÛn en memoria de la estructura b·sica de un vÈrtice.">Vertex</a>, Index, Constant) en el pipeline gr·fico. </p>
+<p>Facilita la creaci√≥n, actualizaci√≥n y enlace (binding) de diferentes tipos de buffers (<a class="el" href="struct_vertex.html" title="Representaci√≥n en memoria de la estructura b√°sica de un v√©rtice.">Vertex</a>, Index, Constant) en el pipeline gr√°fico. </p>
+
+<p class="definition">Definition at line <a class="el" href="_buffer_8h_source.html#l00014">14</a> of file <a class="el" href="_buffer_8h_source.html">Buffer.h</a>.</p>
 </div><a name="doc-constructors" id="doc-constructors"></a><h2 id="header-doc-constructors" class="groupheader">Constructor &amp; Destructor Documentation</h2>
 <a id="a92fd371409790ee64d2ca9bdaec2dd1a" name="a92fd371409790ee64d2ca9bdaec2dd1a"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a92fd371409790ee64d2ca9bdaec2dd1a">&#9670;&#160;</a></span>Buffer()</h2>
@@ -216,26 +231,28 @@ Public Attributes</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p>Crea directamente el buffer de D3D11 usando su descripciÛn y datos iniciales. </p>
-<p>MÈtodo interno que interact˙a con la API de D3D11 para construir el buffer.</p>
+<p>Crea directamente el buffer de D3D11 usando su descripci√≥n y datos iniciales. </p>
+<p>M√©todo interno que interact√∫a con la API de D3D11 para construir el buffer.</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramname">device</td><td>Referencia al dispositivo (<a class="el" href="class_device.html" title="Clase que encapsula el dispositivo de Direct3D 11 (ID3D11Device).">Device</a>). </td></tr>
-    <tr><td class="paramname">desc</td><td>DescripciÛn completa del buffer (D3D11_BUFFER_DESC). </td></tr>
+    <tr><td class="paramname">desc</td><td>Descripci√≥n completa del buffer (D3D11_BUFFER_DESC). </td></tr>
     <tr><td class="paramname">initData</td><td>Datos iniciales a cargar en el buffer (puede ser nullptr). </td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section return"><dt>Returns</dt><dd>HRESULT CÛdigo de resultado de la operaciÛn.</dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>HRESULT C√≥digo de resultado de la operaci√≥n.</dd></dl>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">device</td><td>Dispositivo con el que se realizar· la llamada a CreateBuffer. </td></tr>
-    <tr><td class="paramname">desc</td><td>Estructura descriptiva que dicta los par·metros del buffer. </td></tr>
-    <tr><td class="paramname">initData</td><td>Estructura con la informaciÛn inicial de llenado, puede ser nullptr. </td></tr>
+    <tr><td class="paramname">device</td><td>Dispositivo con el que se realizar√° la llamada a CreateBuffer. </td></tr>
+    <tr><td class="paramname">desc</td><td>Estructura descriptiva que dicta los par√°metros del buffer. </td></tr>
+    <tr><td class="paramname">initData</td><td>Estructura con la informaci√≥n inicial de llenado, puede ser nullptr. </td></tr>
   </table>
   </dd>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>HRESULT S_OK si la API logra instanciar el recurso. </dd></dl>
+
+<p class="definition">Definition at line <a class="el" href="_buffer_8cpp_source.html#l00199">199</a> of file <a class="el" href="_buffer_8cpp_source.html">Buffer.cpp</a>.</p>
 
 </div>
 </div>
@@ -256,6 +273,8 @@ Public Attributes</h2></td></tr>
 
 <p>Libera la memoria del buffer y destruye el recurso de Direct3D. </p>
 <p>Libera de forma segura el recurso del buffer mediante la macro SAFE_RELEASE. </p>
+
+<p class="definition">Definition at line <a class="el" href="_buffer_8cpp_source.html#l00186">186</a> of file <a class="el" href="_buffer_8cpp_source.html">Buffer.cpp</a>.</p>
 
 </div>
 </div>
@@ -285,6 +304,8 @@ Public Attributes</h2></td></tr>
 <p>Obtiene el puntero directo al recurso ID3D11Buffer. </p>
 <dl class="section return"><dt>Returns</dt><dd>Puntero a ID3D11Buffer. </dd></dl>
 
+<p class="definition">Definition at line <a class="el" href="_buffer_8h_source.html#l00118">118</a> of file <a class="el" href="_buffer_8h_source.html">Buffer.h</a>.</p>
+
 </div>
 </div>
 <a id="a2ec18eeb2f2ea9d4d794eb9cb2143200" name="a2ec18eeb2f2ea9d4d794eb9cb2143200"></a>
@@ -310,8 +331,10 @@ Public Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>Obtiene la direcciÛn de memoria del puntero del buffer (ID3D11Buffer**). </p>
+<p>Obtiene la direcci√≥n de memoria del puntero del buffer (ID3D11Buffer**). </p>
 <dl class="section return"><dt>Returns</dt><dd>Puntero al puntero de ID3D11Buffer. </dd></dl>
+
+<p class="definition">Definition at line <a class="el" href="_buffer_8h_source.html#l00125">125</a> of file <a class="el" href="_buffer_8h_source.html">Buffer.h</a>.</p>
 
 </div>
 </div>
@@ -339,28 +362,30 @@ Public Attributes</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p>Inicializa un buffer a partir de la informaciÛn de un <a class="el" href="class_mesh_component.html" title="Componente que almacena la informaciÛn geomÈtrica de un modelo 3D.">MeshComponent</a>. </p>
-<p>Inicializa el buffer a partir de un <a class="el" href="class_mesh_component.html" title="Componente que almacena la informaciÛn geomÈtrica de un modelo 3D.">MeshComponent</a>.</p>
-<p>Usualmente empleado para inicializar <a class="el" href="struct_vertex.html" title="RepresentaciÛn en memoria de la estructura b·sica de un vÈrtice.">Vertex</a> Buffers o Index Buffers.</p>
+<p>Inicializa un buffer a partir de la informaci√≥n de un <a class="el" href="class_mesh_component.html" title="Componente que almacena la informaci√≥n geom√©trica de un modelo 3D.">MeshComponent</a>. </p>
+<p>Inicializa el buffer a partir de un <a class="el" href="class_mesh_component.html" title="Componente que almacena la informaci√≥n geom√©trica de un modelo 3D.">MeshComponent</a>.</p>
+<p>Usualmente empleado para inicializar <a class="el" href="struct_vertex.html" title="Representaci√≥n en memoria de la estructura b√°sica de un v√©rtice.">Vertex</a> Buffers o Index Buffers.</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">device</td><td>Referencia al dispositivo (<a class="el" href="class_device.html" title="Clase que encapsula el dispositivo de Direct3D 11 (ID3D11Device).">Device</a>) que crear· el buffer. </td></tr>
-    <tr><td class="paramname">mesh</td><td>Componente de malla (<a class="el" href="class_mesh_component.html" title="Componente que almacena la informaciÛn geomÈtrica de un modelo 3D.">MeshComponent</a>) que contiene los datos (vÈrtices/Ìndices). </td></tr>
-    <tr><td class="paramname">bindFlag</td><td>Bandera de Direct3D 11 (D3D11_BIND_FLAG) que indica el propÛsito del buffer. </td></tr>
+    <tr><td class="paramname">device</td><td>Referencia al dispositivo (<a class="el" href="class_device.html" title="Clase que encapsula el dispositivo de Direct3D 11 (ID3D11Device).">Device</a>) que crear√° el buffer. </td></tr>
+    <tr><td class="paramname">mesh</td><td>Componente de malla (<a class="el" href="class_mesh_component.html" title="Componente que almacena la informaci√≥n geom√©trica de un modelo 3D.">MeshComponent</a>) que contiene los datos (v√©rtices/√≠ndices). </td></tr>
+    <tr><td class="paramname">bindFlag</td><td>Bandera de Direct3D 11 (D3D11_BIND_FLAG) que indica el prop√≥sito del buffer. </td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section return"><dt>Returns</dt><dd>HRESULT CÛdigo de resultado de la operaciÛn (S_OK si fue exitoso).</dd></dl>
-<p>Valida que el dispositivo sea v·lido y que el <a class="el" href="class_mesh_component.html" title="Componente que almacena la informaciÛn geomÈtrica de un modelo 3D.">MeshComponent</a> contenga datos seg˙n el flag especificado (vÈrtices o Ìndices). Configura la descripciÛn del buffer y llama a CreateBuffer.</p>
+<dl class="section return"><dt>Returns</dt><dd>HRESULT C√≥digo de resultado de la operaci√≥n (S_OK si fue exitoso).</dd></dl>
+<p>Valida que el dispositivo sea v√°lido y que el <a class="el" href="class_mesh_component.html" title="Componente que almacena la informaci√≥n geom√©trica de un modelo 3D.">MeshComponent</a> contenga datos seg√∫n el flag especificado (v√©rtices o √≠ndices). Configura la descripci√≥n del buffer y llama a CreateBuffer.</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramname">device</td><td>Referencia al dispositivo de Direct3D. </td></tr>
-    <tr><td class="paramname">mesh</td><td>Componente de malla que contiene la geometrÌa. </td></tr>
-    <tr><td class="paramname">bindFlag</td><td>PropÛsito del buffer (D3D11_BIND_VERTEX_BUFFER, D3D11_BIND_INDEX_BUFFER, etc.). </td></tr>
+    <tr><td class="paramname">mesh</td><td>Componente de malla que contiene la geometr√≠a. </td></tr>
+    <tr><td class="paramname">bindFlag</td><td>Prop√≥sito del buffer (D3D11_BIND_VERTEX_BUFFER, D3D11_BIND_INDEX_BUFFER, etc.). </td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section return"><dt>Returns</dt><dd>HRESULT S_OK si se creÛ correctamente, o un cÛdigo de error si fallaron las validaciones. </dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>HRESULT S_OK si se cre√≥ correctamente, o un c√≥digo de error si fallaron las validaciones. </dd></dl>
+
+<p class="definition">Definition at line <a class="el" href="_buffer_8cpp_source.html#l00023">23</a> of file <a class="el" href="_buffer_8cpp_source.html">Buffer.cpp</a>.</p>
 
 </div>
 </div>
@@ -383,25 +408,27 @@ Public Attributes</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p>Inicializa un buffer vacÌo especificando ˙nicamente su tamaÒo. </p>
-<p>Inicializa un buffer vacÌo reservando su tamaÒo en memoria (usado para Constant Buffers).</p>
+<p>Inicializa un buffer vac√≠o especificando √∫nicamente su tama√±o. </p>
+<p>Inicializa un buffer vac√≠o reservando su tama√±o en memoria (usado para Constant Buffers).</p>
 <p>Usualmente empleado para inicializar Constant Buffers.</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">device</td><td>Referencia al dispositivo (<a class="el" href="class_device.html" title="Clase que encapsula el dispositivo de Direct3D 11 (ID3D11Device).">Device</a>) que crear· el buffer. </td></tr>
-    <tr><td class="paramname">ByteWidth</td><td>TamaÒo del buffer en bytes. </td></tr>
+    <tr><td class="paramname">device</td><td>Referencia al dispositivo (<a class="el" href="class_device.html" title="Clase que encapsula el dispositivo de Direct3D 11 (ID3D11Device).">Device</a>) que crear√° el buffer. </td></tr>
+    <tr><td class="paramname">ByteWidth</td><td>Tama√±o del buffer en bytes. </td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section return"><dt>Returns</dt><dd>HRESULT CÛdigo de resultado de la operaciÛn (S_OK si fue exitoso).</dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>HRESULT C√≥digo de resultado de la operaci√≥n (S_OK si fue exitoso).</dd></dl>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramname">device</td><td>Referencia al dispositivo de Direct3D. </td></tr>
-    <tr><td class="paramname">ByteWidth</td><td>TamaÒo total en bytes que se reservar· para el buffer. </td></tr>
+    <tr><td class="paramname">ByteWidth</td><td>Tama√±o total en bytes que se reservar√° para el buffer. </td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section return"><dt>Returns</dt><dd>HRESULT S_OK en caso de Èxito, o un cÛdigo de error de D3D11. </dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>HRESULT S_OK en caso de √©xito, o un c√≥digo de error de D3D11. </dd></dl>
+
+<p class="definition">Definition at line <a class="el" href="_buffer_8cpp_source.html#l00076">76</a> of file <a class="el" href="_buffer_8cpp_source.html">Buffer.cpp</a>.</p>
 
 </div>
 </div>
@@ -439,30 +466,32 @@ Public Attributes</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p>Enlaza el buffer al pipeline gr·fico para el renderizado. </p>
-<p>Enlaza el buffer al pipeline de Direct3D 11 bas·ndose en su tipo (m_bindFlag).</p>
-<p>Dependiendo del bindFlag interno, establecer· el buffer en la etapa correspondiente (IA para Vertex/Index Buffers, o VS/PS para Constant Buffers).</p>
+<p>Enlaza el buffer al pipeline gr√°fico para el renderizado. </p>
+<p>Enlaza el buffer al pipeline de Direct3D 11 bas√°ndose en su tipo (m_bindFlag).</p>
+<p>Dependiendo del bindFlag interno, establecer√° el buffer en la etapa correspondiente (IA para Vertex/Index Buffers, o VS/PS para Constant Buffers).</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramname">deviceContext</td><td>Contexto del dispositivo (<a class="el" href="class_device_context.html" title="Clase que encapsula el contexto del dispositivo (ID3D11DeviceContext) de Direct3D 11.">DeviceContext</a>). </td></tr>
-    <tr><td class="paramname">startSlot</td><td>Ranura (slot) inicial donde se enlazar· el buffer. </td></tr>
-    <tr><td class="paramname">numBuffers</td><td>N˙mero de buffers a enlazar. </td></tr>
-    <tr><td class="paramname">setPixelShader</td><td>Si es true, y es un Constant <a class="el" href="class_buffer.html" title="Clase que representa y administra un Buffer de Direct3D 11.">Buffer</a>, lo enlazar· al Pixel Shader. </td></tr>
+    <tr><td class="paramname">startSlot</td><td>Ranura (slot) inicial donde se enlazar√° el buffer. </td></tr>
+    <tr><td class="paramname">numBuffers</td><td>N√∫mero de buffers a enlazar. </td></tr>
+    <tr><td class="paramname">setPixelShader</td><td>Si es true, y es un Constant <a class="el" href="class_buffer.html" title="Clase que representa y administra un Buffer de Direct3D 11.">Buffer</a>, lo enlazar√° al Pixel Shader. </td></tr>
     <tr><td class="paramname">format</td><td>Formato DXGI usado (necesario principalmente para Index Buffers).</td></tr>
   </table>
   </dd>
 </dl>
-<p>Llama a la funciÛn adecuada de la API (IASetVertexBuffers, VSSetConstantBuffers, PSSetConstantBuffers o IASetIndexBuffer) dependiendo del propÛsito de este buffer.</p>
+<p>Llama a la funci√≥n adecuada de la API (IASetVertexBuffers, VSSetConstantBuffers, PSSetConstantBuffers o IASetIndexBuffer) dependiendo del prop√≥sito de este buffer.</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramname">deviceContext</td><td>Contexto del dispositivo utilizado para enlazar. </td></tr>
-    <tr><td class="paramname">startSlot</td><td>Slot inicial para el enlazado (˙til para m˙ltiples buffers). </td></tr>
+    <tr><td class="paramname">startSlot</td><td>Slot inicial para el enlazado (√∫til para m√∫ltiples buffers). </td></tr>
     <tr><td class="paramname">numBuffers</td><td>Cantidad de buffers a enlazar (generalmente 1). </td></tr>
-    <tr><td class="paramname">setPixelShader</td><td>Determina si tambiÈn se enlaza al Pixel Shader (sÛlo para Constant Buffers). </td></tr>
+    <tr><td class="paramname">setPixelShader</td><td>Determina si tambi√©n se enlaza al Pixel Shader (s√≥lo para Constant Buffers). </td></tr>
     <tr><td class="paramname">format</td><td>Formato de los datos, necesario al enlazar Index Buffers (ej. DXGI_FORMAT_R32_UINT). </td></tr>
   </table>
   </dd>
 </dl>
+
+<p class="definition">Definition at line <a class="el" href="_buffer_8cpp_source.html#l00148">148</a> of file <a class="el" href="_buffer_8cpp_source.html">Buffer.cpp</a>.</p>
 
 </div>
 </div>
@@ -510,34 +539,36 @@ Public Attributes</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p>Actualiza los datos del buffer enviando nueva informaciÛn a la VRAM. </p>
-<p>Actualiza din·micamente el contenido del buffer en la VRAM.</p>
-<p>Act˙a como un wrapper de UpdateSubresource de Direct3D 11.</p>
+<p>Actualiza los datos del buffer enviando nueva informaci√≥n a la VRAM. </p>
+<p>Actualiza din√°micamente el contenido del buffer en la VRAM.</p>
+<p>Act√∫a como un wrapper de UpdateSubresource de Direct3D 11.</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">deviceContext</td><td>Contexto del dispositivo usado para la actualizaciÛn. </td></tr>
+    <tr><td class="paramname">deviceContext</td><td>Contexto del dispositivo usado para la actualizaci√≥n. </td></tr>
     <tr><td class="paramname">pDstResource</td><td>Recurso de destino (generalmente m_buffer). </td></tr>
-    <tr><td class="paramname">DstSubresource</td><td>Õndice del subrecurso de destino. </td></tr>
-    <tr><td class="paramname">pDstBox</td><td>Caja (Box) que define la porciÛn a actualizar (puede ser nullptr). </td></tr>
+    <tr><td class="paramname">DstSubresource</td><td>√çndice del subrecurso de destino. </td></tr>
+    <tr><td class="paramname">pDstBox</td><td>Caja (Box) que define la porci√≥n a actualizar (puede ser nullptr). </td></tr>
     <tr><td class="paramname">pSrcData</td><td>Puntero a los datos fuente en RAM. </td></tr>
-    <tr><td class="paramname">SrcRowPitch</td><td>TamaÒo en bytes de una fila de datos. </td></tr>
-    <tr><td class="paramname">SrcDepthPitch</td><td>TamaÒo en bytes de un slice de profundidad.</td></tr>
+    <tr><td class="paramname">SrcRowPitch</td><td>Tama√±o en bytes de una fila de datos. </td></tr>
+    <tr><td class="paramname">SrcDepthPitch</td><td>Tama√±o en bytes de un slice de profundidad.</td></tr>
   </table>
   </dd>
 </dl>
-<p>Emplea UpdateSubresource del <a class="el" href="class_device_context.html" title="Clase que encapsula el contexto del dispositivo (ID3D11DeviceContext) de Direct3D 11.">DeviceContext</a> para transferir memoria de la RAM hacia la memoria gr·fica de la GPU.</p>
+<p>Emplea UpdateSubresource del <a class="el" href="class_device_context.html" title="Clase que encapsula el contexto del dispositivo (ID3D11DeviceContext) de Direct3D 11.">DeviceContext</a> para transferir memoria de la RAM hacia la memoria gr√°fica de la GPU.</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">deviceContext</td><td>Contexto del dispositivo responsable de la actualizaciÛn. </td></tr>
-    <tr><td class="paramname">pDstResource</td><td>Recurso destino (generalmente m_buffer, no se usa explÌcitamente en el interior porque usa m_buffer por defecto). </td></tr>
-    <tr><td class="paramname">DstSubresource</td><td>Õndice del subrecurso a actualizar (usualmente 0). </td></tr>
-    <tr><td class="paramname">pDstBox</td><td>Caja 3D opcional que define la porciÛn a actualizar. </td></tr>
+    <tr><td class="paramname">deviceContext</td><td>Contexto del dispositivo responsable de la actualizaci√≥n. </td></tr>
+    <tr><td class="paramname">pDstResource</td><td>Recurso destino (generalmente m_buffer, no se usa expl√≠citamente en el interior porque usa m_buffer por defecto). </td></tr>
+    <tr><td class="paramname">DstSubresource</td><td>√çndice del subrecurso a actualizar (usualmente 0). </td></tr>
+    <tr><td class="paramname">pDstBox</td><td>Caja 3D opcional que define la porci√≥n a actualizar. </td></tr>
     <tr><td class="paramname">pSrcData</td><td>Puntero a la memoria fuente en la CPU. </td></tr>
-    <tr><td class="paramname">SrcRowPitch</td><td>TamaÒo en bytes de una fila (para texturas/2D). </td></tr>
-    <tr><td class="paramname">SrcDepthPitch</td><td>TamaÒo en bytes de un corte de profundidad (para 3D). </td></tr>
+    <tr><td class="paramname">SrcRowPitch</td><td>Tama√±o en bytes de una fila (para texturas/2D). </td></tr>
+    <tr><td class="paramname">SrcDepthPitch</td><td>Tama√±o en bytes de un corte de profundidad (para 3D). </td></tr>
   </table>
   </dd>
 </dl>
+
+<p class="definition">Definition at line <a class="el" href="_buffer_8cpp_source.html#l00111">111</a> of file <a class="el" href="_buffer_8cpp_source.html">Buffer.cpp</a>.</p>
 
 </div>
 </div>
@@ -556,17 +587,30 @@ Public Attributes</h2></td></tr>
 
 <p>Puntero nativo al recurso de buffer de Direct3D 11. </p>
 
+<p class="definition">Definition at line <a class="el" href="_buffer_8h_source.html#l00128">128</a> of file <a class="el" href="_buffer_8h_source.html">Buffer.h</a>.</p>
+
 </div>
 </div>
 <hr/>The documentation for this class was generated from the following files:<ul>
 <li>GraficasComputacionales3D/Engine/include/Rendering/<a class="el" href="_buffer_8h_source.html">Buffer.h</a></li>
-<li>GraficasComputacionales3D/Engine/source/Rendering/<a class="el" href="_buffer_8cpp.html">Buffer.cpp</a></li>
+<li>GraficasComputacionales3D/Engine/source/Rendering/<a class="el" href="_buffer_8cpp_source.html">Buffer.cpp</a></li>
 </ul>
 </div><!-- contents -->
-<!-- start footer part -->
-<hr class="footer"/><address class="footer"><small>
-Generated by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.18.0
-</small></address>
 </div><!-- doc-content -->
+<div id="page-nav" class="page-nav-panel">
+<div id="page-nav-resize-handle"></div>
+<div id="page-nav-tree">
+<div id="page-nav-contents">
+</div><!-- page-nav-contents -->
+</div><!-- page-nav-tree -->
+</div><!-- page-nav -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="class_buffer.html">Buffer</a></li>
+    <li class="footer">Generated by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.18.0 </li>
+  </ul>
+</div>
 </body>
 </html>

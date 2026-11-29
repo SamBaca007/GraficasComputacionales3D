@@ -7,8 +7,12 @@
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
 <title>GraficasComputacionales3D: GraficasComputacionales3D/ThirdParties/DirectXTK/Inc/PrimitiveBatch.h Source File</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="dynsections.js"></script>
 <script type="text/javascript" src="codefolding.js"></script>
 <script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
 <script type="text/javascript" src="cookie.js"></script>
 <link href="search/search.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="search/searchdata.js"></script>
@@ -40,7 +44,7 @@ document.addEventListener('DOMContentLoaded', codefold.init);
 <script type="application/json" id="doxygen-config">
 {
   "relPath": "",
-  "generateTreeView": false,
+  "generateTreeView": true,
   "searchEngine": true,
   "serverBasedSearch": false,
   "disableIndex": false,
@@ -71,6 +75,21 @@ document.addEventListener('DOMContentLoaded', codefold.init);
     </li>
   </ul>
 </div><!-- main-nav -->
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded',() => { initNavTree('_primitive_batch_8h_source.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
 <!-- window showing the filter options -->
 <div id="MSearchSelectWindow">
 </div>
@@ -89,12 +108,6 @@ document.addEventListener('DOMContentLoaded', codefold.init);
 </div>
 </div>
 
-<div id="nav-path" class="navpath">
-  <ul>
-<li class="navelem"><a href="dir_5a1ebc351386c6a8a02c6bc6c09c13d1.html">GraficasComputacionales3D</a></li><li class="navelem"><a href="dir_34239c5273054c4a43711ed6f5e71911.html">ThirdParties</a></li><li class="navelem"><a href="dir_3ce12abf98c1169433d2fd95295b81f2.html">DirectXTK</a></li><li class="navelem"><a href="dir_adfcde92c91ca93d737d962f24d58e1e.html">Inc</a></li>  </ul>
-</div>
-</div><!-- top -->
-<div id="doc-content">
 <div class="header">
   <div class="headertitle"><div class="title">PrimitiveBatch.h</div></div>
 </div><!--header-->
@@ -293,30 +306,34 @@ document.addEventListener('DOMContentLoaded', codefold.init);
 </div>
 <div class="line"><a id="l00177" name="l00177"></a><span class="lineno">  177</span>    }</div>
 <div class="line"><a id="l00178" name="l00178"></a><span class="lineno">  178</span>}</div>
-<div class="ttc" id="a_sound_common_8h_html_ad40e6cf0b6fc56ca63e1e1d41a96ef74"><div class="ttname"><a href="_sound_common_8h.html#ad40e6cf0b6fc56ca63e1e1d41a96ef74">DIRECTX_TOOLKIT_API</a></div><div class="ttdeci">#define DIRECTX_TOOLKIT_API</div><div class="ttdef"><b>Definition</b> SoundCommon.h:44</div></div>
+<div class="ttc" id="a_sound_common_8h_html_ad40e6cf0b6fc56ca63e1e1d41a96ef74"><div class="ttname"><a href="_sound_common_8h.html#ad40e6cf0b6fc56ca63e1e1d41a96ef74">DIRECTX_TOOLKIT_API</a></div><div class="ttdeci">#define DIRECTX_TOOLKIT_API</div><div class="ttdef"><b>Definition</b> <a href="_sound_common_8h_source.html#l00044">SoundCommon.h:44</a></div></div>
 <div class="ttc" id="aclass_direct_x_1_1_d_x11_1_1_primitive_batch_html_a5e2eac137cbbcf08cab957e523209c1f"><div class="ttname"><a href="class_direct_x_1_1_d_x11_1_1_primitive_batch.html#a5e2eac137cbbcf08cab957e523209c1f">DirectX::DX11::PrimitiveBatch::PrimitiveBatch</a></div><div class="ttdeci">PrimitiveBatch(PrimitiveBatch &amp;&amp;)=default</div></div>
-<div class="ttc" id="aclass_direct_x_1_1_d_x11_1_1_primitive_batch_html_a652cfd1958d92be5a2660f5ac227593a"><div class="ttname"><a href="class_direct_x_1_1_d_x11_1_1_primitive_batch.html#a652cfd1958d92be5a2660f5ac227593a">DirectX::DX11::PrimitiveBatch::DrawTriangle</a></div><div class="ttdeci">void DrawTriangle(TVertex const &amp;v1, TVertex const &amp;v2, TVertex const &amp;v3)</div><div class="ttdef"><b>Definition</b> PrimitiveBatch.h:144</div></div>
-<div class="ttc" id="aclass_direct_x_1_1_d_x11_1_1_primitive_batch_html_a6b87adccea38278051e5b2d280812790"><div class="ttname"><a href="class_direct_x_1_1_d_x11_1_1_primitive_batch.html#a6b87adccea38278051e5b2d280812790">DirectX::DX11::PrimitiveBatch::Draw</a></div><div class="ttdeci">void Draw(D3D11_PRIMITIVE_TOPOLOGY topology, _In_reads_(vertexCount) TVertex const *vertices, size_t vertexCount)</div><div class="ttdef"><b>Definition</b> PrimitiveBatch.h:105</div></div>
-<div class="ttc" id="aclass_direct_x_1_1_d_x11_1_1_primitive_batch_html_a8a4dccbf714a2db755ceac9993a690a1"><div class="ttname"><a href="class_direct_x_1_1_d_x11_1_1_primitive_batch.html#a8a4dccbf714a2db755ceac9993a690a1">DirectX::DX11::PrimitiveBatch::DrawLine</a></div><div class="ttdeci">void DrawLine(TVertex const &amp;v1, TVertex const &amp;v2)</div><div class="ttdef"><b>Definition</b> PrimitiveBatch.h:131</div></div>
-<div class="ttc" id="aclass_direct_x_1_1_d_x11_1_1_primitive_batch_html_a92e8840fbd79e47a9373c6757ff259da"><div class="ttname"><a href="class_direct_x_1_1_d_x11_1_1_primitive_batch.html#a92e8840fbd79e47a9373c6757ff259da">DirectX::DX11::PrimitiveBatch::DrawIndexed</a></div><div class="ttdeci">void DrawIndexed(D3D11_PRIMITIVE_TOPOLOGY topology, _In_reads_(indexCount) uint16_t const *indices, size_t indexCount, _In_reads_(vertexCount) TVertex const *vertices, size_t vertexCount)</div><div class="ttdef"><b>Definition</b> PrimitiveBatch.h:118</div></div>
-<div class="ttc" id="aclass_direct_x_1_1_d_x11_1_1_primitive_batch_html_aac3eab4e61798255a03b04ce10b80005"><div class="ttname"><a href="class_direct_x_1_1_d_x11_1_1_primitive_batch.html#aac3eab4e61798255a03b04ce10b80005">DirectX::DX11::PrimitiveBatch::PrimitiveBatch</a></div><div class="ttdeci">PrimitiveBatch(_In_ ID3D11DeviceContext *deviceContext, size_t maxIndices=DefaultBatchSize *3, size_t maxVertices=DefaultBatchSize)</div><div class="ttdef"><b>Definition</b> PrimitiveBatch.h:92</div></div>
+<div class="ttc" id="aclass_direct_x_1_1_d_x11_1_1_primitive_batch_html_a652cfd1958d92be5a2660f5ac227593a"><div class="ttname"><a href="class_direct_x_1_1_d_x11_1_1_primitive_batch.html#a652cfd1958d92be5a2660f5ac227593a">DirectX::DX11::PrimitiveBatch::DrawTriangle</a></div><div class="ttdeci">void DrawTriangle(TVertex const &amp;v1, TVertex const &amp;v2, TVertex const &amp;v3)</div><div class="ttdef"><b>Definition</b> <a href="#l00144">PrimitiveBatch.h:144</a></div></div>
+<div class="ttc" id="aclass_direct_x_1_1_d_x11_1_1_primitive_batch_html_a6b87adccea38278051e5b2d280812790"><div class="ttname"><a href="class_direct_x_1_1_d_x11_1_1_primitive_batch.html#a6b87adccea38278051e5b2d280812790">DirectX::DX11::PrimitiveBatch::Draw</a></div><div class="ttdeci">void Draw(D3D11_PRIMITIVE_TOPOLOGY topology, _In_reads_(vertexCount) TVertex const *vertices, size_t vertexCount)</div><div class="ttdef"><b>Definition</b> <a href="#l00105">PrimitiveBatch.h:105</a></div></div>
+<div class="ttc" id="aclass_direct_x_1_1_d_x11_1_1_primitive_batch_html_a8a4dccbf714a2db755ceac9993a690a1"><div class="ttname"><a href="class_direct_x_1_1_d_x11_1_1_primitive_batch.html#a8a4dccbf714a2db755ceac9993a690a1">DirectX::DX11::PrimitiveBatch::DrawLine</a></div><div class="ttdeci">void DrawLine(TVertex const &amp;v1, TVertex const &amp;v2)</div><div class="ttdef"><b>Definition</b> <a href="#l00131">PrimitiveBatch.h:131</a></div></div>
+<div class="ttc" id="aclass_direct_x_1_1_d_x11_1_1_primitive_batch_html_a92e8840fbd79e47a9373c6757ff259da"><div class="ttname"><a href="class_direct_x_1_1_d_x11_1_1_primitive_batch.html#a92e8840fbd79e47a9373c6757ff259da">DirectX::DX11::PrimitiveBatch::DrawIndexed</a></div><div class="ttdeci">void DrawIndexed(D3D11_PRIMITIVE_TOPOLOGY topology, _In_reads_(indexCount) uint16_t const *indices, size_t indexCount, _In_reads_(vertexCount) TVertex const *vertices, size_t vertexCount)</div><div class="ttdef"><b>Definition</b> <a href="#l00118">PrimitiveBatch.h:118</a></div></div>
+<div class="ttc" id="aclass_direct_x_1_1_d_x11_1_1_primitive_batch_html_aac3eab4e61798255a03b04ce10b80005"><div class="ttname"><a href="class_direct_x_1_1_d_x11_1_1_primitive_batch.html#aac3eab4e61798255a03b04ce10b80005">DirectX::DX11::PrimitiveBatch::PrimitiveBatch</a></div><div class="ttdeci">PrimitiveBatch(_In_ ID3D11DeviceContext *deviceContext, size_t maxIndices=DefaultBatchSize *3, size_t maxVertices=DefaultBatchSize)</div><div class="ttdef"><b>Definition</b> <a href="#l00092">PrimitiveBatch.h:92</a></div></div>
 <div class="ttc" id="aclass_direct_x_1_1_d_x11_1_1_primitive_batch_html_abaf36b0d84625261b27b05038c9504b4"><div class="ttname"><a href="class_direct_x_1_1_d_x11_1_1_primitive_batch.html#abaf36b0d84625261b27b05038c9504b4">DirectX::DX11::PrimitiveBatch::PrimitiveBatch</a></div><div class="ttdeci">PrimitiveBatch(PrimitiveBatch const &amp;)=delete</div></div>
-<div class="ttc" id="aclass_direct_x_1_1_d_x11_1_1_primitive_batch_html_ade00e074615278c153aadf35b5c94e52"><div class="ttname"><a href="class_direct_x_1_1_d_x11_1_1_primitive_batch.html#ade00e074615278c153aadf35b5c94e52">DirectX::DX11::PrimitiveBatch::DrawQuad</a></div><div class="ttdeci">void DrawQuad(TVertex const &amp;v1, TVertex const &amp;v2, TVertex const &amp;v3, TVertex const &amp;v4)</div><div class="ttdef"><b>Definition</b> PrimitiveBatch.h:159</div></div>
-<div class="ttc" id="aclass_direct_x_1_1_d_x11_1_1_private_1_1_primitive_batch_base_html_a471a526c4885382044fd26955a5d0c4c"><div class="ttname"><a href="class_direct_x_1_1_d_x11_1_1_private_1_1_primitive_batch_base.html#a471a526c4885382044fd26955a5d0c4c">DirectX::DX11::Private::PrimitiveBatchBase::Begin</a></div><div class="ttdeci">DIRECTX_TOOLKIT_API void __cdecl Begin()</div><div class="ttdef"><b>Definition</b> PrimitiveBatch.cpp:442</div></div>
-<div class="ttc" id="aclass_direct_x_1_1_d_x11_1_1_private_1_1_primitive_batch_base_html_a4db45c9bfd7ea839279f8bf8c31c1679"><div class="ttname"><a href="class_direct_x_1_1_d_x11_1_1_private_1_1_primitive_batch_base.html#a4db45c9bfd7ea839279f8bf8c31c1679">DirectX::DX11::Private::PrimitiveBatchBase::Draw</a></div><div class="ttdeci">DIRECTX_TOOLKIT_API void __cdecl Draw(D3D11_PRIMITIVE_TOPOLOGY topology, bool isIndexed, _In_opt_count_(indexCount) uint16_t const *indices, size_t indexCount, size_t vertexCount, _Out_ void **pMappedVertices)</div><div class="ttdef"><b>Definition</b> PrimitiveBatch.cpp:457</div></div>
-<div class="ttc" id="aclass_direct_x_1_1_d_x11_1_1_private_1_1_primitive_batch_base_html_a6f4bd57a9b92772e901915f3afd787d4"><div class="ttname"><a href="class_direct_x_1_1_d_x11_1_1_private_1_1_primitive_batch_base.html#a6f4bd57a9b92772e901915f3afd787d4">DirectX::DX11::Private::PrimitiveBatchBase::PrimitiveBatchBase</a></div><div class="ttdeci">DIRECTX_TOOLKIT_API PrimitiveBatchBase(_In_ ID3D11DeviceContext *deviceContext, size_t maxIndices, size_t maxVertices, size_t vertexSize)</div><div class="ttdef"><b>Definition</b> PrimitiveBatch.cpp:431</div></div>
+<div class="ttc" id="aclass_direct_x_1_1_d_x11_1_1_primitive_batch_html_ade00e074615278c153aadf35b5c94e52"><div class="ttname"><a href="class_direct_x_1_1_d_x11_1_1_primitive_batch.html#ade00e074615278c153aadf35b5c94e52">DirectX::DX11::PrimitiveBatch::DrawQuad</a></div><div class="ttdeci">void DrawQuad(TVertex const &amp;v1, TVertex const &amp;v2, TVertex const &amp;v3, TVertex const &amp;v4)</div><div class="ttdef"><b>Definition</b> <a href="#l00159">PrimitiveBatch.h:159</a></div></div>
+<div class="ttc" id="aclass_direct_x_1_1_d_x11_1_1_private_1_1_primitive_batch_base_html_a471a526c4885382044fd26955a5d0c4c"><div class="ttname"><a href="class_direct_x_1_1_d_x11_1_1_private_1_1_primitive_batch_base.html#a471a526c4885382044fd26955a5d0c4c">DirectX::DX11::Private::PrimitiveBatchBase::Begin</a></div><div class="ttdeci">DIRECTX_TOOLKIT_API void __cdecl Begin()</div><div class="ttdef"><b>Definition</b> <a href="_primitive_batch_8cpp_source.html#l00442">PrimitiveBatch.cpp:442</a></div></div>
+<div class="ttc" id="aclass_direct_x_1_1_d_x11_1_1_private_1_1_primitive_batch_base_html_a4db45c9bfd7ea839279f8bf8c31c1679"><div class="ttname"><a href="class_direct_x_1_1_d_x11_1_1_private_1_1_primitive_batch_base.html#a4db45c9bfd7ea839279f8bf8c31c1679">DirectX::DX11::Private::PrimitiveBatchBase::Draw</a></div><div class="ttdeci">DIRECTX_TOOLKIT_API void __cdecl Draw(D3D11_PRIMITIVE_TOPOLOGY topology, bool isIndexed, _In_opt_count_(indexCount) uint16_t const *indices, size_t indexCount, size_t vertexCount, _Out_ void **pMappedVertices)</div><div class="ttdef"><b>Definition</b> <a href="_primitive_batch_8cpp_source.html#l00457">PrimitiveBatch.cpp:457</a></div></div>
+<div class="ttc" id="aclass_direct_x_1_1_d_x11_1_1_private_1_1_primitive_batch_base_html_a6f4bd57a9b92772e901915f3afd787d4"><div class="ttname"><a href="class_direct_x_1_1_d_x11_1_1_private_1_1_primitive_batch_base.html#a6f4bd57a9b92772e901915f3afd787d4">DirectX::DX11::Private::PrimitiveBatchBase::PrimitiveBatchBase</a></div><div class="ttdeci">DIRECTX_TOOLKIT_API PrimitiveBatchBase(_In_ ID3D11DeviceContext *deviceContext, size_t maxIndices, size_t maxVertices, size_t vertexSize)</div><div class="ttdef"><b>Definition</b> <a href="_primitive_batch_8cpp_source.html#l00431">PrimitiveBatch.cpp:431</a></div></div>
 <div class="ttc" id="aclass_direct_x_1_1_d_x11_1_1_private_1_1_primitive_batch_base_html_a8ad1eb8bb9574ba1ac23a4dc44cf4c0b"><div class="ttname"><a href="class_direct_x_1_1_d_x11_1_1_private_1_1_primitive_batch_base.html#a8ad1eb8bb9574ba1ac23a4dc44cf4c0b">DirectX::DX11::Private::PrimitiveBatchBase::operator=</a></div><div class="ttdeci">DIRECTX_TOOLKIT_API PrimitiveBatchBase &amp; operator=(PrimitiveBatchBase &amp;&amp;) noexcept</div></div>
-<div class="ttc" id="aclass_direct_x_1_1_d_x11_1_1_private_1_1_primitive_batch_base_html_ae1115724dff2a77c5e4d6f6d43653c83"><div class="ttname"><a href="class_direct_x_1_1_d_x11_1_1_private_1_1_primitive_batch_base.html#ae1115724dff2a77c5e4d6f6d43653c83">DirectX::DX11::Private::PrimitiveBatchBase::End</a></div><div class="ttdeci">DIRECTX_TOOLKIT_API void __cdecl End()</div><div class="ttdef"><b>Definition</b> PrimitiveBatch.cpp:449</div></div>
+<div class="ttc" id="aclass_direct_x_1_1_d_x11_1_1_private_1_1_primitive_batch_base_html_ae1115724dff2a77c5e4d6f6d43653c83"><div class="ttname"><a href="class_direct_x_1_1_d_x11_1_1_private_1_1_primitive_batch_base.html#ae1115724dff2a77c5e4d6f6d43653c83">DirectX::DX11::Private::PrimitiveBatchBase::End</a></div><div class="ttdeci">DIRECTX_TOOLKIT_API void __cdecl End()</div><div class="ttdef"><b>Definition</b> <a href="_primitive_batch_8cpp_source.html#l00449">PrimitiveBatch.cpp:449</a></div></div>
 <div class="ttc" id="aclass_direct_x_1_1_d_x11_1_1_private_1_1_primitive_batch_base_html_ae8bc3660f95d9571d243f3ac2db9344e"><div class="ttname"><a href="class_direct_x_1_1_d_x11_1_1_private_1_1_primitive_batch_base.html#ae8bc3660f95d9571d243f3ac2db9344e">DirectX::DX11::Private::PrimitiveBatchBase::PrimitiveBatchBase</a></div><div class="ttdeci">DIRECTX_TOOLKIT_API PrimitiveBatchBase(PrimitiveBatchBase &amp;&amp;) noexcept</div></div>
-<div class="ttc" id="aclass_primitive_batch_base_1_1_impl_html"><div class="ttname"><a href="class_primitive_batch_base_1_1_impl.html">DirectX::DX11::Private::PrimitiveBatchBase::Impl</a></div><div class="ttdef"><b>Definition</b> PrimitiveBatch.cpp:23</div></div>
-<div class="ttc" id="anamespace_direct_x_1_1_d_x11_1_1_private_html"><div class="ttname"><a href="namespace_direct_x_1_1_d_x11_1_1_private.html">DirectX::DX11::Private</a></div><div class="ttdef"><b>Definition</b> BufferHelpers.h:126</div></div>
-<div class="ttc" id="anamespace_direct_x_html"><div class="ttname"><a href="namespace_direct_x.html">DirectX</a></div><div class="ttdef"><b>Definition</b> SoundCommon.h:50</div></div>
-<div class="ttc" id="anamespacestd_html"><div class="ttname"><a href="namespacestd.html">std</a></div><div class="ttdef"><b>Definition</b> SimpleMath.h:1023</div></div>
+<div class="ttc" id="aclass_primitive_batch_base_1_1_impl_html"><div class="ttname"><a href="class_primitive_batch_base_1_1_impl.html">DirectX::DX11::Private::PrimitiveBatchBase::Impl</a></div><div class="ttdef"><b>Definition</b> <a href="_primitive_batch_8cpp_source.html#l00022">PrimitiveBatch.cpp:23</a></div></div>
+<div class="ttc" id="anamespace_direct_x_1_1_d_x11_1_1_private_html"><div class="ttname"><a href="namespace_direct_x_1_1_d_x11_1_1_private.html">DirectX::DX11::Private</a></div><div class="ttdef"><b>Definition</b> <a href="_buffer_helpers_8h_source.html#l00125">BufferHelpers.h:126</a></div></div>
+<div class="ttc" id="anamespace_direct_x_html"><div class="ttname"><a href="namespace_direct_x.html">DirectX</a></div><div class="ttdef"><b>Definition</b> <a href="_sound_common_8h_source.html#l00049">SoundCommon.h:50</a></div></div>
+<div class="ttc" id="anamespacestd_html"><div class="ttname"><a href="namespacestd.html">std</a></div><div class="ttdef"><b>Definition</b> <a href="_simple_math_8h_source.html#l01022">SimpleMath.h:1023</a></div></div>
 </div><!-- fragment --></div><!-- contents -->
-<!-- start footer part -->
-<hr class="footer"/><address class="footer"><small>
-Generated by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.18.0
-</small></address>
 </div><!-- doc-content -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="dir_5a1ebc351386c6a8a02c6bc6c09c13d1.html">GraficasComputacionales3D</a></li><li class="navelem"><a href="dir_34239c5273054c4a43711ed6f5e71911.html">ThirdParties</a></li><li class="navelem"><a href="dir_3ce12abf98c1169433d2fd95295b81f2.html">DirectXTK</a></li><li class="navelem"><a href="dir_adfcde92c91ca93d737d962f24d58e1e.html">Inc</a></li><li class="navelem"><a href="_primitive_batch_8h.html">PrimitiveBatch.h</a></li>
+    <li class="footer">Generated by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.18.0 </li>
+  </ul>
+</div>
 </body>
 </html>

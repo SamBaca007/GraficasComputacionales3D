@@ -7,8 +7,12 @@
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
 <title>GraficasComputacionales3D: GraficasComputacionales3D/ThirdParties/DirectXTK/Inc/GeometricPrimitive.h Source File</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="dynsections.js"></script>
 <script type="text/javascript" src="codefolding.js"></script>
 <script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
 <script type="text/javascript" src="cookie.js"></script>
 <link href="search/search.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="search/searchdata.js"></script>
@@ -40,7 +44,7 @@ document.addEventListener('DOMContentLoaded', codefold.init);
 <script type="application/json" id="doxygen-config">
 {
   "relPath": "",
-  "generateTreeView": false,
+  "generateTreeView": true,
   "searchEngine": true,
   "serverBasedSearch": false,
   "disableIndex": false,
@@ -71,6 +75,21 @@ document.addEventListener('DOMContentLoaded', codefold.init);
     </li>
   </ul>
 </div><!-- main-nav -->
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded',() => { initNavTree('_geometric_primitive_8h_source.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
 <!-- window showing the filter options -->
 <div id="MSearchSelectWindow">
 </div>
@@ -89,12 +108,6 @@ document.addEventListener('DOMContentLoaded', codefold.init);
 </div>
 </div>
 
-<div id="nav-path" class="navpath">
-  <ul>
-<li class="navelem"><a href="dir_5a1ebc351386c6a8a02c6bc6c09c13d1.html">GraficasComputacionales3D</a></li><li class="navelem"><a href="dir_34239c5273054c4a43711ed6f5e71911.html">ThirdParties</a></li><li class="navelem"><a href="dir_3ce12abf98c1169433d2fd95295b81f2.html">DirectXTK</a></li><li class="navelem"><a href="dir_adfcde92c91ca93d737d962f24d58e1e.html">Inc</a></li>  </ul>
-</div>
-</div><!-- top -->
-<div id="doc-content">
 <div class="header">
   <div class="headertitle"><div class="title">GeometricPrimitive.h</div></div>
 </div><!--header-->
@@ -323,7 +336,7 @@ document.addEventListener('DOMContentLoaded', codefold.init);
 </div>
 <div class="line"><a id="l00219" name="l00219"></a><span class="lineno">  219</span>    }</div>
 <div class="line"><a id="l00220" name="l00220"></a><span class="lineno">  220</span>}</div>
-<div class="ttc" id="a_sound_common_8h_html_ad40e6cf0b6fc56ca63e1e1d41a96ef74"><div class="ttname"><a href="_sound_common_8h.html#ad40e6cf0b6fc56ca63e1e1d41a96ef74">DIRECTX_TOOLKIT_API</a></div><div class="ttdeci">#define DIRECTX_TOOLKIT_API</div><div class="ttdef"><b>Definition</b> SoundCommon.h:44</div></div>
+<div class="ttc" id="a_sound_common_8h_html_ad40e6cf0b6fc56ca63e1e1d41a96ef74"><div class="ttname"><a href="_sound_common_8h.html#ad40e6cf0b6fc56ca63e1e1d41a96ef74">DIRECTX_TOOLKIT_API</a></div><div class="ttdeci">#define DIRECTX_TOOLKIT_API</div><div class="ttdef"><b>Definition</b> <a href="_sound_common_8h_source.html#l00044">SoundCommon.h:44</a></div></div>
 <div class="ttc" id="a_vertex_types_8h_html"><div class="ttname"><a href="_vertex_types_8h.html">VertexTypes.h</a></div></div>
 <div class="ttc" id="aclass_direct_x_1_1_d_x11_1_1_geometric_primitive_html_a07aece92772a2b8970631236f07cc387"><div class="ttname"><a href="class_direct_x_1_1_d_x11_1_1_geometric_primitive.html#a07aece92772a2b8970631236f07cc387">DirectX::DX11::GeometricPrimitive::CreateDodecahedron</a></div><div class="ttdeci">static DIRECTX_TOOLKIT_API std::unique_ptr&lt; GeometricPrimitive &gt; __cdecl CreateDodecahedron(_In_ ID3D11DeviceContext *deviceContext, float size=1, bool rhcoords=true)</div></div>
 <div class="ttc" id="aclass_direct_x_1_1_d_x11_1_1_geometric_primitive_html_a0956d5fb1f69236b552c86ce1ed40fee"><div class="ttname"><a href="class_direct_x_1_1_d_x11_1_1_geometric_primitive.html#a0956d5fb1f69236b552c86ce1ed40fee">DirectX::DX11::GeometricPrimitive::CreateBox</a></div><div class="ttdeci">static DIRECTX_TOOLKIT_API void __cdecl CreateBox(VertexCollection &amp;vertices, IndexCollection &amp;indices, const XMFLOAT3 &amp;size, bool rhcoords=true, bool invertn=false)</div></div>
@@ -331,12 +344,12 @@ document.addEventListener('DOMContentLoaded', codefold.init);
 <div class="ttc" id="aclass_direct_x_1_1_d_x11_1_1_geometric_primitive_html_a124311ec98faf631c756ac279e35abbb"><div class="ttname"><a href="class_direct_x_1_1_d_x11_1_1_geometric_primitive.html#a124311ec98faf631c756ac279e35abbb">DirectX::DX11::GeometricPrimitive::CreateCylinder</a></div><div class="ttdeci">static DIRECTX_TOOLKIT_API void __cdecl CreateCylinder(VertexCollection &amp;vertices, IndexCollection &amp;indices, float height=1, float diameter=1, size_t tessellation=32, bool rhcoords=true)</div></div>
 <div class="ttc" id="aclass_direct_x_1_1_d_x11_1_1_geometric_primitive_html_a212f1a74fd757ae3a1124be90f5e4954"><div class="ttname"><a href="class_direct_x_1_1_d_x11_1_1_geometric_primitive.html#a212f1a74fd757ae3a1124be90f5e4954">DirectX::DX11::GeometricPrimitive::CreateTorus</a></div><div class="ttdeci">static DIRECTX_TOOLKIT_API void __cdecl CreateTorus(VertexCollection &amp;vertices, IndexCollection &amp;indices, float diameter=1, float thickness=0.333f, size_t tessellation=32, bool rhcoords=true)</div></div>
 <div class="ttc" id="aclass_direct_x_1_1_d_x11_1_1_geometric_primitive_html_a2835b82ddd6838b6f3643afb021aa6ec"><div class="ttname"><a href="class_direct_x_1_1_d_x11_1_1_geometric_primitive.html#a2835b82ddd6838b6f3643afb021aa6ec">DirectX::DX11::GeometricPrimitive::operator=</a></div><div class="ttdeci">GeometricPrimitive &amp; operator=(GeometricPrimitive &amp;&amp;)=default</div></div>
-<div class="ttc" id="aclass_direct_x_1_1_d_x11_1_1_geometric_primitive_html_a2ad54899de0b86213ca33589f17f4a43"><div class="ttname"><a href="class_direct_x_1_1_d_x11_1_1_geometric_primitive.html#a2ad54899de0b86213ca33589f17f4a43">DirectX::DX11::GeometricPrimitive::IndexCollection</a></div><div class="ttdeci">std::vector&lt; uint16_t &gt; IndexCollection</div><div class="ttdef"><b>Definition</b> GeometricPrimitive.h:58</div></div>
+<div class="ttc" id="aclass_direct_x_1_1_d_x11_1_1_geometric_primitive_html_a2ad54899de0b86213ca33589f17f4a43"><div class="ttname"><a href="class_direct_x_1_1_d_x11_1_1_geometric_primitive.html#a2ad54899de0b86213ca33589f17f4a43">DirectX::DX11::GeometricPrimitive::IndexCollection</a></div><div class="ttdeci">std::vector&lt; uint16_t &gt; IndexCollection</div><div class="ttdef"><b>Definition</b> <a href="#l00058">GeometricPrimitive.h:58</a></div></div>
 <div class="ttc" id="aclass_direct_x_1_1_d_x11_1_1_geometric_primitive_html_a2d10d354f628a217c47c5e4a7e0a5bbd"><div class="ttname"><a href="class_direct_x_1_1_d_x11_1_1_geometric_primitive.html#a2d10d354f628a217c47c5e4a7e0a5bbd">DirectX::DX11::GeometricPrimitive::Draw</a></div><div class="ttdeci">DIRECTX_TOOLKIT_API void __cdecl Draw(_In_ IEffect *effect, _In_ ID3D11InputLayout *inputLayout, bool alpha=false, bool wireframe=false, _In_ std::function&lt; void __cdecl()&gt; setCustomState=nullptr) const</div></div>
 <div class="ttc" id="aclass_direct_x_1_1_d_x11_1_1_geometric_primitive_html_a376e48c838c29b2ca2d3a6d04c790205"><div class="ttname"><a href="class_direct_x_1_1_d_x11_1_1_geometric_primitive.html#a376e48c838c29b2ca2d3a6d04c790205">DirectX::DX11::GeometricPrimitive::CreateIcosahedron</a></div><div class="ttdeci">static DIRECTX_TOOLKIT_API void __cdecl CreateIcosahedron(VertexCollection &amp;vertices, IndexCollection &amp;indices, float size=1, bool rhcoords=true)</div></div>
 <div class="ttc" id="aclass_direct_x_1_1_d_x11_1_1_geometric_primitive_html_a390e0b15c30504136daf3f0f24260ff3"><div class="ttname"><a href="class_direct_x_1_1_d_x11_1_1_geometric_primitive.html#a390e0b15c30504136daf3f0f24260ff3">DirectX::DX11::GeometricPrimitive::CreateCube</a></div><div class="ttdeci">static DIRECTX_TOOLKIT_API std::unique_ptr&lt; GeometricPrimitive &gt; __cdecl CreateCube(_In_ ID3D11DeviceContext *deviceContext, float size=1, bool rhcoords=true)</div></div>
 <div class="ttc" id="aclass_direct_x_1_1_d_x11_1_1_geometric_primitive_html_a3a95ebd473588530f83e85651b545d9e"><div class="ttname"><a href="class_direct_x_1_1_d_x11_1_1_geometric_primitive.html#a3a95ebd473588530f83e85651b545d9e">DirectX::DX11::GeometricPrimitive::CreateCustom</a></div><div class="ttdeci">static DIRECTX_TOOLKIT_API std::unique_ptr&lt; GeometricPrimitive &gt; __cdecl CreateCustom(_In_ ID3D11DeviceContext *deviceContext, const VertexCollection &amp;vertices, const IndexCollection &amp;indices)</div></div>
-<div class="ttc" id="aclass_direct_x_1_1_d_x11_1_1_geometric_primitive_html_a3aa60322988779970e3c70f9ad015735"><div class="ttname"><a href="class_direct_x_1_1_d_x11_1_1_geometric_primitive.html#a3aa60322988779970e3c70f9ad015735">DirectX::DX11::GeometricPrimitive::VertexCollection</a></div><div class="ttdeci">std::vector&lt; VertexType &gt; VertexCollection</div><div class="ttdef"><b>Definition</b> GeometricPrimitive.h:57</div></div>
+<div class="ttc" id="aclass_direct_x_1_1_d_x11_1_1_geometric_primitive_html_a3aa60322988779970e3c70f9ad015735"><div class="ttname"><a href="class_direct_x_1_1_d_x11_1_1_geometric_primitive.html#a3aa60322988779970e3c70f9ad015735">DirectX::DX11::GeometricPrimitive::VertexCollection</a></div><div class="ttdeci">std::vector&lt; VertexType &gt; VertexCollection</div><div class="ttdef"><b>Definition</b> <a href="#l00057">GeometricPrimitive.h:57</a></div></div>
 <div class="ttc" id="aclass_direct_x_1_1_d_x11_1_1_geometric_primitive_html_a4869c6d57132b7a77fe07c65bbcd6039"><div class="ttname"><a href="class_direct_x_1_1_d_x11_1_1_geometric_primitive.html#a4869c6d57132b7a77fe07c65bbcd6039">DirectX::DX11::GeometricPrimitive::CreateGeoSphere</a></div><div class="ttdeci">static DIRECTX_TOOLKIT_API std::unique_ptr&lt; GeometricPrimitive &gt; __cdecl CreateGeoSphere(_In_ ID3D11DeviceContext *deviceContext, float diameter=1, size_t tessellation=3, bool rhcoords=true)</div></div>
 <div class="ttc" id="aclass_direct_x_1_1_d_x11_1_1_geometric_primitive_html_a64c4f473d02cb121f2d671a3f0c3f9ae"><div class="ttname"><a href="class_direct_x_1_1_d_x11_1_1_geometric_primitive.html#a64c4f473d02cb121f2d671a3f0c3f9ae">DirectX::DX11::GeometricPrimitive::CreateOctahedron</a></div><div class="ttdeci">static DIRECTX_TOOLKIT_API void __cdecl CreateOctahedron(VertexCollection &amp;vertices, IndexCollection &amp;indices, float size=1, bool rhcoords=true)</div></div>
 <div class="ttc" id="aclass_direct_x_1_1_d_x11_1_1_geometric_primitive_html_a67cad2f5b8388316f33bdf8dcac323a6"><div class="ttname"><a href="class_direct_x_1_1_d_x11_1_1_geometric_primitive.html#a67cad2f5b8388316f33bdf8dcac323a6">DirectX::DX11::GeometricPrimitive::CreateTorus</a></div><div class="ttdeci">static DIRECTX_TOOLKIT_API std::unique_ptr&lt; GeometricPrimitive &gt; __cdecl CreateTorus(_In_ ID3D11DeviceContext *deviceContext, float diameter=1, float thickness=0.333f, size_t tessellation=32, bool rhcoords=true)</div></div>
@@ -353,25 +366,29 @@ document.addEventListener('DOMContentLoaded', codefold.init);
 <div class="ttc" id="aclass_direct_x_1_1_d_x11_1_1_geometric_primitive_html_ab64eaf83d021ee9083bc3766de37ba9a"><div class="ttname"><a href="class_direct_x_1_1_d_x11_1_1_geometric_primitive.html#ab64eaf83d021ee9083bc3766de37ba9a">DirectX::DX11::GeometricPrimitive::Draw</a></div><div class="ttdeci">DIRECTX_TOOLKIT_API void XM_CALLCONV Draw(FXMMATRIX world, CXMMATRIX view, CXMMATRIX projection, FXMVECTOR color=Colors::White, _In_opt_ ID3D11ShaderResourceView *texture=nullptr, bool wireframe=false, _In_ std::function&lt; void __cdecl()&gt; setCustomState=nullptr) const</div></div>
 <div class="ttc" id="aclass_direct_x_1_1_d_x11_1_1_geometric_primitive_html_ac3152eff7d8c90a2aab9aea3b6858b94"><div class="ttname"><a href="class_direct_x_1_1_d_x11_1_1_geometric_primitive.html#ac3152eff7d8c90a2aab9aea3b6858b94">DirectX::DX11::GeometricPrimitive::CreateBox</a></div><div class="ttdeci">static DIRECTX_TOOLKIT_API std::unique_ptr&lt; GeometricPrimitive &gt; __cdecl CreateBox(_In_ ID3D11DeviceContext *deviceContext, const XMFLOAT3 &amp;size, bool rhcoords=true, bool invertn=false)</div></div>
 <div class="ttc" id="aclass_direct_x_1_1_d_x11_1_1_geometric_primitive_html_ac674f1aaf4f57fa3642bcce12ccd48d0"><div class="ttname"><a href="class_direct_x_1_1_d_x11_1_1_geometric_primitive.html#ac674f1aaf4f57fa3642bcce12ccd48d0">DirectX::DX11::GeometricPrimitive::CreateGeoSphere</a></div><div class="ttdeci">static DIRECTX_TOOLKIT_API void __cdecl CreateGeoSphere(VertexCollection &amp;vertices, IndexCollection &amp;indices, float diameter=1, size_t tessellation=3, bool rhcoords=true)</div></div>
-<div class="ttc" id="aclass_direct_x_1_1_d_x11_1_1_geometric_primitive_html_ad46f3c4b5537d9b774063d9a9efe50d2"><div class="ttname"><a href="class_direct_x_1_1_d_x11_1_1_geometric_primitive.html#ad46f3c4b5537d9b774063d9a9efe50d2">DirectX::DX11::GeometricPrimitive::VertexType</a></div><div class="ttdeci">VertexPositionNormalTexture VertexType</div><div class="ttdef"><b>Definition</b> GeometricPrimitive.h:56</div></div>
+<div class="ttc" id="aclass_direct_x_1_1_d_x11_1_1_geometric_primitive_html_ad46f3c4b5537d9b774063d9a9efe50d2"><div class="ttname"><a href="class_direct_x_1_1_d_x11_1_1_geometric_primitive.html#ad46f3c4b5537d9b774063d9a9efe50d2">DirectX::DX11::GeometricPrimitive::VertexType</a></div><div class="ttdeci">VertexPositionNormalTexture VertexType</div><div class="ttdef"><b>Definition</b> <a href="#l00056">GeometricPrimitive.h:56</a></div></div>
 <div class="ttc" id="aclass_direct_x_1_1_d_x11_1_1_geometric_primitive_html_ad87f116cd3370a4d111b6261c7c7fe6c"><div class="ttname"><a href="class_direct_x_1_1_d_x11_1_1_geometric_primitive.html#ad87f116cd3370a4d111b6261c7c7fe6c">DirectX::DX11::GeometricPrimitive::CreateTeapot</a></div><div class="ttdeci">static DIRECTX_TOOLKIT_API std::unique_ptr&lt; GeometricPrimitive &gt; __cdecl CreateTeapot(_In_ ID3D11DeviceContext *deviceContext, float size=1, size_t tessellation=8, bool rhcoords=true)</div></div>
-<div class="ttc" id="aclass_direct_x_1_1_d_x11_1_1_geometric_primitive_html_ad905705b2666ff25c16d4144a8f1f222"><div class="ttname"><a href="class_direct_x_1_1_d_x11_1_1_geometric_primitive.html#ad905705b2666ff25c16d4144a8f1f222">DirectX::DX11::GeometricPrimitive::SetDepthBufferMode</a></div><div class="ttdeci">static DIRECTX_TOOLKIT_API void SetDepthBufferMode(bool reverseZ)</div><div class="ttdef"><b>Definition</b> GeometricPrimitive.h:204</div></div>
+<div class="ttc" id="aclass_direct_x_1_1_d_x11_1_1_geometric_primitive_html_ad905705b2666ff25c16d4144a8f1f222"><div class="ttname"><a href="class_direct_x_1_1_d_x11_1_1_geometric_primitive.html#ad905705b2666ff25c16d4144a8f1f222">DirectX::DX11::GeometricPrimitive::SetDepthBufferMode</a></div><div class="ttdeci">static DIRECTX_TOOLKIT_API void SetDepthBufferMode(bool reverseZ)</div><div class="ttdef"><b>Definition</b> <a href="#l00204">GeometricPrimitive.h:204</a></div></div>
 <div class="ttc" id="aclass_direct_x_1_1_d_x11_1_1_geometric_primitive_html_adc30522e8ed98685f4d2027bff4d5024"><div class="ttname"><a href="class_direct_x_1_1_d_x11_1_1_geometric_primitive.html#adc30522e8ed98685f4d2027bff4d5024">DirectX::DX11::GeometricPrimitive::CreateCone</a></div><div class="ttdeci">static DIRECTX_TOOLKIT_API std::unique_ptr&lt; GeometricPrimitive &gt; __cdecl CreateCone(_In_ ID3D11DeviceContext *deviceContext, float diameter=1, float height=1, size_t tessellation=32, bool rhcoords=true)</div></div>
 <div class="ttc" id="aclass_direct_x_1_1_d_x11_1_1_geometric_primitive_html_ae9ed768ddcfeef9a626738dadce88ff2"><div class="ttname"><a href="class_direct_x_1_1_d_x11_1_1_geometric_primitive.html#ae9ed768ddcfeef9a626738dadce88ff2">DirectX::DX11::GeometricPrimitive::DrawInstanced</a></div><div class="ttdeci">DIRECTX_TOOLKIT_API void __cdecl DrawInstanced(_In_ IEffect *effect, _In_ ID3D11InputLayout *inputLayout, uint32_t instanceCount, bool alpha=false, bool wireframe=false, uint32_t startInstanceLocation=0, _In_ std::function&lt; void __cdecl()&gt; setCustomState=nullptr) const</div></div>
 <div class="ttc" id="aclass_direct_x_1_1_d_x11_1_1_geometric_primitive_html_aeec35eda1971f39c87c78bcfa32ca4a1"><div class="ttname"><a href="class_direct_x_1_1_d_x11_1_1_geometric_primitive.html#aeec35eda1971f39c87c78bcfa32ca4a1">DirectX::DX11::GeometricPrimitive::GeometricPrimitive</a></div><div class="ttdeci">GeometricPrimitive(GeometricPrimitive &amp;&amp;)=default</div></div>
 <div class="ttc" id="aclass_direct_x_1_1_d_x11_1_1_geometric_primitive_html_af1a4bbbf461e3337bd75defe492861e6"><div class="ttname"><a href="class_direct_x_1_1_d_x11_1_1_geometric_primitive.html#af1a4bbbf461e3337bd75defe492861e6">DirectX::DX11::GeometricPrimitive::CreateSphere</a></div><div class="ttdeci">static DIRECTX_TOOLKIT_API void __cdecl CreateSphere(VertexCollection &amp;vertices, IndexCollection &amp;indices, float diameter=1, size_t tessellation=16, bool rhcoords=true, bool invertn=false)</div></div>
 <div class="ttc" id="aclass_direct_x_1_1_d_x11_1_1_geometric_primitive_html_af51fe9eda6cd44666cc8bcd440851a7c"><div class="ttname"><a href="class_direct_x_1_1_d_x11_1_1_geometric_primitive.html#af51fe9eda6cd44666cc8bcd440851a7c">DirectX::DX11::GeometricPrimitive::CreateTetrahedron</a></div><div class="ttdeci">static DIRECTX_TOOLKIT_API std::unique_ptr&lt; GeometricPrimitive &gt; __cdecl CreateTetrahedron(_In_ ID3D11DeviceContext *deviceContext, float size=1, bool rhcoords=true)</div></div>
 <div class="ttc" id="aclass_direct_x_1_1_d_x11_1_1_geometric_primitive_html_afecf4638e9e7fc07c1be73b740b42754"><div class="ttname"><a href="class_direct_x_1_1_d_x11_1_1_geometric_primitive.html#afecf4638e9e7fc07c1be73b740b42754">DirectX::DX11::GeometricPrimitive::CreateInputLayout</a></div><div class="ttdeci">DIRECTX_TOOLKIT_API void __cdecl CreateInputLayout(_In_ IEffect *effect, _Outptr_ ID3D11InputLayout **inputLayout) const</div></div>
-<div class="ttc" id="aclass_direct_x_1_1_d_x11_1_1_i_effect_html"><div class="ttname"><a href="class_direct_x_1_1_d_x11_1_1_i_effect.html">DirectX::DX11::IEffect</a></div><div class="ttdef"><b>Definition</b> Effects.h:58</div></div>
-<div class="ttc" id="anamespace_direct_x_1_1_d_x11_html"><div class="ttname"><a href="namespace_direct_x_1_1_d_x11.html">DirectX::DX11</a></div><div class="ttdef"><b>Definition</b> BufferHelpers.h:124</div></div>
-<div class="ttc" id="anamespace_direct_x_html"><div class="ttname"><a href="namespace_direct_x.html">DirectX</a></div><div class="ttdef"><b>Definition</b> SoundCommon.h:50</div></div>
-<div class="ttc" id="anamespacestd_html"><div class="ttname"><a href="namespacestd.html">std</a></div><div class="ttdef"><b>Definition</b> SimpleMath.h:1023</div></div>
-<div class="ttc" id="astruct_direct_x_1_1_d_x11_1_1_vertex_position_normal_texture_html"><div class="ttname"><a href="struct_direct_x_1_1_d_x11_1_1_vertex_position_normal_texture.html">DirectX::DX11::VertexPositionNormalTexture</a></div><div class="ttdef"><b>Definition</b> VertexTypes.h:274</div></div>
+<div class="ttc" id="aclass_direct_x_1_1_d_x11_1_1_i_effect_html"><div class="ttname"><a href="class_direct_x_1_1_d_x11_1_1_i_effect.html">DirectX::DX11::IEffect</a></div><div class="ttdef"><b>Definition</b> <a href="_effects_8h_source.html#l00057">Effects.h:58</a></div></div>
+<div class="ttc" id="anamespace_direct_x_1_1_d_x11_html"><div class="ttname"><a href="namespace_direct_x_1_1_d_x11.html">DirectX::DX11</a></div><div class="ttdef"><b>Definition</b> <a href="_buffer_helpers_8h_source.html#l00123">BufferHelpers.h:124</a></div></div>
+<div class="ttc" id="anamespace_direct_x_html"><div class="ttname"><a href="namespace_direct_x.html">DirectX</a></div><div class="ttdef"><b>Definition</b> <a href="_sound_common_8h_source.html#l00049">SoundCommon.h:50</a></div></div>
+<div class="ttc" id="anamespacestd_html"><div class="ttname"><a href="namespacestd.html">std</a></div><div class="ttdef"><b>Definition</b> <a href="_simple_math_8h_source.html#l01022">SimpleMath.h:1023</a></div></div>
+<div class="ttc" id="astruct_direct_x_1_1_d_x11_1_1_vertex_position_normal_texture_html"><div class="ttname"><a href="struct_direct_x_1_1_d_x11_1_1_vertex_position_normal_texture.html">DirectX::DX11::VertexPositionNormalTexture</a></div><div class="ttdef"><b>Definition</b> <a href="_vertex_types_8h_source.html#l00273">VertexTypes.h:274</a></div></div>
 </div><!-- fragment --></div><!-- contents -->
-<!-- start footer part -->
-<hr class="footer"/><address class="footer"><small>
-Generated by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.18.0
-</small></address>
 </div><!-- doc-content -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="dir_5a1ebc351386c6a8a02c6bc6c09c13d1.html">GraficasComputacionales3D</a></li><li class="navelem"><a href="dir_34239c5273054c4a43711ed6f5e71911.html">ThirdParties</a></li><li class="navelem"><a href="dir_3ce12abf98c1169433d2fd95295b81f2.html">DirectXTK</a></li><li class="navelem"><a href="dir_adfcde92c91ca93d737d962f24d58e1e.html">Inc</a></li><li class="navelem"><a href="_geometric_primitive_8h.html">GeometricPrimitive.h</a></li>
+    <li class="footer">Generated by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.18.0 </li>
+  </ul>
+</div>
 </body>
 </html>

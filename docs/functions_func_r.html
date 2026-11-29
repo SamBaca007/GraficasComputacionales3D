@@ -7,8 +7,12 @@
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
 <title>GraficasComputacionales3D: Class Members - Functions</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="dynsections.js"></script>
 <script type="text/javascript" src="codefolding.js"></script>
 <script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
 <script type="text/javascript" src="cookie.js"></script>
 <link href="search/search.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="search/searchdata.js"></script>
@@ -40,7 +44,7 @@ document.addEventListener('DOMContentLoaded', codefold.init);
 <script type="application/json" id="doxygen-config">
 {
   "relPath": "",
-  "generateTreeView": false,
+  "generateTreeView": true,
   "searchEngine": true,
   "serverBasedSearch": false,
   "disableIndex": false,
@@ -72,6 +76,19 @@ document.addEventListener('DOMContentLoaded', codefold.init);
   </ul>
 </div><!-- main-nav -->
 </div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded',() => { initNavTree('functions_func_r.html','',''); });
+</script>
+<div id="container">
 <div id="doc-content">
 <!-- window showing the filter options -->
 <div id="MSearchSelectWindow">
@@ -98,6 +115,7 @@ document.addEventListener('DOMContentLoaded', codefold.init);
 
 <h3 class="doxsection"><a id="index_r" name="index_r"></a>- r -</h3><ul>
 <li>R()&#160;:&#160;<a class="el" href="struct_direct_x_1_1_simple_math_1_1_color.html#a0fa5ea339520d2219a749d502eb1253b">DirectX::SimpleMath::Color</a></li>
+<li>RasterizerState()&#160;:&#160;<a class="el" href="class_rasterizer_state.html#ace720ec69fc113ae93d891a0be176c1d">RasterizerState</a></li>
 <li>Ray()&#160;:&#160;<a class="el" href="class_direct_x_1_1_simple_math_1_1_ray.html#a40679db5ec3ff1f456b3f01bf0dd1b33">DirectX::SimpleMath::Ray</a></li>
 <li>Read()&#160;:&#160;<a class="el" href="class_direct_x_1_1_binary_reader.html#ac95172fbee3c8d2f1686b155874912bb">DirectX::BinaryReader</a></li>
 <li>ReadArray()&#160;:&#160;<a class="el" href="class_direct_x_1_1_binary_reader.html#aab47dc568872c0544e6a9301dc872b15">DirectX::BinaryReader</a></li>
@@ -109,7 +127,8 @@ document.addEventListener('DOMContentLoaded', codefold.init);
 <li>ReleaseCache()&#160;:&#160;<a class="el" href="class_d_g_s_l_effect_factory_1_1_impl.html#aeb3ed2c8e4c250f8f3296a1da9d60593">DirectX::DGSLEffectFactory::Impl</a>, <a class="el" href="class_direct_x_1_1_d_x11_1_1_d_g_s_l_effect_factory.html#a91af031033dc20b29ff72d9acb3681f3">DirectX::DX11::DGSLEffectFactory</a>, <a class="el" href="class_direct_x_1_1_d_x11_1_1_effect_factory.html#ad65f1e741c07be7a37ecf520116f7b9a">DirectX::DX11::EffectFactory</a>, <a class="el" href="class_direct_x_1_1_d_x11_1_1_n_p_r_effect_factory.html#a6163cbfb49b2e3fb5356084d8b2aa4b4">DirectX::DX11::NPREffectFactory</a>, <a class="el" href="class_direct_x_1_1_d_x11_1_1_p_b_r_effect_factory.html#a9fccef15132e473ecfba13cf5251f386">DirectX::DX11::PBREffectFactory</a>, <a class="el" href="class_effect_factory_1_1_impl.html#a6800e054f3a76a42992294ba94aa0108">DirectX::EffectFactory::Impl</a>, <a class="el" href="class_n_p_r_effect_factory_1_1_impl.html#abb8635508c340bde7a00eea5d4d394f9">DirectX::NPREffectFactory::Impl</a>, <a class="el" href="class_p_b_r_effect_factory_1_1_impl.html#aeff38c0bb542fdc789053d1348418970">DirectX::PBREffectFactory::Impl</a></li>
 <li>ReleaseResources()&#160;:&#160;<a class="el" href="struct_engine_1_1_implementation.html#a0b0a64cce5a79351b49d91faf7676428">Engine::Implementation</a></li>
 <li>Render()&#160;:&#160;<a class="el" href="class_engine.html#a6d88a8133a6035dc85db139139b99c6e">Engine</a></li>
-<li>render()&#160;:&#160;<a class="el" href="class_buffer.html#a5beead86521e875016731a77c6af08f6">Buffer</a>, <a class="el" href="class_texture2_d.html#a02b7f5952af042238837d4eab7eecab1">Texture2D</a></li>
+<li>render()&#160;:&#160;<a class="el" href="class_buffer.html#a5beead86521e875016731a77c6af08f6">Buffer</a>, <a class="el" href="class_depth_stencil_view.html#a87d09cc62b11bd3cdf92b3e51b7128df">DepthStencilView</a>, <a class="el" href="class_input_layout.html#ae5bb86e9c73d6b92bdfc22029c378314">InputLayout</a>, <a class="el" href="class_rasterizer_state.html#ad5585d68274c5a5bf5a4ed3aa6806ea1">RasterizerState</a>, <a class="el" href="class_render_target_view.html#ad9ac3fccde4a7428aa872359a73cd78b">RenderTargetView</a>, <a class="el" href="class_shader_program.html#a3d839da206404e2676ec39603d412b87">ShaderProgram</a>, <a class="el" href="class_texture2_d.html#a02b7f5952af042238837d4eab7eecab1">Texture2D</a></li>
+<li>RenderTargetView()&#160;:&#160;<a class="el" href="class_render_target_view.html#a596a04160299e650944d0cb732216e8d">RenderTargetView</a></li>
 <li>requireContext()&#160;:&#160;<a class="el" href="class_device_context.html#af2a29b3b17846e266629cbfa9190192f">DeviceContext</a></li>
 <li>Reset()&#160;:&#160;<a class="el" href="class_audio_engine_1_1_impl.html#a1aec1dce05704e86514c9585ba1b2f18">DirectX::AudioEngine::Impl</a>, <a class="el" href="class_direct_x_1_1_audio_engine.html#a58b7bbe8d037b18042fdfb4114dd7266">DirectX::AudioEngine</a>, <a class="el" href="class_direct_x_1_1_game_pad_1_1_button_state_tracker.html#acf98dbbfac38d2ca3a841a5475363b89">DirectX::GamePad::ButtonStateTracker</a>, <a class="el" href="class_keyboard_1_1_impl.html#a94e935756573fcfc2188b875101e27aa">DirectX::Keyboard::Impl</a>, <a class="el" href="class_direct_x_1_1_keyboard_1_1_keyboard_state_tracker.html#aabfef10881d6a7368213626a0cbc8624">DirectX::Keyboard::KeyboardStateTracker</a>, <a class="el" href="class_direct_x_1_1_keyboard.html#ac127fc629cc84cfc9bc955ae572350b2">DirectX::Keyboard</a>, <a class="el" href="class_direct_x_1_1_mouse_1_1_button_state_tracker.html#a396d7839c0ef491dc066b39c5a1fe494">DirectX::Mouse::ButtonStateTracker</a></li>
 <li>ResetBoneTransforms()&#160;:&#160;<a class="el" href="class_direct_x_1_1_d_x11_1_1_i_effect_skinning.html#aa3748b634eeae863d42d04e1781f47c0">DirectX::DX11::IEffectSkinning</a>, <a class="el" href="class_direct_x_1_1_d_x11_1_1_skinned_d_g_s_l_effect.html#acc52e1c47011ac4daf9c1d920dc1f60c">DirectX::DX11::SkinnedDGSLEffect</a>, <a class="el" href="class_direct_x_1_1_d_x11_1_1_skinned_effect.html#a7dd0c70f43aa856cc1a5890638479c0c">DirectX::DX11::SkinnedEffect</a>, <a class="el" href="class_direct_x_1_1_d_x11_1_1_skinned_normal_map_effect.html#a2a88e24ac1616b70ad0d081e4f9b976d">DirectX::DX11::SkinnedNormalMapEffect</a>, <a class="el" href="class_direct_x_1_1_d_x11_1_1_skinned_n_p_r_effect.html#aa95b807187751365db9cac8a42aebdb3">DirectX::DX11::SkinnedNPREffect</a>, <a class="el" href="class_direct_x_1_1_d_x11_1_1_skinned_p_b_r_effect.html#a3b1fb0560a8dfa701c61347bf30a2736">DirectX::DX11::SkinnedPBREffect</a></li>
@@ -123,10 +142,13 @@ document.addEventListener('DOMContentLoaded', codefold.init);
 <li>RSSetViewports()&#160;:&#160;<a class="el" href="class_device_context.html#a62e2b7216664523e5554a178e5081a75">DeviceContext</a></li>
 </ul>
 </div><!-- contents -->
-<!-- start footer part -->
-<hr class="footer"/><address class="footer"><small>
-Generated by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.18.0
-</small></address>
 </div><!-- doc-content -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="footer">Generated by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.18.0 </li>
+  </ul>
+</div>
 </body>
 </html>

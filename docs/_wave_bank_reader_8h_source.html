@@ -7,8 +7,12 @@
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
 <title>GraficasComputacionales3D: GraficasComputacionales3D/ThirdParties/DirectXTK/Audio/WaveBankReader.h Source File</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="dynsections.js"></script>
 <script type="text/javascript" src="codefolding.js"></script>
 <script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
 <script type="text/javascript" src="cookie.js"></script>
 <link href="search/search.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="search/searchdata.js"></script>
@@ -40,7 +44,7 @@ document.addEventListener('DOMContentLoaded', codefold.init);
 <script type="application/json" id="doxygen-config">
 {
   "relPath": "",
-  "generateTreeView": false,
+  "generateTreeView": true,
   "searchEngine": true,
   "serverBasedSearch": false,
   "disableIndex": false,
@@ -71,6 +75,21 @@ document.addEventListener('DOMContentLoaded', codefold.init);
     </li>
   </ul>
 </div><!-- main-nav -->
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded',() => { initNavTree('_wave_bank_reader_8h_source.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
 <!-- window showing the filter options -->
 <div id="MSearchSelectWindow">
 </div>
@@ -89,12 +108,6 @@ document.addEventListener('DOMContentLoaded', codefold.init);
 </div>
 </div>
 
-<div id="nav-path" class="navpath">
-  <ul>
-<li class="navelem"><a href="dir_5a1ebc351386c6a8a02c6bc6c09c13d1.html">GraficasComputacionales3D</a></li><li class="navelem"><a href="dir_34239c5273054c4a43711ed6f5e71911.html">ThirdParties</a></li><li class="navelem"><a href="dir_3ce12abf98c1169433d2fd95295b81f2.html">DirectXTK</a></li><li class="navelem"><a href="dir_438a7a4df1cf77c7df023ff0040b0ff4.html">Audio</a></li>  </ul>
-</div>
-</div><!-- top -->
-<div id="doc-content">
 <div class="header">
   <div class="headertitle"><div class="title">WaveBankReader.h</div></div>
 </div><!--header-->
@@ -186,38 +199,42 @@ document.addEventListener('DOMContentLoaded', codefold.init);
 <div class="line"><a id="l00082" name="l00082"></a><span class="lineno">   82</span>    };</div>
 </div>
 <div class="line"><a id="l00083" name="l00083"></a><span class="lineno">   83</span>}</div>
-<div class="ttc" id="aclass_direct_x_1_1_wave_bank_reader_html_a134f8ace8cde4cab12e64f0abbb685e1"><div class="ttname"><a href="class_direct_x_1_1_wave_bank_reader.html#a134f8ace8cde4cab12e64f0abbb685e1">DirectX::WaveBankReader::HasNames</a></div><div class="ttdeci">bool HasNames() const noexcept</div><div class="ttdef"><b>Definition</b> WaveBankReader.cpp:1297</div></div>
-<div class="ttc" id="aclass_direct_x_1_1_wave_bank_reader_html_a2ad7b1978f51ae2e2cea7481afec441a"><div class="ttname"><a href="class_direct_x_1_1_wave_bank_reader.html#a2ad7b1978f51ae2e2cea7481afec441a">DirectX::WaveBankReader::BankAudioSize</a></div><div class="ttdeci">uint32_t BankAudioSize() const noexcept</div><div class="ttdef"><b>Definition</b> WaveBankReader.cpp:1329</div></div>
-<div class="ttc" id="aclass_direct_x_1_1_wave_bank_reader_html_a2ec9adf03d35e11cf51a13b12c54b6b2"><div class="ttname"><a href="class_direct_x_1_1_wave_bank_reader.html#a2ec9adf03d35e11cf51a13b12c54b6b2">DirectX::WaveBankReader::Open</a></div><div class="ttdeci">HRESULT Open(_In_z_ const wchar_t *szFileName) noexcept</div><div class="ttdef"><b>Definition</b> WaveBankReader.cpp:1252</div></div>
-<div class="ttc" id="aclass_direct_x_1_1_wave_bank_reader_html_a3555288de20069e25eaecc85dd256555"><div class="ttname"><a href="class_direct_x_1_1_wave_bank_reader.html#a3555288de20069e25eaecc85dd256555">DirectX::WaveBankReader::IsPrepared</a></div><div class="ttdeci">bool IsPrepared() noexcept</div><div class="ttdef"><b>Definition</b> WaveBankReader.cpp:1274</div></div>
-<div class="ttc" id="aclass_direct_x_1_1_wave_bank_reader_html_a3a1e4c9f86b27da3d51dbff448fffd09"><div class="ttname"><a href="class_direct_x_1_1_wave_bank_reader.html#a3a1e4c9f86b27da3d51dbff448fffd09">DirectX::WaveBankReader::WaitOnPrepare</a></div><div class="ttdeci">void WaitOnPrepare() noexcept</div><div class="ttdef"><b>Definition</b> WaveBankReader.cpp:1283</div></div>
-<div class="ttc" id="aclass_direct_x_1_1_wave_bank_reader_html_a50ed0b658fddf6af82f9fc74e96c5b7a"><div class="ttname"><a href="class_direct_x_1_1_wave_bank_reader.html#a50ed0b658fddf6af82f9fc74e96c5b7a">DirectX::WaveBankReader::GetFormat</a></div><div class="ttdeci">HRESULT GetFormat(_In_ uint32_t index, _Out_writes_bytes_(maxsize) WAVEFORMATEX *pFormat, _In_ size_t maxsize) const noexcept</div><div class="ttdef"><b>Definition</b> WaveBankReader.cpp:1336</div></div>
-<div class="ttc" id="aclass_direct_x_1_1_wave_bank_reader_html_a519664a5a3e389664a5192e026e418b5"><div class="ttname"><a href="class_direct_x_1_1_wave_bank_reader.html#a519664a5a3e389664a5192e026e418b5">DirectX::WaveBankReader::Count</a></div><div class="ttdeci">uint32_t Count() const noexcept</div><div class="ttdef"><b>Definition</b> WaveBankReader.cpp:1323</div></div>
-<div class="ttc" id="aclass_direct_x_1_1_wave_bank_reader_html_a65814e765c107e614830b939bdbe4c86"><div class="ttname"><a href="class_direct_x_1_1_wave_bank_reader.html#a65814e765c107e614830b939bdbe4c86">DirectX::WaveBankReader::GetAsyncHandle</a></div><div class="ttdeci">HANDLE GetAsyncHandle() const noexcept</div><div class="ttdef"><b>Definition</b> WaveBankReader.cpp:1363</div></div>
+<div class="ttc" id="aclass_direct_x_1_1_wave_bank_reader_html_a134f8ace8cde4cab12e64f0abbb685e1"><div class="ttname"><a href="class_direct_x_1_1_wave_bank_reader.html#a134f8ace8cde4cab12e64f0abbb685e1">DirectX::WaveBankReader::HasNames</a></div><div class="ttdeci">bool HasNames() const noexcept</div><div class="ttdef"><b>Definition</b> <a href="_wave_bank_reader_8cpp_source.html#l01297">WaveBankReader.cpp:1297</a></div></div>
+<div class="ttc" id="aclass_direct_x_1_1_wave_bank_reader_html_a2ad7b1978f51ae2e2cea7481afec441a"><div class="ttname"><a href="class_direct_x_1_1_wave_bank_reader.html#a2ad7b1978f51ae2e2cea7481afec441a">DirectX::WaveBankReader::BankAudioSize</a></div><div class="ttdeci">uint32_t BankAudioSize() const noexcept</div><div class="ttdef"><b>Definition</b> <a href="_wave_bank_reader_8cpp_source.html#l01329">WaveBankReader.cpp:1329</a></div></div>
+<div class="ttc" id="aclass_direct_x_1_1_wave_bank_reader_html_a2ec9adf03d35e11cf51a13b12c54b6b2"><div class="ttname"><a href="class_direct_x_1_1_wave_bank_reader.html#a2ec9adf03d35e11cf51a13b12c54b6b2">DirectX::WaveBankReader::Open</a></div><div class="ttdeci">HRESULT Open(_In_z_ const wchar_t *szFileName) noexcept</div><div class="ttdef"><b>Definition</b> <a href="_wave_bank_reader_8cpp_source.html#l01252">WaveBankReader.cpp:1252</a></div></div>
+<div class="ttc" id="aclass_direct_x_1_1_wave_bank_reader_html_a3555288de20069e25eaecc85dd256555"><div class="ttname"><a href="class_direct_x_1_1_wave_bank_reader.html#a3555288de20069e25eaecc85dd256555">DirectX::WaveBankReader::IsPrepared</a></div><div class="ttdeci">bool IsPrepared() noexcept</div><div class="ttdef"><b>Definition</b> <a href="_wave_bank_reader_8cpp_source.html#l01274">WaveBankReader.cpp:1274</a></div></div>
+<div class="ttc" id="aclass_direct_x_1_1_wave_bank_reader_html_a3a1e4c9f86b27da3d51dbff448fffd09"><div class="ttname"><a href="class_direct_x_1_1_wave_bank_reader.html#a3a1e4c9f86b27da3d51dbff448fffd09">DirectX::WaveBankReader::WaitOnPrepare</a></div><div class="ttdeci">void WaitOnPrepare() noexcept</div><div class="ttdef"><b>Definition</b> <a href="_wave_bank_reader_8cpp_source.html#l01283">WaveBankReader.cpp:1283</a></div></div>
+<div class="ttc" id="aclass_direct_x_1_1_wave_bank_reader_html_a50ed0b658fddf6af82f9fc74e96c5b7a"><div class="ttname"><a href="class_direct_x_1_1_wave_bank_reader.html#a50ed0b658fddf6af82f9fc74e96c5b7a">DirectX::WaveBankReader::GetFormat</a></div><div class="ttdeci">HRESULT GetFormat(_In_ uint32_t index, _Out_writes_bytes_(maxsize) WAVEFORMATEX *pFormat, _In_ size_t maxsize) const noexcept</div><div class="ttdef"><b>Definition</b> <a href="_wave_bank_reader_8cpp_source.html#l01336">WaveBankReader.cpp:1336</a></div></div>
+<div class="ttc" id="aclass_direct_x_1_1_wave_bank_reader_html_a519664a5a3e389664a5192e026e418b5"><div class="ttname"><a href="class_direct_x_1_1_wave_bank_reader.html#a519664a5a3e389664a5192e026e418b5">DirectX::WaveBankReader::Count</a></div><div class="ttdeci">uint32_t Count() const noexcept</div><div class="ttdef"><b>Definition</b> <a href="_wave_bank_reader_8cpp_source.html#l01323">WaveBankReader.cpp:1323</a></div></div>
+<div class="ttc" id="aclass_direct_x_1_1_wave_bank_reader_html_a65814e765c107e614830b939bdbe4c86"><div class="ttname"><a href="class_direct_x_1_1_wave_bank_reader.html#a65814e765c107e614830b939bdbe4c86">DirectX::WaveBankReader::GetAsyncHandle</a></div><div class="ttdeci">HANDLE GetAsyncHandle() const noexcept</div><div class="ttdef"><b>Definition</b> <a href="_wave_bank_reader_8cpp_source.html#l01363">WaveBankReader.cpp:1363</a></div></div>
 <div class="ttc" id="aclass_direct_x_1_1_wave_bank_reader_html_a6a5c8e66cdf9eda3fd37b84689ab0d72"><div class="ttname"><a href="class_direct_x_1_1_wave_bank_reader.html#a6a5c8e66cdf9eda3fd37b84689ab0d72">DirectX::WaveBankReader::WaveBankReader</a></div><div class="ttdeci">WaveBankReader(WaveBankReader const &amp;)=delete</div></div>
-<div class="ttc" id="aclass_direct_x_1_1_wave_bank_reader_html_a744a2c4bd5b6d690be26424c16786836"><div class="ttname"><a href="class_direct_x_1_1_wave_bank_reader.html#a744a2c4bd5b6d690be26424c16786836">DirectX::WaveBankReader::GetWaveData</a></div><div class="ttdeci">HRESULT GetWaveData(_In_ uint32_t index, _Outptr_ const uint8_t **pData, _Out_ uint32_t &amp;dataSize) const noexcept</div><div class="ttdef"><b>Definition</b> WaveBankReader.cpp:1343</div></div>
+<div class="ttc" id="aclass_direct_x_1_1_wave_bank_reader_html_a744a2c4bd5b6d690be26424c16786836"><div class="ttname"><a href="class_direct_x_1_1_wave_bank_reader.html#a744a2c4bd5b6d690be26424c16786836">DirectX::WaveBankReader::GetWaveData</a></div><div class="ttdeci">HRESULT GetWaveData(_In_ uint32_t index, _Outptr_ const uint8_t **pData, _Out_ uint32_t &amp;dataSize) const noexcept</div><div class="ttdef"><b>Definition</b> <a href="_wave_bank_reader_8cpp_source.html#l01343">WaveBankReader.cpp:1343</a></div></div>
 <div class="ttc" id="aclass_direct_x_1_1_wave_bank_reader_html_a86b2375a09e88ec857fb187afdc5f0d7"><div class="ttname"><a href="class_direct_x_1_1_wave_bank_reader.html#a86b2375a09e88ec857fb187afdc5f0d7">DirectX::WaveBankReader::operator=</a></div><div class="ttdeci">WaveBankReader &amp; operator=(WaveBankReader &amp;&amp;)=default</div></div>
-<div class="ttc" id="aclass_direct_x_1_1_wave_bank_reader_html_aaa5e6b8e0e0e80a143499c9481f3d460"><div class="ttname"><a href="class_direct_x_1_1_wave_bank_reader.html#aaa5e6b8e0e0e80a143499c9481f3d460">DirectX::WaveBankReader::IsStreamingBank</a></div><div class="ttdeci">bool IsStreamingBank() const noexcept</div><div class="ttdef"><b>Definition</b> WaveBankReader.cpp:1303</div></div>
-<div class="ttc" id="aclass_direct_x_1_1_wave_bank_reader_html_ab584b9653c114a5ab1f3f194c08db471"><div class="ttname"><a href="class_direct_x_1_1_wave_bank_reader.html#ab584b9653c114a5ab1f3f194c08db471">DirectX::WaveBankReader::BankName</a></div><div class="ttdeci">const char * BankName() const noexcept</div><div class="ttdef"><b>Definition</b> WaveBankReader.cpp:1317</div></div>
+<div class="ttc" id="aclass_direct_x_1_1_wave_bank_reader_html_aaa5e6b8e0e0e80a143499c9481f3d460"><div class="ttname"><a href="class_direct_x_1_1_wave_bank_reader.html#aaa5e6b8e0e0e80a143499c9481f3d460">DirectX::WaveBankReader::IsStreamingBank</a></div><div class="ttdeci">bool IsStreamingBank() const noexcept</div><div class="ttdef"><b>Definition</b> <a href="_wave_bank_reader_8cpp_source.html#l01303">WaveBankReader.cpp:1303</a></div></div>
+<div class="ttc" id="aclass_direct_x_1_1_wave_bank_reader_html_ab584b9653c114a5ab1f3f194c08db471"><div class="ttname"><a href="class_direct_x_1_1_wave_bank_reader.html#ab584b9653c114a5ab1f3f194c08db471">DirectX::WaveBankReader::BankName</a></div><div class="ttdeci">const char * BankName() const noexcept</div><div class="ttdef"><b>Definition</b> <a href="_wave_bank_reader_8cpp_source.html#l01317">WaveBankReader.cpp:1317</a></div></div>
 <div class="ttc" id="aclass_direct_x_1_1_wave_bank_reader_html_ab99be709b127f6e024d88bd10668672b"><div class="ttname"><a href="class_direct_x_1_1_wave_bank_reader.html#ab99be709b127f6e024d88bd10668672b">DirectX::WaveBankReader::WaveBankReader</a></div><div class="ttdeci">WaveBankReader(WaveBankReader &amp;&amp;)=default</div></div>
-<div class="ttc" id="aclass_direct_x_1_1_wave_bank_reader_html_ac5305dc261b2d1909c6ce320a2233047"><div class="ttname"><a href="class_direct_x_1_1_wave_bank_reader.html#ac5305dc261b2d1909c6ce320a2233047">DirectX::WaveBankReader::WaveBankReader</a></div><div class="ttdeci">WaveBankReader() noexcept(false)</div><div class="ttdef"><b>Definition</b> WaveBankReader.cpp:1242</div></div>
-<div class="ttc" id="aclass_direct_x_1_1_wave_bank_reader_html_aca78da05279aab92f0b0f83d65f4c1cf"><div class="ttname"><a href="class_direct_x_1_1_wave_bank_reader.html#aca78da05279aab92f0b0f83d65f4c1cf">DirectX::WaveBankReader::GetSeekTable</a></div><div class="ttdeci">HRESULT GetSeekTable(_In_ uint32_t index, _Out_ const uint32_t **pData, _Out_ uint32_t &amp;dataCount, _Out_ uint32_t &amp;tag) const noexcept</div><div class="ttdef"><b>Definition</b> WaveBankReader.cpp:1350</div></div>
-<div class="ttc" id="aclass_direct_x_1_1_wave_bank_reader_html_adcf1feede1070887cfdcb6fbc3416a7c"><div class="ttname"><a href="class_direct_x_1_1_wave_bank_reader.html#adcf1feede1070887cfdcb6fbc3416a7c">DirectX::WaveBankReader::Find</a></div><div class="ttdeci">uint32_t Find(_In_z_ const char *name) const</div><div class="ttdef"><b>Definition</b> WaveBankReader.cpp:1259</div></div>
-<div class="ttc" id="aclass_direct_x_1_1_wave_bank_reader_html_ae3e4fedea9f72088cf9241b08f622312"><div class="ttname"><a href="class_direct_x_1_1_wave_bank_reader.html#ae3e4fedea9f72088cf9241b08f622312">DirectX::WaveBankReader::GetMetadata</a></div><div class="ttdeci">HRESULT GetMetadata(_In_ uint32_t index, _Out_ Metadata &amp;metadata) const noexcept</div><div class="ttdef"><b>Definition</b> WaveBankReader.cpp:1357</div></div>
-<div class="ttc" id="aclass_direct_x_1_1_wave_bank_reader_html_ae647f20c65eba2ffb7113a0666c88ea4"><div class="ttname"><a href="class_direct_x_1_1_wave_bank_reader.html#ae647f20c65eba2ffb7113a0666c88ea4">DirectX::WaveBankReader::GetWaveAlignment</a></div><div class="ttdeci">uint32_t GetWaveAlignment() const noexcept</div><div class="ttdef"><b>Definition</b> WaveBankReader.cpp:1369</div></div>
-<div class="ttc" id="aclass_wave_bank_reader_1_1_impl_html"><div class="ttname"><a href="class_wave_bank_reader_1_1_impl.html">DirectX::WaveBankReader::Impl</a></div><div class="ttdef"><b>Definition</b> WaveBankReader.cpp:454</div></div>
-<div class="ttc" id="anamespace_direct_x_html"><div class="ttname"><a href="namespace_direct_x.html">DirectX</a></div><div class="ttdef"><b>Definition</b> SoundCommon.h:50</div></div>
-<div class="ttc" id="astruct_direct_x_1_1_wave_bank_reader_1_1_metadata_html"><div class="ttname"><a href="struct_direct_x_1_1_wave_bank_reader_1_1_metadata.html">DirectX::WaveBankReader::Metadata</a></div><div class="ttdef"><b>Definition</b> WaveBankReader.h:68</div></div>
-<div class="ttc" id="astruct_direct_x_1_1_wave_bank_reader_1_1_metadata_html_a6933f3edd86bae6dc9de4e4a8c7ffea6"><div class="ttname"><a href="struct_direct_x_1_1_wave_bank_reader_1_1_metadata.html#a6933f3edd86bae6dc9de4e4a8c7ffea6">DirectX::WaveBankReader::Metadata::loopStart</a></div><div class="ttdeci">uint32_t loopStart</div><div class="ttdef"><b>Definition</b> WaveBankReader.h:70</div></div>
-<div class="ttc" id="astruct_direct_x_1_1_wave_bank_reader_1_1_metadata_html_a9c659f672900c2bba8c28ecbaac128c2"><div class="ttname"><a href="struct_direct_x_1_1_wave_bank_reader_1_1_metadata.html#a9c659f672900c2bba8c28ecbaac128c2">DirectX::WaveBankReader::Metadata::duration</a></div><div class="ttdeci">uint32_t duration</div><div class="ttdef"><b>Definition</b> WaveBankReader.h:69</div></div>
-<div class="ttc" id="astruct_direct_x_1_1_wave_bank_reader_1_1_metadata_html_aa6e5dd184797c8c63bc83fa0147ad551"><div class="ttname"><a href="struct_direct_x_1_1_wave_bank_reader_1_1_metadata.html#aa6e5dd184797c8c63bc83fa0147ad551">DirectX::WaveBankReader::Metadata::loopLength</a></div><div class="ttdeci">uint32_t loopLength</div><div class="ttdef"><b>Definition</b> WaveBankReader.h:71</div></div>
-<div class="ttc" id="astruct_direct_x_1_1_wave_bank_reader_1_1_metadata_html_ac3c4675edfa7fc241cb463cfb81788bd"><div class="ttname"><a href="struct_direct_x_1_1_wave_bank_reader_1_1_metadata.html#ac3c4675edfa7fc241cb463cfb81788bd">DirectX::WaveBankReader::Metadata::offsetBytes</a></div><div class="ttdeci">uint32_t offsetBytes</div><div class="ttdef"><b>Definition</b> WaveBankReader.h:72</div></div>
-<div class="ttc" id="astruct_direct_x_1_1_wave_bank_reader_1_1_metadata_html_ae728d57737d2c990d061630fccf8b0b9"><div class="ttname"><a href="struct_direct_x_1_1_wave_bank_reader_1_1_metadata.html#ae728d57737d2c990d061630fccf8b0b9">DirectX::WaveBankReader::Metadata::lengthBytes</a></div><div class="ttdeci">uint32_t lengthBytes</div><div class="ttdef"><b>Definition</b> WaveBankReader.h:73</div></div>
+<div class="ttc" id="aclass_direct_x_1_1_wave_bank_reader_html_ac5305dc261b2d1909c6ce320a2233047"><div class="ttname"><a href="class_direct_x_1_1_wave_bank_reader.html#ac5305dc261b2d1909c6ce320a2233047">DirectX::WaveBankReader::WaveBankReader</a></div><div class="ttdeci">WaveBankReader() noexcept(false)</div><div class="ttdef"><b>Definition</b> <a href="_wave_bank_reader_8cpp_source.html#l01242">WaveBankReader.cpp:1242</a></div></div>
+<div class="ttc" id="aclass_direct_x_1_1_wave_bank_reader_html_aca78da05279aab92f0b0f83d65f4c1cf"><div class="ttname"><a href="class_direct_x_1_1_wave_bank_reader.html#aca78da05279aab92f0b0f83d65f4c1cf">DirectX::WaveBankReader::GetSeekTable</a></div><div class="ttdeci">HRESULT GetSeekTable(_In_ uint32_t index, _Out_ const uint32_t **pData, _Out_ uint32_t &amp;dataCount, _Out_ uint32_t &amp;tag) const noexcept</div><div class="ttdef"><b>Definition</b> <a href="_wave_bank_reader_8cpp_source.html#l01350">WaveBankReader.cpp:1350</a></div></div>
+<div class="ttc" id="aclass_direct_x_1_1_wave_bank_reader_html_adcf1feede1070887cfdcb6fbc3416a7c"><div class="ttname"><a href="class_direct_x_1_1_wave_bank_reader.html#adcf1feede1070887cfdcb6fbc3416a7c">DirectX::WaveBankReader::Find</a></div><div class="ttdeci">uint32_t Find(_In_z_ const char *name) const</div><div class="ttdef"><b>Definition</b> <a href="_wave_bank_reader_8cpp_source.html#l01259">WaveBankReader.cpp:1259</a></div></div>
+<div class="ttc" id="aclass_direct_x_1_1_wave_bank_reader_html_ae3e4fedea9f72088cf9241b08f622312"><div class="ttname"><a href="class_direct_x_1_1_wave_bank_reader.html#ae3e4fedea9f72088cf9241b08f622312">DirectX::WaveBankReader::GetMetadata</a></div><div class="ttdeci">HRESULT GetMetadata(_In_ uint32_t index, _Out_ Metadata &amp;metadata) const noexcept</div><div class="ttdef"><b>Definition</b> <a href="_wave_bank_reader_8cpp_source.html#l01357">WaveBankReader.cpp:1357</a></div></div>
+<div class="ttc" id="aclass_direct_x_1_1_wave_bank_reader_html_ae647f20c65eba2ffb7113a0666c88ea4"><div class="ttname"><a href="class_direct_x_1_1_wave_bank_reader.html#ae647f20c65eba2ffb7113a0666c88ea4">DirectX::WaveBankReader::GetWaveAlignment</a></div><div class="ttdeci">uint32_t GetWaveAlignment() const noexcept</div><div class="ttdef"><b>Definition</b> <a href="_wave_bank_reader_8cpp_source.html#l01369">WaveBankReader.cpp:1369</a></div></div>
+<div class="ttc" id="aclass_wave_bank_reader_1_1_impl_html"><div class="ttname"><a href="class_wave_bank_reader_1_1_impl.html">DirectX::WaveBankReader::Impl</a></div><div class="ttdef"><b>Definition</b> <a href="_wave_bank_reader_8cpp_source.html#l00453">WaveBankReader.cpp:454</a></div></div>
+<div class="ttc" id="anamespace_direct_x_html"><div class="ttname"><a href="namespace_direct_x.html">DirectX</a></div><div class="ttdef"><b>Definition</b> <a href="_sound_common_8h_source.html#l00049">SoundCommon.h:50</a></div></div>
+<div class="ttc" id="astruct_direct_x_1_1_wave_bank_reader_1_1_metadata_html"><div class="ttname"><a href="struct_direct_x_1_1_wave_bank_reader_1_1_metadata.html">DirectX::WaveBankReader::Metadata</a></div><div class="ttdef"><b>Definition</b> <a href="#l00067">WaveBankReader.h:68</a></div></div>
+<div class="ttc" id="astruct_direct_x_1_1_wave_bank_reader_1_1_metadata_html_a6933f3edd86bae6dc9de4e4a8c7ffea6"><div class="ttname"><a href="struct_direct_x_1_1_wave_bank_reader_1_1_metadata.html#a6933f3edd86bae6dc9de4e4a8c7ffea6">DirectX::WaveBankReader::Metadata::loopStart</a></div><div class="ttdeci">uint32_t loopStart</div><div class="ttdef"><b>Definition</b> <a href="#l00070">WaveBankReader.h:70</a></div></div>
+<div class="ttc" id="astruct_direct_x_1_1_wave_bank_reader_1_1_metadata_html_a9c659f672900c2bba8c28ecbaac128c2"><div class="ttname"><a href="struct_direct_x_1_1_wave_bank_reader_1_1_metadata.html#a9c659f672900c2bba8c28ecbaac128c2">DirectX::WaveBankReader::Metadata::duration</a></div><div class="ttdeci">uint32_t duration</div><div class="ttdef"><b>Definition</b> <a href="#l00069">WaveBankReader.h:69</a></div></div>
+<div class="ttc" id="astruct_direct_x_1_1_wave_bank_reader_1_1_metadata_html_aa6e5dd184797c8c63bc83fa0147ad551"><div class="ttname"><a href="struct_direct_x_1_1_wave_bank_reader_1_1_metadata.html#aa6e5dd184797c8c63bc83fa0147ad551">DirectX::WaveBankReader::Metadata::loopLength</a></div><div class="ttdeci">uint32_t loopLength</div><div class="ttdef"><b>Definition</b> <a href="#l00071">WaveBankReader.h:71</a></div></div>
+<div class="ttc" id="astruct_direct_x_1_1_wave_bank_reader_1_1_metadata_html_ac3c4675edfa7fc241cb463cfb81788bd"><div class="ttname"><a href="struct_direct_x_1_1_wave_bank_reader_1_1_metadata.html#ac3c4675edfa7fc241cb463cfb81788bd">DirectX::WaveBankReader::Metadata::offsetBytes</a></div><div class="ttdeci">uint32_t offsetBytes</div><div class="ttdef"><b>Definition</b> <a href="#l00072">WaveBankReader.h:72</a></div></div>
+<div class="ttc" id="astruct_direct_x_1_1_wave_bank_reader_1_1_metadata_html_ae728d57737d2c990d061630fccf8b0b9"><div class="ttname"><a href="struct_direct_x_1_1_wave_bank_reader_1_1_metadata.html#ae728d57737d2c990d061630fccf8b0b9">DirectX::WaveBankReader::Metadata::lengthBytes</a></div><div class="ttdeci">uint32_t lengthBytes</div><div class="ttdef"><b>Definition</b> <a href="#l00073">WaveBankReader.h:73</a></div></div>
 </div><!-- fragment --></div><!-- contents -->
-<!-- start footer part -->
-<hr class="footer"/><address class="footer"><small>
-Generated by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.18.0
-</small></address>
 </div><!-- doc-content -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="dir_5a1ebc351386c6a8a02c6bc6c09c13d1.html">GraficasComputacionales3D</a></li><li class="navelem"><a href="dir_34239c5273054c4a43711ed6f5e71911.html">ThirdParties</a></li><li class="navelem"><a href="dir_3ce12abf98c1169433d2fd95295b81f2.html">DirectXTK</a></li><li class="navelem"><a href="dir_438a7a4df1cf77c7df023ff0040b0ff4.html">Audio</a></li><li class="navelem"><a href="_wave_bank_reader_8h.html">WaveBankReader.h</a></li>
+    <li class="footer">Generated by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.18.0 </li>
+  </ul>
+</div>
 </body>
 </html>

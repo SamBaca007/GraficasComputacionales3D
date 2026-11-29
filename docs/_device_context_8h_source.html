@@ -7,8 +7,12 @@
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
 <title>GraficasComputacionales3D: GraficasComputacionales3D/Engine/include/Rendering/DeviceContext.h Source File</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="dynsections.js"></script>
 <script type="text/javascript" src="codefolding.js"></script>
 <script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
 <script type="text/javascript" src="cookie.js"></script>
 <link href="search/search.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="search/searchdata.js"></script>
@@ -40,7 +44,7 @@ document.addEventListener('DOMContentLoaded', codefold.init);
 <script type="application/json" id="doxygen-config">
 {
   "relPath": "",
-  "generateTreeView": false,
+  "generateTreeView": true,
   "searchEngine": true,
   "serverBasedSearch": false,
   "disableIndex": false,
@@ -71,6 +75,21 @@ document.addEventListener('DOMContentLoaded', codefold.init);
     </li>
   </ul>
 </div><!-- main-nav -->
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded',() => { initNavTree('_device_context_8h_source.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
 <!-- window showing the filter options -->
 <div id="MSearchSelectWindow">
 </div>
@@ -89,12 +108,6 @@ document.addEventListener('DOMContentLoaded', codefold.init);
 </div>
 </div>
 
-<div id="nav-path" class="navpath">
-  <ul>
-<li class="navelem"><a href="dir_5a1ebc351386c6a8a02c6bc6c09c13d1.html">GraficasComputacionales3D</a></li><li class="navelem"><a href="dir_13e439800e3d07f2a744ad0aa3a61855.html">Engine</a></li><li class="navelem"><a href="dir_c4c82202326019cc58e5a31da99d6516.html">include</a></li><li class="navelem"><a href="dir_b31b5a18a2e36e9ceb1d302a02691d3a.html">Rendering</a></li>  </ul>
-</div>
-</div><!-- top -->
-<div id="doc-content">
 <div class="header">
   <div class="headertitle"><div class="title">DeviceContext.h</div></div>
 </div><!--header-->
@@ -210,13 +223,17 @@ document.addEventListener('DOMContentLoaded', codefold.init);
 </div>
 <div class="ttc" id="a_prerequisites_8h_html"><div class="ttname"><a href="_prerequisites_8h.html">Prerequisites.h</a></div><div class="ttdoc">Archivo de cabecera principal con las dependencias y la API base del motor.</div></div>
 <div class="ttc" id="aclass_device_context_html_a0be9fc4f417095192a349c47fa930550"><div class="ttname"><a href="class_device_context.html#a0be9fc4f417095192a349c47fa930550">DeviceContext::DeviceContext</a></div><div class="ttdeci">DeviceContext()=default</div><div class="ttdoc">Constructor por defecto.</div></div>
-<div class="ttc" id="aclass_device_context_html_aa29abe5892ef2c5d6ed3d54f47314621"><div class="ttname"><a href="class_device_context.html#aa29abe5892ef2c5d6ed3d54f47314621">DeviceContext::getDeviceContextAdress</a></div><div class="ttdeci">ID3D11DeviceContext ** getDeviceContextAdress() noexcept</div><div class="ttdoc">Obtiene la dirección de memoria del puntero del contexto.</div><div class="ttdef"><b>Definition</b> DeviceContext.h:38</div></div>
-<div class="ttc" id="aclass_device_context_html_aefe6ce634e5daa3747dee6e2061b4914"><div class="ttname"><a href="class_device_context.html#aefe6ce634e5daa3747dee6e2061b4914">DeviceContext::getDeviceContext</a></div><div class="ttdeci">ID3D11DeviceContext * getDeviceContext() const noexcept</div><div class="ttdoc">Obtiene el puntero directo al recurso nativo ID3D11DeviceContext.</div><div class="ttdef"><b>Definition</b> DeviceContext.h:29</div></div>
+<div class="ttc" id="aclass_device_context_html_aa29abe5892ef2c5d6ed3d54f47314621"><div class="ttname"><a href="class_device_context.html#aa29abe5892ef2c5d6ed3d54f47314621">DeviceContext::getDeviceContextAdress</a></div><div class="ttdeci">ID3D11DeviceContext ** getDeviceContextAdress() noexcept</div><div class="ttdoc">Obtiene la direcciÃ³n de memoria del puntero del contexto.</div><div class="ttdef"><b>Definition</b> <a href="#l00038">DeviceContext.h:38</a></div></div>
+<div class="ttc" id="aclass_device_context_html_aefe6ce634e5daa3747dee6e2061b4914"><div class="ttname"><a href="class_device_context.html#aefe6ce634e5daa3747dee6e2061b4914">DeviceContext::getDeviceContext</a></div><div class="ttdeci">ID3D11DeviceContext * getDeviceContext() const noexcept</div><div class="ttdoc">Obtiene el puntero directo al recurso nativo ID3D11DeviceContext.</div><div class="ttdef"><b>Definition</b> <a href="#l00029">DeviceContext.h:29</a></div></div>
 </div><!-- fragment --></div><!-- contents -->
-<!-- start footer part -->
-<hr class="footer"/><address class="footer"><small>
-Generated by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.18.0
-</small></address>
 </div><!-- doc-content -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="dir_5a1ebc351386c6a8a02c6bc6c09c13d1.html">GraficasComputacionales3D</a></li><li class="navelem"><a href="dir_13e439800e3d07f2a744ad0aa3a61855.html">Engine</a></li><li class="navelem"><a href="dir_c4c82202326019cc58e5a31da99d6516.html">include</a></li><li class="navelem"><a href="dir_b31b5a18a2e36e9ceb1d302a02691d3a.html">Rendering</a></li><li class="navelem"><a href="_device_context_8h.html">DeviceContext.h</a></li>
+    <li class="footer">Generated by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.18.0 </li>
+  </ul>
+</div>
 </body>
 </html>

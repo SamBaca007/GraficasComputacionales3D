@@ -7,8 +7,12 @@
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
 <title>GraficasComputacionales3D: Window Class Reference</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="dynsections.js"></script>
 <script type="text/javascript" src="codefolding.js"></script>
 <script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
 <script type="text/javascript" src="cookie.js"></script>
 <link href="search/search.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="search/searchdata.js"></script>
@@ -40,7 +44,7 @@ document.addEventListener('DOMContentLoaded', codefold.init);
 <script type="application/json" id="doxygen-config">
 {
   "relPath": "",
-  "generateTreeView": false,
+  "generateTreeView": true,
   "searchEngine": true,
   "serverBasedSearch": false,
   "disableIndex": false,
@@ -71,6 +75,21 @@ document.addEventListener('DOMContentLoaded', codefold.init);
     </li>
   </ul>
 </div><!-- main-nav -->
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded',() => { initNavTree('class_window.html','','class_window-members'); });
+</script>
+<div id="container">
+<div id="doc-content">
 <!-- window showing the filter options -->
 <div id="MSearchSelectWindow">
 </div>
@@ -89,12 +108,7 @@ document.addEventListener('DOMContentLoaded', codefold.init);
 </div>
 </div>
 
-</div><!-- top -->
-<div id="doc-content">
 <div class="header">
-  <div class="summary">
-<a href="#pub-methods">Public Member Functions</a> &#124;
-<a href="class_window-members.html">List of all members</a>  </div>
   <div class="headertitle"><div class="title">Window Class Reference<span class="mlabels"><span class="mlabel final">final</span></span></div></div>
 </div><!--header-->
 <div class="contents">
@@ -109,11 +123,11 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:a685a2ed99afee9abe60252d5378c8078" id="r_a685a2ed99afee9abe60252d5378c8078"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a685a2ed99afee9abe60252d5378c8078">Window</a> ()=default</td></tr>
 <tr class="memdesc:a685a2ed99afee9abe60252d5378c8078"><td class="mdescLeft">&#160;</td><td class="mdescRight">Constructor por defecto.  <br /></td></tr>
 <tr class="memitem:a245d821e6016fa1f6970ccbbedd635f6" id="r_a245d821e6016fa1f6970ccbbedd635f6"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a245d821e6016fa1f6970ccbbedd635f6">~Window</a> ()</td></tr>
-<tr class="memdesc:a245d821e6016fa1f6970ccbbedd635f6"><td class="mdescLeft">&#160;</td><td class="mdescRight">Destructor de la ventana. Asegura la correcta destrucción de los recursos.  <br /></td></tr>
+<tr class="memdesc:a245d821e6016fa1f6970ccbbedd635f6"><td class="mdescLeft">&#160;</td><td class="mdescRight">Destructor de la ventana. Asegura la correcta destrucciÃ³n de los recursos.  <br /></td></tr>
 <tr class="memitem:ac238aa8b8ead259b7f7c6a0c6329af31" id="r_ac238aa8b8ead259b7f7c6a0c6329af31"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#ac238aa8b8ead259b7f7c6a0c6329af31">Create</a> (HINSTANCE instance, const wchar_t *title, UINT clientWidth, UINT clientHeight) noexcept</td></tr>
 <tr class="memdesc:ac238aa8b8ead259b7f7c6a0c6329af31"><td class="mdescLeft">&#160;</td><td class="mdescRight">Crea e inicializa la ventana de Windows.  <br /></td></tr>
 <tr class="memitem:a9f66662f619ad6f27a36fb75e97b2d17" id="r_a9f66662f619ad6f27a36fb75e97b2d17"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a9f66662f619ad6f27a36fb75e97b2d17">Show</a> (int showCommand) noexcept</td></tr>
-<tr class="memdesc:a9f66662f619ad6f27a36fb75e97b2d17"><td class="mdescLeft">&#160;</td><td class="mdescRight">Muestra u oculta la ventana según el comando especificado.  <br /></td></tr>
+<tr class="memdesc:a9f66662f619ad6f27a36fb75e97b2d17"><td class="mdescLeft">&#160;</td><td class="mdescRight">Muestra u oculta la ventana segÃºn el comando especificado.  <br /></td></tr>
 <tr class="memitem:a6ddfbe568acb956a1bc0e55807c28e1a" id="r_a6ddfbe568acb956a1bc0e55807c28e1a"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a6ddfbe568acb956a1bc0e55807c28e1a">Destroy</a> () noexcept</td></tr>
 <tr class="memdesc:a6ddfbe568acb956a1bc0e55807c28e1a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Destruye la ventana y desregistra su clase en el sistema operativo.  <br /></td></tr>
 <tr class="memitem:a1c7693e843d2e1906ffac5edf1c2eb0e" id="r_a1c7693e843d2e1906ffac5edf1c2eb0e"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a1c7693e843d2e1906ffac5edf1c2eb0e">ProcessMessages</a> () noexcept</td></tr>
@@ -123,14 +137,16 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:a0738c5787553d47af1f83859d6ed21d4" id="r_a0738c5787553d47af1f83859d6ed21d4"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a0738c5787553d47af1f83859d6ed21d4">IsMinimized</a> () const noexcept</td></tr>
 <tr class="memdesc:a0738c5787553d47af1f83859d6ed21d4"><td class="mdescLeft">&#160;</td><td class="mdescRight">Comprueba si la ventana se encuentra actualmente minimizada.  <br /></td></tr>
 <tr id="pub-methods-0" class="groupHeader"><td colspan="2"><div class="groupHeader">Constructores eliminados</div></td></tr>
-<tr><td colspan="2" class="ititle"><div class="groupText"><p>Evitan la copia de la clase para garantizar que el Handle (HWND) sea único. </p>
+<tr><td colspan="2" class="ititle"><div class="groupText"><p>Evitan la copia de la clase para garantizar que el Handle (HWND) sea Ãºnico. </p>
 </div></td></tr>
 <tr class="memitem:ac877b031e11ba0b517a8b1db3c315175" id="r_ac877b031e11ba0b517a8b1db3c315175"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#ac877b031e11ba0b517a8b1db3c315175">Window</a> (const <a class="el" href="class_window.html">Window</a> &amp;)=delete</td></tr>
 <tr class="memitem:a8d5dc7c6e47b4f319b54a411e79fb30c" id="r_a8d5dc7c6e47b4f319b54a411e79fb30c"><td class="memItemLeft"><a class="el" href="class_window.html">Window</a> &amp;&#160;</td><td class="memItemRight"><a class="el" href="#a8d5dc7c6e47b4f319b54a411e79fb30c">operator=</a> (const <a class="el" href="class_window.html">Window</a> &amp;)=delete</td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>Clase final que representa y gestiona la ventana principal del motor. </p>
-<p>Esta clase maneja la interacción directa con la API de Win32 para la ventana. Está diseñada para no ser copiable ni heredable. </p>
+<p>Esta clase maneja la interacciÃ³n directa con la API de Win32 para la ventana. EstÃ¡ diseÃ±ada para no ser copiable ni heredable. </p>
+
+<p class="definition">Definition at line <a class="el" href="_window_8h_source.html#l00026">26</a> of file <a class="el" href="_window_8h_source.html">Window.h</a>.</p>
 </div><a name="doc-constructors" id="doc-constructors"></a><h2 id="header-doc-constructors" class="groupheader">Constructor &amp; Destructor Documentation</h2>
 <a id="a685a2ed99afee9abe60252d5378c8078" name="a685a2ed99afee9abe60252d5378c8078"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a685a2ed99afee9abe60252d5378c8078">&#9670;&#160;</a></span>Window() <span class="overload">[1/2]</span></h2>
@@ -174,8 +190,10 @@ Public Member Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p>Destructor de la ventana. Asegura la correcta destrucción de los recursos. </p>
+<p>Destructor de la ventana. Asegura la correcta destrucciÃ³n de los recursos. </p>
 <p>Destruye la instancia de la ventana invocando la limpieza de recursos. </p>
+
+<p class="definition">Definition at line <a class="el" href="_window_8cpp_source.html#l00011">11</a> of file <a class="el" href="_window_8cpp_source.html">Window.cpp</a>.</p>
 
 </div>
 </div>
@@ -244,30 +262,32 @@ Public Member Functions</h2></td></tr>
 
 <p>Crea e inicializa la ventana de Windows. </p>
 <p>Registra la clase de ventana y crea la instancia correspondiente en Win32.</p>
-<p>Registra la clase de ventana en el sistema (si no lo está ya) y crea la instancia ajustando el tamaño del área cliente al tamaño especificado.</p>
+<p>Registra la clase de ventana en el sistema (si no lo estÃ¡ ya) y crea la instancia ajustando el tamaÃ±o del Ã¡rea cliente al tamaÃ±o especificado.</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">instance</td><td>Handle de la instancia de la aplicación (HINSTANCE). </td></tr>
-    <tr><td class="paramname">title</td><td>Título que se mostrará en la barra superior de la ventana. </td></tr>
-    <tr><td class="paramname">clientWidth</td><td>Ancho deseado para el área cliente (sin bordes) en píxeles. </td></tr>
-    <tr><td class="paramname">clientHeight</td><td>Alto deseado para el área cliente (sin bordes) en píxeles. </td></tr>
+    <tr><td class="paramname">instance</td><td>Handle de la instancia de la aplicaciÃ³n (HINSTANCE). </td></tr>
+    <tr><td class="paramname">title</td><td>TÃ­tulo que se mostrarÃ¡ en la barra superior de la ventana. </td></tr>
+    <tr><td class="paramname">clientWidth</td><td>Ancho deseado para el Ã¡rea cliente (sin bordes) en pÃ­xeles. </td></tr>
+    <tr><td class="paramname">clientHeight</td><td>Alto deseado para el Ã¡rea cliente (sin bordes) en pÃ­xeles. </td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section return"><dt>Returns</dt><dd>true si la ventana se creó exitosamente, false en caso de error.</dd></dl>
-<p>Configura los estilos de la ventana, ajusta las dimensiones del área cliente y llama a la API de Windows para generar el handle (HWND).</p>
+<dl class="section return"><dt>Returns</dt><dd>true si la ventana se creÃ³ exitosamente, false en caso de error.</dd></dl>
+<p>Configura los estilos de la ventana, ajusta las dimensiones del Ã¡rea cliente y llama a la API de Windows para generar el handle (HWND).</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">instance</td><td>Instancia del módulo (HINSTANCE). </td></tr>
-    <tr><td class="paramname">title</td><td>Título en la barra de la ventana. </td></tr>
-    <tr><td class="paramname">clientWidth</td><td>Ancho deseado del área cliente. </td></tr>
-    <tr><td class="paramname">clientHeight</td><td>Alto deseado del área cliente. </td></tr>
+    <tr><td class="paramname">instance</td><td>Instancia del mÃ³dulo (HINSTANCE). </td></tr>
+    <tr><td class="paramname">title</td><td>TÃ­tulo en la barra de la ventana. </td></tr>
+    <tr><td class="paramname">clientWidth</td><td>Ancho deseado del Ã¡rea cliente. </td></tr>
+    <tr><td class="paramname">clientHeight</td><td>Alto deseado del Ã¡rea cliente. </td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section return"><dt>Returns</dt><dd>true Si la creación fue exitosa. </dd>
+<dl class="section return"><dt>Returns</dt><dd>true Si la creaciÃ³n fue exitosa. </dd>
 <dd>
-false Si los parámetros son inválidos o falla el registro/creación en Win32. </dd></dl>
+false Si los parÃ¡metros son invÃ¡lidos o falla el registro/creaciÃ³n en Win32. </dd></dl>
+
+<p class="definition">Definition at line <a class="el" href="_window_8cpp_source.html#l00028">28</a> of file <a class="el" href="_window_8cpp_source.html">Window.cpp</a>.</p>
 
 </div>
 </div>
@@ -297,6 +317,8 @@ false Si los parámetros son inválidos o falla el registro/creación en Win32. </d
 <p>Destruye la ventana y desregistra su clase en el sistema operativo. </p>
 <p>Destruye la ventana de Win32 y desregistra la clase asociada si estaba registrada. </p>
 
+<p class="definition">Definition at line <a class="el" href="_window_8cpp_source.html#l00103">103</a> of file <a class="el" href="_window_8cpp_source.html">Window.cpp</a>.</p>
+
 </div>
 </div>
 <a id="a1488783acfb9d0b126186c00a3b32f5e" name="a1488783acfb9d0b126186c00a3b32f5e"></a>
@@ -325,6 +347,8 @@ false Si los parámetros son inválidos o falla el registro/creación en Win32. </d
 <p>Obtiene el handle nativo (HWND) de la ventana. </p>
 <dl class="section return"><dt>Returns</dt><dd>HWND Handle de la ventana actual. </dd></dl>
 
+<p class="definition">Definition at line <a class="el" href="_window_8h_source.html#l00089">89</a> of file <a class="el" href="_window_8h_source.html">Window.h</a>.</p>
+
 </div>
 </div>
 <a id="a0738c5787553d47af1f83859d6ed21d4" name="a0738c5787553d47af1f83859d6ed21d4"></a>
@@ -351,12 +375,14 @@ false Si los parámetros son inválidos o falla el registro/creación en Win32. </d
 </div><div class="memdoc">
 
 <p>Comprueba si la ventana se encuentra actualmente minimizada. </p>
-<p>Consulta si la ventana está actualmente minimizada.</p>
-<dl class="section return"><dt>Returns</dt><dd>true si la ventana está minimizada, false de lo contrario.</dd>
+<p>Consulta si la ventana estÃ¡ actualmente minimizada.</p>
+<dl class="section return"><dt>Returns</dt><dd>true si la ventana estÃ¡ minimizada, false de lo contrario.</dd>
 <dd>
-true Si la ventana está minimizada. </dd>
+true Si la ventana estÃ¡ minimizada. </dd>
 <dd>
-false Si la ventana está visible o no se ha creado. </dd></dl>
+false Si la ventana estÃ¡ visible o no se ha creado. </dd></dl>
+
+<p class="definition">Definition at line <a class="el" href="_window_8cpp_source.html#l00144">144</a> of file <a class="el" href="_window_8cpp_source.html">Window.cpp</a>.</p>
 
 </div>
 </div>
@@ -410,12 +436,14 @@ false Si la ventana está visible o no se ha creado. </dd></dl>
 
 <p>Extrae y procesa los mensajes de la cola de mensajes de Windows. </p>
 <p>Procesa de forma no bloqueante todos los mensajes pendientes en la cola de la ventana.</p>
-<p>Este método debe llamarse en cada ciclo del bucle principal para mantener la ventana activa y responsiva.</p>
-<dl class="section return"><dt>Returns</dt><dd>true si los mensajes se procesaron con normalidad. false si se recibió WM_QUIT (solicitud de cierre).</dd>
+<p>Este mÃ©todo debe llamarse en cada ciclo del bucle principal para mantener la ventana activa y responsiva.</p>
+<dl class="section return"><dt>Returns</dt><dd>true si los mensajes se procesaron con normalidad. false si se recibiÃ³ WM_QUIT (solicitud de cierre).</dd>
 <dd>
 true Si se procesaron los mensajes correctamente. </dd>
 <dd>
-false Si se interceptó el mensaje WM_QUIT (indicando el cierre de la aplicación). </dd></dl>
+false Si se interceptÃ³ el mensaje WM_QUIT (indicando el cierre de la aplicaciÃ³n). </dd></dl>
+
+<p class="definition">Definition at line <a class="el" href="_window_8cpp_source.html#l00123">123</a> of file <a class="el" href="_window_8cpp_source.html">Window.cpp</a>.</p>
 
 </div>
 </div>
@@ -442,27 +470,40 @@ false Si se interceptó el mensaje WM_QUIT (indicando el cierre de la aplicación)
 </table>
 </div><div class="memdoc">
 
-<p>Muestra u oculta la ventana según el comando especificado. </p>
+<p>Muestra u oculta la ventana segÃºn el comando especificado. </p>
 <p>Muestra y actualiza el estado de visibilidad de la ventana.</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">showCommand</td><td>Comando de visualización de Win32 (ej. SW_SHOW, SW_HIDE).</td></tr>
-    <tr><td class="paramname">showCommand</td><td>Comando de visualización de Win32 (ej. SW_SHOW). </td></tr>
+    <tr><td class="paramname">showCommand</td><td>Comando de visualizaciÃ³n de Win32 (ej. SW_SHOW, SW_HIDE).</td></tr>
+    <tr><td class="paramname">showCommand</td><td>Comando de visualizaciÃ³n de Win32 (ej. SW_SHOW). </td></tr>
   </table>
   </dd>
 </dl>
+
+<p class="definition">Definition at line <a class="el" href="_window_8cpp_source.html#l00093">93</a> of file <a class="el" href="_window_8cpp_source.html">Window.cpp</a>.</p>
 
 </div>
 </div>
 <hr/>The documentation for this class was generated from the following files:<ul>
 <li>GraficasComputacionales3D/Sandbox/include/<a class="el" href="_window_8h_source.html">Window.h</a></li>
-<li>GraficasComputacionales3D/Sandbox/source/<a class="el" href="_window_8cpp.html">Window.cpp</a></li>
+<li>GraficasComputacionales3D/Sandbox/source/<a class="el" href="_window_8cpp_source.html">Window.cpp</a></li>
 </ul>
 </div><!-- contents -->
-<!-- start footer part -->
-<hr class="footer"/><address class="footer"><small>
-Generated by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.18.0
-</small></address>
 </div><!-- doc-content -->
+<div id="page-nav" class="page-nav-panel">
+<div id="page-nav-resize-handle"></div>
+<div id="page-nav-tree">
+<div id="page-nav-contents">
+</div><!-- page-nav-contents -->
+</div><!-- page-nav-tree -->
+</div><!-- page-nav -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="class_window.html">Window</a></li>
+    <li class="footer">Generated by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.18.0 </li>
+  </ul>
+</div>
 </body>
 </html>

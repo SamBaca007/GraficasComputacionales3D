@@ -7,8 +7,12 @@
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
 <title>GraficasComputacionales3D: SKILL</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="dynsections.js"></script>
 <script type="text/javascript" src="codefolding.js"></script>
 <script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
 <script type="text/javascript" src="cookie.js"></script>
 <link href="search/search.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="search/searchdata.js"></script>
@@ -40,7 +44,7 @@ document.addEventListener('DOMContentLoaded', codefold.init);
 <script type="application/json" id="doxygen-config">
 {
   "relPath": "",
-  "generateTreeView": false,
+  "generateTreeView": true,
   "searchEngine": true,
   "serverBasedSearch": false,
   "disableIndex": false,
@@ -71,6 +75,21 @@ document.addEventListener('DOMContentLoaded', codefold.init);
     </li>
   </ul>
 </div><!-- main-nav -->
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded',() => { initNavTree('md__graficas_computacionales3_d_2_third_parties_2_direct_x_t_k_2skills_2directxtk-usage_2_s_k_i_l_l.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
 <!-- window showing the filter options -->
 <div id="MSearchSelectWindow">
 </div>
@@ -89,8 +108,6 @@ document.addEventListener('DOMContentLoaded', codefold.init);
 </div>
 </div>
 
-</div><!-- top -->
-<div id="doc-content">
 <div><div class="header">
   <div class="headertitle"><div class="title">SKILL </div></div>
 </div><!--header-->
@@ -101,7 +118,7 @@ autotoc_md255</h2>
 <h2 class="doxsection"><a class="anchor" id="autotoc_md256"></a>
 version: "1.0"</h2>
 <h1 class="doxsection"><a class="anchor" id="autotoc_md257"></a>
-DirectX Tool Kit for DirectX 11 — Usage Guide</h1>
+DirectX Tool Kit for DirectX 11 â€” Usage Guide</h1>
 <h2 class="doxsection"><a class="anchor" id="autotoc_md258"></a>
 Overview</h2>
 <p>The <em><a class="el" href="namespace_direct_x.html">DirectX</a> Tool Kit</em> (aka DirectXTK) is a collection of helper classes for writing <a class="el" href="namespace_direct_x.html">DirectX</a> 11.x code in C++. It is designed to be used as a shared source project, NuGet package, or vcpkg port integrated into your game or graphics application.</p>
@@ -177,7 +194,7 @@ Minimum Setup</h2>
 </ol>
 <h2 class="doxsection"><a class="anchor" id="autotoc_md265"></a>
 API Reference</h2>
-<p>The public API is defined in the header files in the <span class="tt">Inc/</span> directory. See the <a class="el" href="md__graficas_computacionales3_d_2_third_parties_2_direct_x_t_k_2skills_2directxtk-usage_2reference_2overview.html" title="DirectX Tool Kit — API Reference Overview">reference overview</a> for a categorized summary of all classes and helpers.</p>
+<p>The public API is defined in the header files in the <span class="tt">Inc/</span> directory. See the <a class="el" href="md__graficas_computacionales3_d_2_third_parties_2_direct_x_t_k_2skills_2directxtk-usage_2reference_2overview.html" title="DirectX Tool Kit â€” API Reference Overview">reference overview</a> for a categorized summary of all classes and helpers.</p>
 <p>Full documentation for each class is available on the <a href="https://github.com/microsoft/DirectXTK/wiki">GitHub wiki</a>.</p>
 <p>API signatures are defined in the public headers under the <span class="tt">Inc/</span> directory. Always consult those headers for the authoritative function signatures, parameters, and SAL annotations.</p>
 <h2 class="doxsection"><a class="anchor" id="autotoc_md266"></a>
@@ -187,7 +204,7 @@ Resource Ownership</h3>
 <p>DirectXTK classes follow RAII principles. Most objects are created with <span class="tt">std::make_unique</span> and destroyed automatically. COM resources are managed with <span class="tt">Microsoft::WRL::ComPtr</span>.</p>
 <h3 class="doxsection"><a class="anchor" id="autotoc_md268"></a>
 Device-Dependent vs Device-Independent</h3>
-<p>Most DirectXTK objects are <b>device-dependent</b> — they are created with a <span class="tt">ID3D11Device*</span> and must be recreated if the device is lost. Plan your resource management accordingly.</p>
+<p>Most DirectXTK objects are <b>device-dependent</b> â€” they are created with a <span class="tt">ID3D11Device*</span> and must be recreated if the device is lost. Plan your resource management accordingly.</p>
 <h3 class="doxsection"><a class="anchor" id="autotoc_md269"></a>
 Thread Safety</h3>
 <p>DirectXTK rendering classes (SpriteBatch, Effects, PrimitiveBatch, etc.) are <b>not</b> thread-safe. Use one instance per thread, or synchronize access externally. Resource creation (texture loading, model loading) can be done from any thread.</p>
@@ -301,10 +318,20 @@ Further Reading</h2>
 </ul>
 </div></div><!-- contents -->
 </div><!-- PageDoc -->
-<!-- start footer part -->
-<hr class="footer"/><address class="footer"><small>
-Generated by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.18.0
-</small></address>
 </div><!-- doc-content -->
+<div id="page-nav" class="page-nav-panel">
+<div id="page-nav-resize-handle"></div>
+<div id="page-nav-tree">
+<div id="page-nav-contents">
+</div><!-- page-nav-contents -->
+</div><!-- page-nav-tree -->
+</div><!-- page-nav -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="footer">Generated by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.18.0 </li>
+  </ul>
+</div>
 </body>
 </html>

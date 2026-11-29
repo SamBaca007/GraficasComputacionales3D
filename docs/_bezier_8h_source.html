@@ -7,8 +7,12 @@
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
 <title>GraficasComputacionales3D: GraficasComputacionales3D/ThirdParties/DirectXTK/Src/Bezier.h Source File</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="dynsections.js"></script>
 <script type="text/javascript" src="codefolding.js"></script>
 <script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
 <script type="text/javascript" src="cookie.js"></script>
 <link href="search/search.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="search/searchdata.js"></script>
@@ -40,7 +44,7 @@ document.addEventListener('DOMContentLoaded', codefold.init);
 <script type="application/json" id="doxygen-config">
 {
   "relPath": "",
-  "generateTreeView": false,
+  "generateTreeView": true,
   "searchEngine": true,
   "serverBasedSearch": false,
   "disableIndex": false,
@@ -71,6 +75,21 @@ document.addEventListener('DOMContentLoaded', codefold.init);
     </li>
   </ul>
 </div><!-- main-nav -->
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded',() => { initNavTree('_bezier_8h_source.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
 <!-- window showing the filter options -->
 <div id="MSearchSelectWindow">
 </div>
@@ -89,12 +108,6 @@ document.addEventListener('DOMContentLoaded', codefold.init);
 </div>
 </div>
 
-<div id="nav-path" class="navpath">
-  <ul>
-<li class="navelem"><a href="dir_5a1ebc351386c6a8a02c6bc6c09c13d1.html">GraficasComputacionales3D</a></li><li class="navelem"><a href="dir_34239c5273054c4a43711ed6f5e71911.html">ThirdParties</a></li><li class="navelem"><a href="dir_3ce12abf98c1169433d2fd95295b81f2.html">DirectXTK</a></li><li class="navelem"><a href="dir_13751bc8bae2f6876d40231a73a95b49.html">Src</a></li>  </ul>
-</div>
-</div><!-- top -->
-<div id="doc-content">
 <div class="header">
   <div class="headertitle"><div class="title">Bezier.h</div></div>
 </div><!--header-->
@@ -306,17 +319,21 @@ document.addEventListener('DOMContentLoaded', codefold.init);
 </div>
 <div class="line"><a id="l00193" name="l00193"></a><span class="lineno">  193</span>}</div>
 </div>
-<div class="ttc" id="anamespace_bezier_html"><div class="ttname"><a href="namespace_bezier.html">Bezier</a></div><div class="ttdef"><b>Definition</b> Bezier.h:19</div></div>
-<div class="ttc" id="anamespace_bezier_html_a0f832da944557072560750acbac9d6e7"><div class="ttname"><a href="namespace_bezier.html#a0f832da944557072560750acbac9d6e7">Bezier::CreatePatchVertices</a></div><div class="ttdeci">void CreatePatchVertices(_In_reads_(16) const DirectX::XMVECTOR patch[16], size_t tessellation, bool isMirrored, TOutputFunc outputVertex)</div><div class="ttdef"><b>Definition</b> Bezier.h:83</div></div>
-<div class="ttc" id="anamespace_bezier_html_a8c476a7b7b42606d8a9e48cee01d6254"><div class="ttname"><a href="namespace_bezier.html#a8c476a7b7b42606d8a9e48cee01d6254">Bezier::CreatePatchIndices</a></div><div class="ttdeci">void CreatePatchIndices(size_t tessellation, bool isMirrored, TOutputFunc outputIndex)</div><div class="ttdef"><b>Definition</b> Bezier.h:162</div></div>
-<div class="ttc" id="anamespace_bezier_html_aaeb58ee215926d20ca9d420482c9f4c8"><div class="ttname"><a href="namespace_bezier.html#aaeb58ee215926d20ca9d420482c9f4c8">Bezier::CubicInterpolate</a></div><div class="ttdeci">T CubicInterpolate(T const &amp;p1, T const &amp;p2, T const &amp;p3, T const &amp;p4, float t) noexcept</div><div class="ttdef"><b>Definition</b> Bezier.h:23</div></div>
-<div class="ttc" id="anamespace_bezier_html_ab52b1f88381ccca52af16f4aee19e24b"><div class="ttname"><a href="namespace_bezier.html#ab52b1f88381ccca52af16f4aee19e24b">Bezier::CubicTangent</a></div><div class="ttdeci">T CubicTangent(T const &amp;p1, T const &amp;p2, T const &amp;p3, T const &amp;p4, float t) noexcept</div><div class="ttdef"><b>Definition</b> Bezier.h:52</div></div>
-<div class="ttc" id="anamespace_direct_x_html"><div class="ttname"><a href="namespace_direct_x.html">DirectX</a></div><div class="ttdef"><b>Definition</b> SoundCommon.h:50</div></div>
+<div class="ttc" id="anamespace_bezier_html"><div class="ttname"><a href="namespace_bezier.html">Bezier</a></div><div class="ttdef"><b>Definition</b> <a href="#l00018">Bezier.h:19</a></div></div>
+<div class="ttc" id="anamespace_bezier_html_a0f832da944557072560750acbac9d6e7"><div class="ttname"><a href="namespace_bezier.html#a0f832da944557072560750acbac9d6e7">Bezier::CreatePatchVertices</a></div><div class="ttdeci">void CreatePatchVertices(_In_reads_(16) const DirectX::XMVECTOR patch[16], size_t tessellation, bool isMirrored, TOutputFunc outputVertex)</div><div class="ttdef"><b>Definition</b> <a href="#l00083">Bezier.h:83</a></div></div>
+<div class="ttc" id="anamespace_bezier_html_a8c476a7b7b42606d8a9e48cee01d6254"><div class="ttname"><a href="namespace_bezier.html#a8c476a7b7b42606d8a9e48cee01d6254">Bezier::CreatePatchIndices</a></div><div class="ttdeci">void CreatePatchIndices(size_t tessellation, bool isMirrored, TOutputFunc outputIndex)</div><div class="ttdef"><b>Definition</b> <a href="#l00162">Bezier.h:162</a></div></div>
+<div class="ttc" id="anamespace_bezier_html_aaeb58ee215926d20ca9d420482c9f4c8"><div class="ttname"><a href="namespace_bezier.html#aaeb58ee215926d20ca9d420482c9f4c8">Bezier::CubicInterpolate</a></div><div class="ttdeci">T CubicInterpolate(T const &amp;p1, T const &amp;p2, T const &amp;p3, T const &amp;p4, float t) noexcept</div><div class="ttdef"><b>Definition</b> <a href="#l00023">Bezier.h:23</a></div></div>
+<div class="ttc" id="anamespace_bezier_html_ab52b1f88381ccca52af16f4aee19e24b"><div class="ttname"><a href="namespace_bezier.html#ab52b1f88381ccca52af16f4aee19e24b">Bezier::CubicTangent</a></div><div class="ttdeci">T CubicTangent(T const &amp;p1, T const &amp;p2, T const &amp;p3, T const &amp;p4, float t) noexcept</div><div class="ttdef"><b>Definition</b> <a href="#l00052">Bezier.h:52</a></div></div>
+<div class="ttc" id="anamespace_direct_x_html"><div class="ttname"><a href="namespace_direct_x.html">DirectX</a></div><div class="ttdef"><b>Definition</b> <a href="_sound_common_8h_source.html#l00049">SoundCommon.h:50</a></div></div>
 </div><!-- fragment --></div><!-- contents -->
-<!-- start footer part -->
-<hr class="footer"/><address class="footer"><small>
-Generated by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.18.0
-</small></address>
 </div><!-- doc-content -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="dir_5a1ebc351386c6a8a02c6bc6c09c13d1.html">GraficasComputacionales3D</a></li><li class="navelem"><a href="dir_34239c5273054c4a43711ed6f5e71911.html">ThirdParties</a></li><li class="navelem"><a href="dir_3ce12abf98c1169433d2fd95295b81f2.html">DirectXTK</a></li><li class="navelem"><a href="dir_13751bc8bae2f6876d40231a73a95b49.html">Src</a></li><li class="navelem"><a href="_bezier_8h.html">Bezier.h</a></li>
+    <li class="footer">Generated by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.18.0 </li>
+  </ul>
+</div>
 </body>
 </html>

@@ -7,8 +7,12 @@
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
 <title>GraficasComputacionales3D: GraficasComputacionales3D/Engine/include/Rendering/Device.h Source File</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="dynsections.js"></script>
 <script type="text/javascript" src="codefolding.js"></script>
 <script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
 <script type="text/javascript" src="cookie.js"></script>
 <link href="search/search.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="search/searchdata.js"></script>
@@ -40,7 +44,7 @@ document.addEventListener('DOMContentLoaded', codefold.init);
 <script type="application/json" id="doxygen-config">
 {
   "relPath": "",
-  "generateTreeView": false,
+  "generateTreeView": true,
   "searchEngine": true,
   "serverBasedSearch": false,
   "disableIndex": false,
@@ -71,6 +75,21 @@ document.addEventListener('DOMContentLoaded', codefold.init);
     </li>
   </ul>
 </div><!-- main-nav -->
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded',() => { initNavTree('_device_8h_source.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
 <!-- window showing the filter options -->
 <div id="MSearchSelectWindow">
 </div>
@@ -89,12 +108,6 @@ document.addEventListener('DOMContentLoaded', codefold.init);
 </div>
 </div>
 
-<div id="nav-path" class="navpath">
-  <ul>
-<li class="navelem"><a href="dir_5a1ebc351386c6a8a02c6bc6c09c13d1.html">GraficasComputacionales3D</a></li><li class="navelem"><a href="dir_13e439800e3d07f2a744ad0aa3a61855.html">Engine</a></li><li class="navelem"><a href="dir_c4c82202326019cc58e5a31da99d6516.html">include</a></li><li class="navelem"><a href="dir_b31b5a18a2e36e9ceb1d302a02691d3a.html">Rendering</a></li>  </ul>
-</div>
-</div><!-- top -->
-<div id="doc-content">
 <div class="header">
   <div class="headertitle"><div class="title">Device.h</div></div>
 </div><!--header-->
@@ -179,16 +192,20 @@ document.addEventListener('DOMContentLoaded', codefold.init);
 <div class="line"><a id="l00189" name="l00189"></a><span class="lineno">  189</span>};</div>
 </div>
 <div class="ttc" id="a_prerequisites_8h_html"><div class="ttname"><a href="_prerequisites_8h.html">Prerequisites.h</a></div><div class="ttdoc">Archivo de cabecera principal con las dependencias y la API base del motor.</div></div>
-<div class="ttc" id="aclass_device_html_a5a8f488c1070f5a8b7274872b0526d22"><div class="ttname"><a href="class_device.html#a5a8f488c1070f5a8b7274872b0526d22">Device::getDevice</a></div><div class="ttdeci">ID3D11Device * getDevice() const noexcept</div><div class="ttdoc">Obtiene el puntero directo al recurso nativo ID3D11Device.</div><div class="ttdef"><b>Definition</b> Device.h:44</div></div>
-<div class="ttc" id="aclass_device_html_a8a579d6d75bf68790192bf3d7a393099"><div class="ttname"><a href="class_device.html#a8a579d6d75bf68790192bf3d7a393099">Device::getDeviceAdress</a></div><div class="ttdeci">ID3D11Device ** getDeviceAdress() noexcept</div><div class="ttdoc">Obtiene la dirección de memoria del puntero del dispositivo.</div><div class="ttdef"><b>Definition</b> Device.h:57</div></div>
-<div class="ttc" id="aclass_device_html_aa563dc9fbfc6f57be78d9e8ba612a388"><div class="ttname"><a href="class_device.html#aa563dc9fbfc6f57be78d9e8ba612a388">Device::init</a></div><div class="ttdeci">void init()</div><div class="ttdoc">Inicializa el dispositivo de Direct3D 11.</div><div class="ttdef"><b>Definition</b> Device.cpp:25</div></div>
+<div class="ttc" id="aclass_device_html_a5a8f488c1070f5a8b7274872b0526d22"><div class="ttname"><a href="class_device.html#a5a8f488c1070f5a8b7274872b0526d22">Device::getDevice</a></div><div class="ttdeci">ID3D11Device * getDevice() const noexcept</div><div class="ttdoc">Obtiene el puntero directo al recurso nativo ID3D11Device.</div><div class="ttdef"><b>Definition</b> <a href="#l00044">Device.h:44</a></div></div>
+<div class="ttc" id="aclass_device_html_a8a579d6d75bf68790192bf3d7a393099"><div class="ttname"><a href="class_device.html#a8a579d6d75bf68790192bf3d7a393099">Device::getDeviceAdress</a></div><div class="ttdeci">ID3D11Device ** getDeviceAdress() noexcept</div><div class="ttdoc">Obtiene la direcciÃ³n de memoria del puntero del dispositivo.</div><div class="ttdef"><b>Definition</b> <a href="#l00057">Device.h:57</a></div></div>
+<div class="ttc" id="aclass_device_html_aa563dc9fbfc6f57be78d9e8ba612a388"><div class="ttname"><a href="class_device.html#aa563dc9fbfc6f57be78d9e8ba612a388">Device::init</a></div><div class="ttdeci">void init()</div><div class="ttdoc">Inicializa el dispositivo de Direct3D 11.</div><div class="ttdef"><b>Definition</b> <a href="_device_8cpp_source.html#l00025">Device.cpp:25</a></div></div>
 <div class="ttc" id="aclass_device_html_aeedac8c21921d1379d33ffc0e72a7b07"><div class="ttname"><a href="class_device.html#aeedac8c21921d1379d33ffc0e72a7b07">Device::Device</a></div><div class="ttdeci">Device()=default</div><div class="ttdoc">Constructor por defecto.</div></div>
-<div class="ttc" id="aclass_device_html_af77aedabe775340d3ef3b77fd35d81ca"><div class="ttname"><a href="class_device.html#af77aedabe775340d3ef3b77fd35d81ca">Device::destroy</a></div><div class="ttdeci">void destroy()</div><div class="ttdoc">Libera la memoria y destruye el dispositivo.</div><div class="ttdef"><b>Definition</b> Device.cpp:37</div></div>
+<div class="ttc" id="aclass_device_html_af77aedabe775340d3ef3b77fd35d81ca"><div class="ttname"><a href="class_device.html#af77aedabe775340d3ef3b77fd35d81ca">Device::destroy</a></div><div class="ttdeci">void destroy()</div><div class="ttdoc">Libera la memoria y destruye el dispositivo.</div><div class="ttdef"><b>Definition</b> <a href="_device_8cpp_source.html#l00037">Device.cpp:37</a></div></div>
 </div><!-- fragment --></div><!-- contents -->
-<!-- start footer part -->
-<hr class="footer"/><address class="footer"><small>
-Generated by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.18.0
-</small></address>
 </div><!-- doc-content -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="dir_5a1ebc351386c6a8a02c6bc6c09c13d1.html">GraficasComputacionales3D</a></li><li class="navelem"><a href="dir_13e439800e3d07f2a744ad0aa3a61855.html">Engine</a></li><li class="navelem"><a href="dir_c4c82202326019cc58e5a31da99d6516.html">include</a></li><li class="navelem"><a href="dir_b31b5a18a2e36e9ceb1d302a02691d3a.html">Rendering</a></li><li class="navelem"><a href="_device_8h.html">Device.h</a></li>
+    <li class="footer">Generated by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.18.0 </li>
+  </ul>
+</div>
 </body>
 </html>

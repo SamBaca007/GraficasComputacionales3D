@@ -7,8 +7,12 @@
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
 <title>GraficasComputacionales3D: Device Class Reference</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="dynsections.js"></script>
 <script type="text/javascript" src="codefolding.js"></script>
 <script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
 <script type="text/javascript" src="cookie.js"></script>
 <link href="search/search.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="search/searchdata.js"></script>
@@ -40,7 +44,7 @@ document.addEventListener('DOMContentLoaded', codefold.init);
 <script type="application/json" id="doxygen-config">
 {
   "relPath": "",
-  "generateTreeView": false,
+  "generateTreeView": true,
   "searchEngine": true,
   "serverBasedSearch": false,
   "disableIndex": false,
@@ -71,6 +75,21 @@ document.addEventListener('DOMContentLoaded', codefold.init);
     </li>
   </ul>
 </div><!-- main-nav -->
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded',() => { initNavTree('class_device.html','','class_device-members'); });
+</script>
+<div id="container">
+<div id="doc-content">
 <!-- window showing the filter options -->
 <div id="MSearchSelectWindow">
 </div>
@@ -89,12 +108,7 @@ document.addEventListener('DOMContentLoaded', codefold.init);
 </div>
 </div>
 
-</div><!-- top -->
-<div id="doc-content">
 <div class="header">
-  <div class="summary">
-<a href="#pub-methods">Public Member Functions</a> &#124;
-<a href="class_device-members.html">List of all members</a>  </div>
   <div class="headertitle"><div class="title">Device Class Reference</div></div>
 </div><!--header-->
 <div class="contents">
@@ -117,27 +131,29 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:a5a8f488c1070f5a8b7274872b0526d22" id="r_a5a8f488c1070f5a8b7274872b0526d22"><td class="memItemLeft">ID3D11Device *&#160;</td><td class="memItemRight"><a class="el" href="#a5a8f488c1070f5a8b7274872b0526d22">getDevice</a> () const noexcept</td></tr>
 <tr class="memdesc:a5a8f488c1070f5a8b7274872b0526d22"><td class="mdescLeft">&#160;</td><td class="mdescRight">Obtiene el puntero directo al recurso nativo ID3D11Device.  <br /></td></tr>
 <tr class="memitem:a8a579d6d75bf68790192bf3d7a393099" id="r_a8a579d6d75bf68790192bf3d7a393099"><td class="memItemLeft">ID3D11Device **&#160;</td><td class="memItemRight"><a class="el" href="#a8a579d6d75bf68790192bf3d7a393099">getDeviceAdress</a> () noexcept</td></tr>
-<tr class="memdesc:a8a579d6d75bf68790192bf3d7a393099"><td class="mdescLeft">&#160;</td><td class="mdescRight">Obtiene la direcciÛn de memoria del puntero del dispositivo.  <br /></td></tr>
+<tr class="memdesc:a8a579d6d75bf68790192bf3d7a393099"><td class="mdescLeft">&#160;</td><td class="mdescRight">Obtiene la direcci√≥n de memoria del puntero del dispositivo.  <br /></td></tr>
 <tr class="memitem:a83d4b0e9c34170ac366f1ba0d0d10cae" id="r_a83d4b0e9c34170ac366f1ba0d0d10cae"><td class="memItemLeft">HRESULT&#160;</td><td class="memItemRight"><a class="el" href="#a83d4b0e9c34170ac366f1ba0d0d10cae">CreateRenderTargetView</a> (ID3D11Resource *pResource, const D3D11_RENDER_TARGET_VIEW_DESC *pDesc, ID3D11RenderTargetView **ppRTView)</td></tr>
 <tr class="memdesc:a83d4b0e9c34170ac366f1ba0d0d10cae"><td class="mdescLeft">&#160;</td><td class="mdescRight">Crea una vista de Render Target (RTV) para un recurso.  <br /></td></tr>
 <tr class="memitem:a5f47d9e9a35ff36a31ff3b7f7f272aa0" id="r_a5f47d9e9a35ff36a31ff3b7f7f272aa0"><td class="memItemLeft">HRESULT&#160;</td><td class="memItemRight"><a class="el" href="#a5f47d9e9a35ff36a31ff3b7f7f272aa0">CreateTexture2D</a> (const D3D11_TEXTURE2D_DESC *pDesc, const D3D11_SUBRESOURCE_DATA *pInitialData, ID3D11Texture2D **ppTexture2D)</td></tr>
-<tr class="memdesc:a5f47d9e9a35ff36a31ff3b7f7f272aa0"><td class="mdescLeft">&#160;</td><td class="mdescRight">Crea un recurso de textura 2D en la memoria gr·fica.  <br /></td></tr>
+<tr class="memdesc:a5f47d9e9a35ff36a31ff3b7f7f272aa0"><td class="mdescLeft">&#160;</td><td class="mdescRight">Crea un recurso de textura 2D en la memoria gr√°fica.  <br /></td></tr>
 <tr class="memitem:aa6879e4d9f47f2a43b1428481e455e33" id="r_aa6879e4d9f47f2a43b1428481e455e33"><td class="memItemLeft">HRESULT&#160;</td><td class="memItemRight"><a class="el" href="#aa6879e4d9f47f2a43b1428481e455e33">CreateDepthStencilView</a> (ID3D11Resource *pResource, const D3D11_DEPTH_STENCIL_VIEW_DESC *pDesc, ID3D11DepthStencilView **ppDepthStencilView)</td></tr>
 <tr class="memdesc:aa6879e4d9f47f2a43b1428481e455e33"><td class="mdescLeft">&#160;</td><td class="mdescRight">Crea una vista de Depth/Stencil (DSV).  <br /></td></tr>
 <tr class="memitem:abced6774b2f2c1dc266ddb878a269161" id="r_abced6774b2f2c1dc266ddb878a269161"><td class="memItemLeft">HRESULT&#160;</td><td class="memItemRight"><a class="el" href="#abced6774b2f2c1dc266ddb878a269161">CreateVertexShader</a> (const void *pShaderBytecode, unsigned int BytecodeLength, ID3D11ClassLinkage *pClassLinkage, ID3D11VertexShader **ppVertexShader)</td></tr>
-<tr class="memdesc:abced6774b2f2c1dc266ddb878a269161"><td class="mdescLeft">&#160;</td><td class="mdescRight">Crea un programa <a class="el" href="struct_vertex.html" title="RepresentaciÛn en memoria de la estructura b·sica de un vÈrtice.">Vertex</a> Shader a partir de su cÛdigo compilado (bytecode).  <br /></td></tr>
+<tr class="memdesc:abced6774b2f2c1dc266ddb878a269161"><td class="mdescLeft">&#160;</td><td class="mdescRight">Crea un programa <a class="el" href="struct_vertex.html" title="Representaci√≥n en memoria de la estructura b√°sica de un v√©rtice.">Vertex</a> Shader a partir de su c√≥digo compilado (bytecode).  <br /></td></tr>
 <tr class="memitem:acbf52d92ffc56c05a737c9ebdf3e20a6" id="r_acbf52d92ffc56c05a737c9ebdf3e20a6"><td class="memItemLeft">HRESULT&#160;</td><td class="memItemRight"><a class="el" href="#acbf52d92ffc56c05a737c9ebdf3e20a6">CreatePixelShader</a> (const void *pShaderBytecode, unsigned int BytecodeLength, ID3D11ClassLinkage *pClassLinkage, ID3D11PixelShader **ppPixelShader)</td></tr>
-<tr class="memdesc:acbf52d92ffc56c05a737c9ebdf3e20a6"><td class="mdescLeft">&#160;</td><td class="mdescRight">Crea un programa Pixel Shader a partir de su cÛdigo compilado (bytecode).  <br /></td></tr>
+<tr class="memdesc:acbf52d92ffc56c05a737c9ebdf3e20a6"><td class="mdescLeft">&#160;</td><td class="mdescRight">Crea un programa Pixel Shader a partir de su c√≥digo compilado (bytecode).  <br /></td></tr>
 <tr class="memitem:a9fcf4093314a8d501973c07bcd9a6c9f" id="r_a9fcf4093314a8d501973c07bcd9a6c9f"><td class="memItemLeft">HRESULT&#160;</td><td class="memItemRight"><a class="el" href="#a9fcf4093314a8d501973c07bcd9a6c9f">CreateInputLayout</a> (const D3D11_INPUT_ELEMENT_DESC *pInputElementDescs, unsigned int NumElements, const void *pShaderBytecodeWithInputSignature, SIZE_T BytecodeLength, ID3D11InputLayout **ppInputLayout)</td></tr>
-<tr class="memdesc:a9fcf4093314a8d501973c07bcd9a6c9f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Crea un diseÒo de entrada (Input Layout) para los vÈrtices.  <br /></td></tr>
+<tr class="memdesc:a9fcf4093314a8d501973c07bcd9a6c9f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Crea un dise√±o de entrada (Input Layout) para los v√©rtices.  <br /></td></tr>
 <tr class="memitem:a0651d53915efb814d2d4e2f5842a5f11" id="r_a0651d53915efb814d2d4e2f5842a5f11"><td class="memItemLeft">HRESULT&#160;</td><td class="memItemRight"><a class="el" href="#a0651d53915efb814d2d4e2f5842a5f11">CreateBuffer</a> (const D3D11_BUFFER_DESC *pDesc, const D3D11_SUBRESOURCE_DATA *pInitialData, ID3D11Buffer **ppBuffer)</td></tr>
 <tr class="memdesc:a0651d53915efb814d2d4e2f5842a5f11"><td class="mdescLeft">&#160;</td><td class="mdescRight">Crea un buffer en memoria de video (VRAM).  <br /></td></tr>
 <tr class="memitem:a63739ffcf9e08e50dfeabffb6583da90" id="r_a63739ffcf9e08e50dfeabffb6583da90"><td class="memItemLeft">HRESULT&#160;</td><td class="memItemRight"><a class="el" href="#a63739ffcf9e08e50dfeabffb6583da90">CreateRasterizerState</a> (const D3D11_RASTERIZER_DESC *pRasterizerDesc, ID3D11RasterizerState **ppRasterizerState)</td></tr>
-<tr class="memdesc:a63739ffcf9e08e50dfeabffb6583da90"><td class="mdescLeft">&#160;</td><td class="mdescRight">Crea un estado de rasterizaciÛn.  <br /></td></tr>
+<tr class="memdesc:a63739ffcf9e08e50dfeabffb6583da90"><td class="mdescLeft">&#160;</td><td class="mdescRight">Crea un estado de rasterizaci√≥n.  <br /></td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>Clase que encapsula el dispositivo de Direct3D 11 (ID3D11Device). </p>
-<p>El <a class="el" href="class_device.html" title="Clase que encapsula el dispositivo de Direct3D 11 (ID3D11Device).">Device</a> act˙a como la "f·brica" principal de recursos. Se encarga de alojar memoria en la tarjeta gr·fica (VRAM) y crear objetos como buffers, texturas, shaders, vistas y estados, los cuales luego son utilizados por el <a class="el" href="class_device_context.html" title="Clase que encapsula el contexto del dispositivo (ID3D11DeviceContext) de Direct3D 11.">DeviceContext</a>. </p>
+<p>El <a class="el" href="class_device.html" title="Clase que encapsula el dispositivo de Direct3D 11 (ID3D11Device).">Device</a> act√∫a como la "f√°brica" principal de recursos. Se encarga de alojar memoria en la tarjeta gr√°fica (VRAM) y crear objetos como buffers, texturas, shaders, vistas y estados, los cuales luego son utilizados por el <a class="el" href="class_device_context.html" title="Clase que encapsula el contexto del dispositivo (ID3D11DeviceContext) de Direct3D 11.">DeviceContext</a>. </p>
+
+<p class="definition">Definition at line <a class="el" href="_device_8h_source.html#l00011">11</a> of file <a class="el" href="_device_8h_source.html">Device.h</a>.</p>
 </div><a name="doc-constructors" id="doc-constructors"></a><h2 id="header-doc-constructors" class="groupheader">Constructor &amp; Destructor Documentation</h2>
 <a id="aeedac8c21921d1379d33ffc0e72a7b07" name="aeedac8c21921d1379d33ffc0e72a7b07"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#aeedac8c21921d1379d33ffc0e72a7b07">&#9670;&#160;</a></span>Device()</h2>
@@ -183,7 +199,9 @@ Public Member Functions</h2></td></tr>
 
 <p>Destructor de la clase. </p>
 <p>Destructor de la clase <a class="el" href="class_device.html" title="Clase que encapsula el dispositivo de Direct3D 11 (ID3D11Device).">Device</a>.</p>
-<p>Llama internamente al mÈtodo <a class="el" href="#af77aedabe775340d3ef3b77fd35d81ca" title="Libera la memoria y destruye el dispositivo.">destroy()</a> para asegurar la liberaciÛn del puntero COM m_device sin fugas de memoria. </p>
+<p>Llama internamente al m√©todo <a class="el" href="#af77aedabe775340d3ef3b77fd35d81ca" title="Libera la memoria y destruye el dispositivo.">destroy()</a> para asegurar la liberaci√≥n del puntero COM m_device sin fugas de memoria. </p>
+
+<p class="definition">Definition at line <a class="el" href="_device_8cpp_source.html#l00014">14</a> of file <a class="el" href="_device_8cpp_source.html">Device.cpp</a>.</p>
 
 </div>
 </div>
@@ -213,26 +231,28 @@ Public Member Functions</h2></td></tr>
 </div><div class="memdoc">
 
 <p>Crea un buffer en memoria de video (VRAM). </p>
-<p>Genera un recurso tipo buffer de memoria (<a class="el" href="struct_vertex.html" title="RepresentaciÛn en memoria de la estructura b·sica de un vÈrtice.">Vertex</a> <a class="el" href="class_buffer.html" title="Clase que representa y administra un Buffer de Direct3D 11.">Buffer</a>, Index <a class="el" href="class_buffer.html" title="Clase que representa y administra un Buffer de Direct3D 11.">Buffer</a>, Constant <a class="el" href="class_buffer.html" title="Clase que representa y administra un Buffer de Direct3D 11.">Buffer</a>).</p>
-<p>Puede ser un <a class="el" href="struct_vertex.html" title="RepresentaciÛn en memoria de la estructura b·sica de un vÈrtice.">Vertex</a> <a class="el" href="class_buffer.html" title="Clase que representa y administra un Buffer de Direct3D 11.">Buffer</a>, Index <a class="el" href="class_buffer.html" title="Clase que representa y administra un Buffer de Direct3D 11.">Buffer</a> o Constant <a class="el" href="class_buffer.html" title="Clase que representa y administra un Buffer de Direct3D 11.">Buffer</a> dependiendo de los Flags proporcionados en su descripciÛn.</p>
+<p>Genera un recurso tipo buffer de memoria (<a class="el" href="struct_vertex.html" title="Representaci√≥n en memoria de la estructura b√°sica de un v√©rtice.">Vertex</a> <a class="el" href="class_buffer.html" title="Clase que representa y administra un Buffer de Direct3D 11.">Buffer</a>, Index <a class="el" href="class_buffer.html" title="Clase que representa y administra un Buffer de Direct3D 11.">Buffer</a>, Constant <a class="el" href="class_buffer.html" title="Clase que representa y administra un Buffer de Direct3D 11.">Buffer</a>).</p>
+<p>Puede ser un <a class="el" href="struct_vertex.html" title="Representaci√≥n en memoria de la estructura b√°sica de un v√©rtice.">Vertex</a> <a class="el" href="class_buffer.html" title="Clase que representa y administra un Buffer de Direct3D 11.">Buffer</a>, Index <a class="el" href="class_buffer.html" title="Clase que representa y administra un Buffer de Direct3D 11.">Buffer</a> o Constant <a class="el" href="class_buffer.html" title="Clase que representa y administra un Buffer de Direct3D 11.">Buffer</a> dependiendo de los Flags proporcionados en su descripci√≥n.</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">pDesc</td><td>DescripciÛn de las caracterÌsticas del buffer (tamaÒo, propÛsito). </td></tr>
-    <tr><td class="paramname">pInitialData</td><td>Datos con los que se llenar· el buffer (opcional). </td></tr>
-    <tr><td class="paramname">ppBuffer</td><td>Puntero doble donde se guardar· el recurso buffer creado. </td></tr>
+    <tr><td class="paramname">pDesc</td><td>Descripci√≥n de las caracter√≠sticas del buffer (tama√±o, prop√≥sito). </td></tr>
+    <tr><td class="paramname">pInitialData</td><td>Datos con los que se llenar√° el buffer (opcional). </td></tr>
+    <tr><td class="paramname">ppBuffer</td><td>Puntero doble donde se guardar√° el recurso buffer creado. </td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section return"><dt>Returns</dt><dd>HRESULT S_OK en caso de Èxito.</dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>HRESULT S_OK en caso de √©xito.</dd></dl>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">pDesc</td><td>Puntero a la estructura que detalla el uso, tamaÒo y tipo de buffer. </td></tr>
+    <tr><td class="paramname">pDesc</td><td>Puntero a la estructura que detalla el uso, tama√±o y tipo de buffer. </td></tr>
     <tr><td class="paramname">pInitialData</td><td>Puntero opcional con los datos para rellenar el buffer al momento de crearlo. </td></tr>
-    <tr><td class="paramname">ppBuffer</td><td>Puntero doble donde se guardar· el buffer creado. </td></tr>
+    <tr><td class="paramname">ppBuffer</td><td>Puntero doble donde se guardar√° el buffer creado. </td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section return"><dt>Returns</dt><dd>HRESULT S_OK si el buffer se generÛ sin errores. </dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>HRESULT S_OK si el buffer se gener√≥ sin errores. </dd></dl>
+
+<p class="definition">Definition at line <a class="el" href="_device_8cpp_source.html#l00279">279</a> of file <a class="el" href="_device_8cpp_source.html">Device.cpp</a>.</p>
 
 </div>
 </div>
@@ -262,25 +282,27 @@ Public Member Functions</h2></td></tr>
 
 <p>Crea una vista de Depth/Stencil (DSV). </p>
 <p>Crea una vista para el buffer de profundidad y estarcido (Depth Stencil View).</p>
-<p>Necesario para el buffer de profundidad (Z-Buffer) que determina quÈ pÌxeles est·n delante o detr·s en el espacio 3D.</p>
+<p>Necesario para el buffer de profundidad (Z-Buffer) que determina qu√© p√≠xeles est√°n delante o detr√°s en el espacio 3D.</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">pResource</td><td>Puntero al recurso de textura que servir· de buffer de profundidad. </td></tr>
-    <tr><td class="paramname">pDesc</td><td>DescripciÛn de la vista (puede ser nullptr para valores por defecto). </td></tr>
-    <tr><td class="paramname">ppDepthStencilView</td><td>Puntero doble donde se almacenar· el DSV creado. </td></tr>
+    <tr><td class="paramname">pResource</td><td>Puntero al recurso de textura que servir√° de buffer de profundidad. </td></tr>
+    <tr><td class="paramname">pDesc</td><td>Descripci√≥n de la vista (puede ser nullptr para valores por defecto). </td></tr>
+    <tr><td class="paramname">ppDepthStencilView</td><td>Puntero doble donde se almacenar√° el DSV creado. </td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section return"><dt>Returns</dt><dd>HRESULT S_OK en caso de Èxito.</dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>HRESULT S_OK en caso de √©xito.</dd></dl>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramname">pResource</td><td>Puntero al recurso de textura base. </td></tr>
-    <tr><td class="paramname">pDesc</td><td>Puntero a la descripciÛn de la vista. Puede ser nullptr para utilizar el formato base. </td></tr>
-    <tr><td class="paramname">ppDepthStencilView</td><td>Puntero doble donde se almacenar· la vista generada. </td></tr>
+    <tr><td class="paramname">pDesc</td><td>Puntero a la descripci√≥n de la vista. Puede ser nullptr para utilizar el formato base. </td></tr>
+    <tr><td class="paramname">ppDepthStencilView</td><td>Puntero doble donde se almacenar√° la vista generada. </td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section return"><dt>Returns</dt><dd>HRESULT S_OK si la operaciÛn es exitosa. </dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>HRESULT S_OK si la operaci√≥n es exitosa. </dd></dl>
+
+<p class="definition">Definition at line <a class="el" href="_device_8cpp_source.html#l00123">123</a> of file <a class="el" href="_device_8cpp_source.html">Device.cpp</a>.</p>
 
 </div>
 </div>
@@ -318,31 +340,33 @@ Public Member Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p>Crea un diseÒo de entrada (Input Layout) para los vÈrtices. </p>
-<p>Construye la estructura de entrada de los vÈrtices (Input Layout) bas·ndose en la firma de un <a class="el" href="struct_vertex.html" title="RepresentaciÛn en memoria de la estructura b·sica de un vÈrtice.">Vertex</a> Shader.</p>
-<p>Define cÛmo se estructura la informaciÛn (posiciÛn, normales, UVs) que viajar· desde la CPU hasta la etapa de Input Assembler en la GPU.</p>
+<p>Crea un dise√±o de entrada (Input Layout) para los v√©rtices. </p>
+<p>Construye la estructura de entrada de los v√©rtices (Input Layout) bas√°ndose en la firma de un <a class="el" href="struct_vertex.html" title="Representaci√≥n en memoria de la estructura b√°sica de un v√©rtice.">Vertex</a> Shader.</p>
+<p>Define c√≥mo se estructura la informaci√≥n (posici√≥n, normales, UVs) que viajar√° desde la CPU hasta la etapa de Input Assembler en la GPU.</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">pInputElementDescs</td><td>Arreglo con la descripciÛn de cada elemento del vÈrtice. </td></tr>
+    <tr><td class="paramname">pInputElementDescs</td><td>Arreglo con la descripci√≥n de cada elemento del v√©rtice. </td></tr>
     <tr><td class="paramname">NumElements</td><td>Cantidad de elementos en el arreglo. </td></tr>
-    <tr><td class="paramname">pShaderBytecodeWithInputSignature</td><td>Bytecode del <a class="el" href="struct_vertex.html" title="RepresentaciÛn en memoria de la estructura b·sica de un vÈrtice.">Vertex</a> Shader asociado para validar la firma. </td></tr>
+    <tr><td class="paramname">pShaderBytecodeWithInputSignature</td><td>Bytecode del <a class="el" href="struct_vertex.html" title="Representaci√≥n en memoria de la estructura b√°sica de un v√©rtice.">Vertex</a> Shader asociado para validar la firma. </td></tr>
     <tr><td class="paramname">BytecodeLength</td><td>Longitud del bytecode asociado. </td></tr>
-    <tr><td class="paramname">ppInputLayout</td><td>Puntero doble donde se guardar· el Input Layout creado. </td></tr>
+    <tr><td class="paramname">ppInputLayout</td><td>Puntero doble donde se guardar√° el Input Layout creado. </td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section return"><dt>Returns</dt><dd>HRESULT S_OK en caso de Èxito.</dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>HRESULT S_OK en caso de √©xito.</dd></dl>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">pInputElementDescs</td><td>Arreglo que describe los componentes de entrada (PosiciÛn, Color, UV, etc.). </td></tr>
+    <tr><td class="paramname">pInputElementDescs</td><td>Arreglo que describe los componentes de entrada (Posici√≥n, Color, UV, etc.). </td></tr>
     <tr><td class="paramname">NumElements</td><td>Cantidad de elementos descritos en el arreglo. </td></tr>
-    <tr><td class="paramname">pShaderBytecodeWithInputSignature</td><td>Puntero al bytecode del <a class="el" href="struct_vertex.html" title="RepresentaciÛn en memoria de la estructura b·sica de un vÈrtice.">Vertex</a> Shader que validar· este layout. </td></tr>
-    <tr><td class="paramname">BytecodeLength</td><td>Longitud del bytecode de validaciÛn. </td></tr>
-    <tr><td class="paramname">ppInputLayout</td><td>Puntero doble donde se guardar· el Layout creado. </td></tr>
+    <tr><td class="paramname">pShaderBytecodeWithInputSignature</td><td>Puntero al bytecode del <a class="el" href="struct_vertex.html" title="Representaci√≥n en memoria de la estructura b√°sica de un v√©rtice.">Vertex</a> Shader que validar√° este layout. </td></tr>
+    <tr><td class="paramname">BytecodeLength</td><td>Longitud del bytecode de validaci√≥n. </td></tr>
+    <tr><td class="paramname">ppInputLayout</td><td>Puntero doble donde se guardar√° el Layout creado. </td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section return"><dt>Returns</dt><dd>HRESULT S_OK si el layout es v·lido y se ha creado. </dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>HRESULT S_OK si el layout es v√°lido y se ha creado. </dd></dl>
+
+<p class="definition">Definition at line <a class="el" href="_device_8cpp_source.html#l00239">239</a> of file <a class="el" href="_device_8cpp_source.html">Device.cpp</a>.</p>
 
 </div>
 </div>
@@ -375,28 +399,30 @@ Public Member Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p>Crea un programa Pixel Shader a partir de su cÛdigo compilado (bytecode). </p>
-<p>Crea un objeto Pixel Shader a partir del cÛdigo bytecode proporcionado.</p>
+<p>Crea un programa Pixel Shader a partir de su c√≥digo compilado (bytecode). </p>
+<p>Crea un objeto Pixel Shader a partir del c√≥digo bytecode proporcionado.</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramname">pShaderBytecode</td><td>Puntero al bytecode del shader compilado (.cso). </td></tr>
     <tr><td class="paramname">BytecodeLength</td><td>Longitud en bytes del bytecode. </td></tr>
-    <tr><td class="paramname">pClassLinkage</td><td>Puntero a interfaz de enlace din·mico (generalmente nullptr). </td></tr>
-    <tr><td class="paramname">ppPixelShader</td><td>Puntero doble donde se guardar· el Pixel Shader creado. </td></tr>
+    <tr><td class="paramname">pClassLinkage</td><td>Puntero a interfaz de enlace din√°mico (generalmente nullptr). </td></tr>
+    <tr><td class="paramname">ppPixelShader</td><td>Puntero doble donde se guardar√° el Pixel Shader creado. </td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section return"><dt>Returns</dt><dd>HRESULT S_OK en caso de Èxito.</dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>HRESULT S_OK en caso de √©xito.</dd></dl>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramname">pShaderBytecode</td><td>Puntero al arreglo de bytes del shader ya compilado. </td></tr>
     <tr><td class="paramname">BytecodeLength</td><td>Longitud del arreglo en bytes. </td></tr>
-    <tr><td class="paramname">pClassLinkage</td><td>Puntero de enlace de clases din·mico (generalmente nullptr). </td></tr>
-    <tr><td class="paramname">ppPixelShader</td><td>Puntero doble donde se guardar· el Pixel Shader creado. </td></tr>
+    <tr><td class="paramname">pClassLinkage</td><td>Puntero de enlace de clases din√°mico (generalmente nullptr). </td></tr>
+    <tr><td class="paramname">ppPixelShader</td><td>Puntero doble donde se guardar√° el Pixel Shader creado. </td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section return"><dt>Returns</dt><dd>HRESULT S_OK si se completÛ exitosamente. </dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>HRESULT S_OK si se complet√≥ exitosamente. </dd></dl>
+
+<p class="definition">Definition at line <a class="el" href="_device_8cpp_source.html#l00200">200</a> of file <a class="el" href="_device_8cpp_source.html">Device.cpp</a>.</p>
 
 </div>
 </div>
@@ -419,25 +445,27 @@ Public Member Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p>Crea un estado de rasterizaciÛn. </p>
+<p>Crea un estado de rasterizaci√≥n. </p>
 <p>Crea un objeto que encapsula un conjunto de estados del rasterizador.</p>
-<p>Permite definir cÛmo se rasteriza la geometrÌa (ej. dibujar en modo Wireframe, realizar Culling de caras traseras o frontales, etc.).</p>
+<p>Permite definir c√≥mo se rasteriza la geometr√≠a (ej. dibujar en modo Wireframe, realizar Culling de caras traseras o frontales, etc.).</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">pRasterizerDesc</td><td>DescripciÛn del estado de rasterizaciÛn a crear. </td></tr>
-    <tr><td class="paramname">ppRasterizerState</td><td>Puntero doble donde se guardar· el estado creado. </td></tr>
+    <tr><td class="paramname">pRasterizerDesc</td><td>Descripci√≥n del estado de rasterizaci√≥n a crear. </td></tr>
+    <tr><td class="paramname">ppRasterizerState</td><td>Puntero doble donde se guardar√° el estado creado. </td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section return"><dt>Returns</dt><dd>HRESULT S_OK en caso de Èxito.</dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>HRESULT S_OK en caso de √©xito.</dd></dl>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">pRasterizerDesc</td><td>Puntero a la descripciÛn del estado (Culling, modo de relleno, etc.). </td></tr>
-    <tr><td class="paramname">ppRasterizerState</td><td>Puntero doble donde se guardar· el objeto Rasterizer State creado. </td></tr>
+    <tr><td class="paramname">pRasterizerDesc</td><td>Puntero a la descripci√≥n del estado (Culling, modo de relleno, etc.). </td></tr>
+    <tr><td class="paramname">ppRasterizerState</td><td>Puntero doble donde se guardar√° el objeto Rasterizer State creado. </td></tr>
   </table>
   </dd>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>HRESULT S_OK si el estado fue inicializado correctamente. </dd></dl>
+
+<p class="definition">Definition at line <a class="el" href="_device_8cpp_source.html#l00315">315</a> of file <a class="el" href="_device_8cpp_source.html">Device.cpp</a>.</p>
 
 </div>
 </div>
@@ -467,25 +495,27 @@ Public Member Functions</h2></td></tr>
 
 <p>Crea una vista de Render Target (RTV) para un recurso. </p>
 <p>Crea una vista de destino de renderizado (Render Target View).</p>
-<p>Permite que el pipeline pueda dibujar sobre un recurso (generalmente una textura 2D que act˙a como el back buffer).</p>
+<p>Permite que el pipeline pueda dibujar sobre un recurso (generalmente una textura 2D que act√∫a como el back buffer).</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">pResource</td><td>Puntero al recurso base (ej. el buffer extraÌdo del <a class="el" href="class_swap_chain.html" title="Clase que encapsula la funcionalidad del SwapChain (Cadena de intercambio) de DXGI.">SwapChain</a>). </td></tr>
-    <tr><td class="paramname">pDesc</td><td>DescripciÛn de la vista (puede ser nullptr para crear una vista predeterminada). </td></tr>
-    <tr><td class="paramname">ppRTView</td><td>Puntero doble donde se almacenar· el RTV creado. </td></tr>
+    <tr><td class="paramname">pResource</td><td>Puntero al recurso base (ej. el buffer extra√≠do del <a class="el" href="class_swap_chain.html" title="Clase que encapsula la funcionalidad del SwapChain (Cadena de intercambio) de DXGI.">SwapChain</a>). </td></tr>
+    <tr><td class="paramname">pDesc</td><td>Descripci√≥n de la vista (puede ser nullptr para crear una vista predeterminada). </td></tr>
+    <tr><td class="paramname">ppRTView</td><td>Puntero doble donde se almacenar√° el RTV creado. </td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section return"><dt>Returns</dt><dd>HRESULT S_OK si se creÛ exitosamente, o un cÛdigo de error de lo contrario.</dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>HRESULT S_OK si se cre√≥ exitosamente, o un c√≥digo de error de lo contrario.</dd></dl>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">pResource</td><td>Puntero al recurso del cual se crear· la vista (usualmente el back buffer). </td></tr>
-    <tr><td class="paramname">pDesc</td><td>Puntero a la descripciÛn de la vista (puede ser nullptr para valores por defecto). </td></tr>
-    <tr><td class="paramname">ppRTView</td><td>Puntero doble donde se almacenar· el objeto de vista creado. </td></tr>
+    <tr><td class="paramname">pResource</td><td>Puntero al recurso del cual se crear√° la vista (usualmente el back buffer). </td></tr>
+    <tr><td class="paramname">pDesc</td><td>Puntero a la descripci√≥n de la vista (puede ser nullptr para valores por defecto). </td></tr>
+    <tr><td class="paramname">ppRTView</td><td>Puntero doble donde se almacenar√° el objeto de vista creado. </td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section return"><dt>Returns</dt><dd>HRESULT S_OK si se creÛ la vista exitosamente, o un cÛdigo de error detallado en caso contrario. </dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>HRESULT S_OK si se cre√≥ la vista exitosamente, o un c√≥digo de error detallado en caso contrario. </dd></dl>
+
+<p class="definition">Definition at line <a class="el" href="_device_8cpp_source.html#l00050">50</a> of file <a class="el" href="_device_8cpp_source.html">Device.cpp</a>.</p>
 
 </div>
 </div>
@@ -513,26 +543,28 @@ Public Member Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p>Crea un recurso de textura 2D en la memoria gr·fica. </p>
-<p>Crea una textura 2D en la memoria gr·fica.</p>
+<p>Crea un recurso de textura 2D en la memoria gr√°fica. </p>
+<p>Crea una textura 2D en la memoria gr√°fica.</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">pDesc</td><td>DescripciÛn con las dimensiones, formato y propiedades de la textura. </td></tr>
-    <tr><td class="paramname">pInitialData</td><td>Datos iniciales con los que se rellenar· la textura (opcional). </td></tr>
-    <tr><td class="paramname">ppTexture2D</td><td>Puntero doble donde se guardar· la textura generada. </td></tr>
+    <tr><td class="paramname">pDesc</td><td>Descripci√≥n con las dimensiones, formato y propiedades de la textura. </td></tr>
+    <tr><td class="paramname">pInitialData</td><td>Datos iniciales con los que se rellenar√° la textura (opcional). </td></tr>
+    <tr><td class="paramname">ppTexture2D</td><td>Puntero doble donde se guardar√° la textura generada. </td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section return"><dt>Returns</dt><dd>HRESULT S_OK en caso de Èxito.</dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>HRESULT S_OK en caso de √©xito.</dd></dl>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">pDesc</td><td>Puntero a la descripciÛn completa de las propiedades de la textura. </td></tr>
-    <tr><td class="paramname">pInitialData</td><td>Puntero opcional a los datos iniciales con los que se llenar· la textura. </td></tr>
-    <tr><td class="paramname">ppTexture2D</td><td>Puntero doble donde se almacenar· el recurso de la textura creada. </td></tr>
+    <tr><td class="paramname">pDesc</td><td>Puntero a la descripci√≥n completa de las propiedades de la textura. </td></tr>
+    <tr><td class="paramname">pInitialData</td><td>Puntero opcional a los datos iniciales con los que se llenar√° la textura. </td></tr>
+    <tr><td class="paramname">ppTexture2D</td><td>Puntero doble donde se almacenar√° el recurso de la textura creada. </td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section return"><dt>Returns</dt><dd>HRESULT S_OK si se creÛ con Èxito. </dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>HRESULT S_OK si se cre√≥ con √©xito. </dd></dl>
+
+<p class="definition">Definition at line <a class="el" href="_device_8cpp_source.html#l00086">86</a> of file <a class="el" href="_device_8cpp_source.html">Device.cpp</a>.</p>
 
 </div>
 </div>
@@ -565,28 +597,30 @@ Public Member Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p>Crea un programa <a class="el" href="struct_vertex.html" title="RepresentaciÛn en memoria de la estructura b·sica de un vÈrtice.">Vertex</a> Shader a partir de su cÛdigo compilado (bytecode). </p>
-<p>Crea un objeto <a class="el" href="struct_vertex.html" title="RepresentaciÛn en memoria de la estructura b·sica de un vÈrtice.">Vertex</a> Shader a partir del cÛdigo bytecode proporcionado.</p>
+<p>Crea un programa <a class="el" href="struct_vertex.html" title="Representaci√≥n en memoria de la estructura b√°sica de un v√©rtice.">Vertex</a> Shader a partir de su c√≥digo compilado (bytecode). </p>
+<p>Crea un objeto <a class="el" href="struct_vertex.html" title="Representaci√≥n en memoria de la estructura b√°sica de un v√©rtice.">Vertex</a> Shader a partir del c√≥digo bytecode proporcionado.</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramname">pShaderBytecode</td><td>Puntero al bytecode del shader compilado (.cso). </td></tr>
     <tr><td class="paramname">BytecodeLength</td><td>Longitud en bytes del bytecode. </td></tr>
-    <tr><td class="paramname">pClassLinkage</td><td>Puntero a interfaz de enlace din·mico (generalmente nullptr). </td></tr>
-    <tr><td class="paramname">ppVertexShader</td><td>Puntero doble donde se guardar· el <a class="el" href="struct_vertex.html" title="RepresentaciÛn en memoria de la estructura b·sica de un vÈrtice.">Vertex</a> Shader creado. </td></tr>
+    <tr><td class="paramname">pClassLinkage</td><td>Puntero a interfaz de enlace din√°mico (generalmente nullptr). </td></tr>
+    <tr><td class="paramname">ppVertexShader</td><td>Puntero doble donde se guardar√° el <a class="el" href="struct_vertex.html" title="Representaci√≥n en memoria de la estructura b√°sica de un v√©rtice.">Vertex</a> Shader creado. </td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section return"><dt>Returns</dt><dd>HRESULT S_OK en caso de Èxito.</dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>HRESULT S_OK en caso de √©xito.</dd></dl>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramname">pShaderBytecode</td><td>Puntero al arreglo de bytes del shader ya compilado. </td></tr>
     <tr><td class="paramname">BytecodeLength</td><td>Longitud del arreglo en bytes. </td></tr>
-    <tr><td class="paramname">pClassLinkage</td><td>Puntero de enlace de clases din·mico (generalmente nullptr). </td></tr>
-    <tr><td class="paramname">ppVertexShader</td><td>Puntero doble donde se guardar· el <a class="el" href="struct_vertex.html" title="RepresentaciÛn en memoria de la estructura b·sica de un vÈrtice.">Vertex</a> Shader creado. </td></tr>
+    <tr><td class="paramname">pClassLinkage</td><td>Puntero de enlace de clases din√°mico (generalmente nullptr). </td></tr>
+    <tr><td class="paramname">ppVertexShader</td><td>Puntero doble donde se guardar√° el <a class="el" href="struct_vertex.html" title="Representaci√≥n en memoria de la estructura b√°sica de un v√©rtice.">Vertex</a> Shader creado. </td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section return"><dt>Returns</dt><dd>HRESULT S_OK si se completÛ exitosamente. </dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>HRESULT S_OK si se complet√≥ exitosamente. </dd></dl>
+
+<p class="definition">Definition at line <a class="el" href="_device_8cpp_source.html#l00161">161</a> of file <a class="el" href="_device_8cpp_source.html">Device.cpp</a>.</p>
 
 </div>
 </div>
@@ -608,6 +642,8 @@ Public Member Functions</h2></td></tr>
 <p>Libera la memoria y destruye el dispositivo. </p>
 <p>Libera los recursos de memoria del dispositivo.</p>
 <p>Utiliza la macro SafeRelease para liberar de forma segura el puntero COM. </p>
+
+<p class="definition">Definition at line <a class="el" href="_device_8cpp_source.html#l00037">37</a> of file <a class="el" href="_device_8cpp_source.html">Device.cpp</a>.</p>
 
 </div>
 </div>
@@ -637,6 +673,8 @@ Public Member Functions</h2></td></tr>
 <p>Obtiene el puntero directo al recurso nativo ID3D11Device. </p>
 <dl class="section return"><dt>Returns</dt><dd>ID3D11Device* Puntero al dispositivo. </dd></dl>
 
+<p class="definition">Definition at line <a class="el" href="_device_8h_source.html#l00044">44</a> of file <a class="el" href="_device_8h_source.html">Device.h</a>.</p>
+
 </div>
 </div>
 <a id="a8a579d6d75bf68790192bf3d7a393099" name="a8a579d6d75bf68790192bf3d7a393099"></a>
@@ -662,9 +700,11 @@ Public Member Functions</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>Obtiene la direcciÛn de memoria del puntero del dispositivo. </p>
-<p>⁄til para funciones de la API de <a class="el" href="namespace_direct_x.html">DirectX</a> que solicitan un puntero doble (void** o ID3D11Device**) durante la creaciÛn de recursos o interfaces COM.</p>
-<dl class="section return"><dt>Returns</dt><dd>ID3D11Device** DirecciÛn de memoria de m_device. </dd></dl>
+<p>Obtiene la direcci√≥n de memoria del puntero del dispositivo. </p>
+<p>√ötil para funciones de la API de <a class="el" href="namespace_direct_x.html">DirectX</a> que solicitan un puntero doble (void** o ID3D11Device**) durante la creaci√≥n de recursos o interfaces COM.</p>
+<dl class="section return"><dt>Returns</dt><dd>ID3D11Device** Direcci√≥n de memoria de m_device. </dd></dl>
+
+<p class="definition">Definition at line <a class="el" href="_device_8h_source.html#l00057">57</a> of file <a class="el" href="_device_8h_source.html">Device.h</a>.</p>
 
 </div>
 </div>
@@ -684,20 +724,33 @@ Public Member Functions</h2></td></tr>
 </div><div class="memdoc">
 
 <p>Inicializa el dispositivo de Direct3D 11. </p>
-<p>Configura los niveles de caracterÌsticas (Feature Levels) y crea la instancia nativa de ID3D11Device.</p>
-<dl class="section note"><dt>Note</dt><dd>Actualmente la lÛgica de creaciÛn nativa (D3D11CreateDevice) puede estar siendo ejecutada externamente. </dd></dl>
+<p>Configura los niveles de caracter√≠sticas (Feature Levels) y crea la instancia nativa de ID3D11Device.</p>
+<dl class="section note"><dt>Note</dt><dd>Actualmente la l√≥gica de creaci√≥n nativa (D3D11CreateDevice) puede estar siendo ejecutada externamente. </dd></dl>
+
+<p class="definition">Definition at line <a class="el" href="_device_8cpp_source.html#l00025">25</a> of file <a class="el" href="_device_8cpp_source.html">Device.cpp</a>.</p>
 
 </div>
 </div>
 <hr/>The documentation for this class was generated from the following files:<ul>
 <li>GraficasComputacionales3D/Engine/include/Rendering/<a class="el" href="_device_8h_source.html">Device.h</a></li>
-<li>GraficasComputacionales3D/Engine/source/Rendering/<a class="el" href="_device_8cpp.html">Device.cpp</a></li>
+<li>GraficasComputacionales3D/Engine/source/Rendering/<a class="el" href="_device_8cpp_source.html">Device.cpp</a></li>
 </ul>
 </div><!-- contents -->
-<!-- start footer part -->
-<hr class="footer"/><address class="footer"><small>
-Generated by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.18.0
-</small></address>
 </div><!-- doc-content -->
+<div id="page-nav" class="page-nav-panel">
+<div id="page-nav-resize-handle"></div>
+<div id="page-nav-tree">
+<div id="page-nav-contents">
+</div><!-- page-nav-contents -->
+</div><!-- page-nav-tree -->
+</div><!-- page-nav -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="class_device.html">Device</a></li>
+    <li class="footer">Generated by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.18.0 </li>
+  </ul>
+</div>
 </body>
 </html>

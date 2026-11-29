@@ -7,8 +7,12 @@
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
 <title>GraficasComputacionales3D: GraficasComputacionales3D/Engine/include/Rendering/Texture2D.h Source File</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="dynsections.js"></script>
 <script type="text/javascript" src="codefolding.js"></script>
 <script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
 <script type="text/javascript" src="cookie.js"></script>
 <link href="search/search.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="search/searchdata.js"></script>
@@ -40,7 +44,7 @@ document.addEventListener('DOMContentLoaded', codefold.init);
 <script type="application/json" id="doxygen-config">
 {
   "relPath": "",
-  "generateTreeView": false,
+  "generateTreeView": true,
   "searchEngine": true,
   "serverBasedSearch": false,
   "disableIndex": false,
@@ -71,6 +75,21 @@ document.addEventListener('DOMContentLoaded', codefold.init);
     </li>
   </ul>
 </div><!-- main-nav -->
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded',() => { initNavTree('_texture2_d_8h_source.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
 <!-- window showing the filter options -->
 <div id="MSearchSelectWindow">
 </div>
@@ -89,12 +108,6 @@ document.addEventListener('DOMContentLoaded', codefold.init);
 </div>
 </div>
 
-<div id="nav-path" class="navpath">
-  <ul>
-<li class="navelem"><a href="dir_5a1ebc351386c6a8a02c6bc6c09c13d1.html">GraficasComputacionales3D</a></li><li class="navelem"><a href="dir_13e439800e3d07f2a744ad0aa3a61855.html">Engine</a></li><li class="navelem"><a href="dir_c4c82202326019cc58e5a31da99d6516.html">include</a></li><li class="navelem"><a href="dir_b31b5a18a2e36e9ceb1d302a02691d3a.html">Rendering</a></li>  </ul>
-</div>
-</div><!-- top -->
-<div id="doc-content">
 <div class="header">
   <div class="headertitle"><div class="title">Texture2D.h</div></div>
 </div><!--header-->
@@ -113,11 +126,11 @@ document.addEventListener('DOMContentLoaded', codefold.init);
 <div class="line"><a id="l00022" name="l00022"></a><span class="lineno">   22</span></div>
 <div class="line"><a id="l00026" name="l00026"></a><span class="lineno">   26</span>  ~<a class="code hl_function" href="class_texture2_d.html#a6a7dbc3b9d162c4b6a8098459194529f">Texture2D</a>() noexcept;</div>
 <div class="line"><a id="l00027" name="l00027"></a><span class="lineno">   27</span> </div>
-<div class="line"><a id="l00028" name="l00028"></a><span class="lineno">   28</span>  <span class="comment">// Se elimina la copia y asignaci髇 para evitar problemas con la liberaci髇 de punteros COM.</span></div>
+<div class="line"><a id="l00028" name="l00028"></a><span class="lineno">   28</span>  <span class="comment">// Se elimina la copia y asignaci贸n para evitar problemas con la liberaci贸n de punteros COM.</span></div>
 <div class="line"><a id="l00029" name="l00029"></a><span class="lineno"><a class="line" href="class_texture2_d.html#ab3535df92375024c0f533d8aa29bcac3">   29</a></span>  <a class="code hl_function" href="class_texture2_d.html#a6a7dbc3b9d162c4b6a8098459194529f">Texture2D</a>(const <a class="code hl_function" href="class_texture2_d.html#a6a7dbc3b9d162c4b6a8098459194529f">Texture2D</a>&amp;) = delete;</div>
 <div class="line"><a id="l00030" name="l00030"></a><span class="lineno"><a class="line" href="class_texture2_d.html#a8ead868d2091effe12af24648571789d">   30</a></span>  <a class="code hl_function" href="class_texture2_d.html#a6a7dbc3b9d162c4b6a8098459194529f">Texture2D</a>&amp; operator=(const <a class="code hl_function" href="class_texture2_d.html#a6a7dbc3b9d162c4b6a8098459194529f">Texture2D</a>&amp;) = delete;</div>
 <div class="line"><a id="l00031" name="l00031"></a><span class="lineno">   31</span> </div>
-<div class="line"><a id="l00032" name="l00032"></a><span class="lineno">   32</span>  <span class="comment">// Se elimina el movimiento temporalmente en el dise駉 actual.</span></div>
+<div class="line"><a id="l00032" name="l00032"></a><span class="lineno">   32</span>  <span class="comment">// Se elimina el movimiento temporalmente en el dise帽o actual.</span></div>
 <div class="line"><a id="l00033" name="l00033"></a><span class="lineno"><a class="line" href="class_texture2_d.html#aab0670d1d335b99263aa7d492cc90e52">   33</a></span>  <a class="code hl_function" href="class_texture2_d.html#a6a7dbc3b9d162c4b6a8098459194529f">Texture2D</a>(<a class="code hl_function" href="class_texture2_d.html#a6a7dbc3b9d162c4b6a8098459194529f">Texture2D</a>&amp;&amp;) = delete;</div>
 <div class="line"><a id="l00034" name="l00034"></a><span class="lineno"><a class="line" href="class_texture2_d.html#ac16bb08b562eaf0ce960addf1be6f476">   34</a></span>  <a class="code hl_function" href="class_texture2_d.html#a6a7dbc3b9d162c4b6a8098459194529f">Texture2D</a>&amp; operator=(<a class="code hl_function" href="class_texture2_d.html#a6a7dbc3b9d162c4b6a8098459194529f">Texture2D</a>&amp;&amp;) = delete;</div>
 <div class="line"><a id="l00035" name="l00035"></a><span class="lineno">   35</span></div>
@@ -160,7 +173,7 @@ document.addEventListener('DOMContentLoaded', codefold.init);
 <div class="line"><a id="l00134" name="l00134"></a><span class="lineno">  134</span></div>
 <div class="line"><a id="l00145" name="l00145"></a><span class="lineno">  145</span>  ID3D11ShaderResourceView*</div>
 <div class="line"><a id="l00146" name="l00146"></a><span class="lineno"><a class="line" href="class_texture2_d.html#ad62432ff52e5f35a5cc9e2000500ba84">  146</a></span>  <a class="code hl_function" href="class_texture2_d.html#ad62432ff52e5f35a5cc9e2000500ba84">CreateCubemapFaceSRV</a>(ID3D11Device* device,</div>
-<div class="line"><a id="l00147" name="l00147"></a><span class="lineno">  147</span>                       ID3D10Texture2D* cubemapTex, <span class="comment">// Nota: usa ID3D10Texture2D en c骴igo base</span></div>
+<div class="line"><a id="l00147" name="l00147"></a><span class="lineno">  147</span>                       ID3D10Texture2D* cubemapTex, <span class="comment">// Nota: usa ID3D10Texture2D en c贸digo base</span></div>
 <div class="line"><a id="l00148" name="l00148"></a><span class="lineno">  148</span>                       DXGI_FORMAT format,</div>
 <div class="line"><a id="l00149" name="l00149"></a><span class="lineno">  149</span>                       <span class="keywordtype">unsigned</span> <span class="keywordtype">int</span> faceIndex,</div>
 <div class="line"><a id="l00150" name="l00150"></a><span class="lineno">  150</span>                       <span class="keywordtype">unsigned</span> <span class="keywordtype">int</span> mipLevels = 1);</div>
@@ -174,24 +187,28 @@ document.addEventListener('DOMContentLoaded', codefold.init);
 <div class="line"><a id="l00162" name="l00162"></a><span class="lineno">  162</span>};</div>
 </div>
 <div class="ttc" id="a_prerequisites_8h_html"><div class="ttname"><a href="_prerequisites_8h.html">Prerequisites.h</a></div><div class="ttdoc">Archivo de cabecera principal con las dependencias y la API base del motor.</div></div>
-<div class="ttc" id="a_prerequisites_8h_html_ab8685fb7f8f0003664786f0e1e04f65a"><div class="ttname"><a href="_prerequisites_8h.html#ab8685fb7f8f0003664786f0e1e04f65a">ExtensionType</a></div><div class="ttdeci">ExtensionType</div><div class="ttdoc">Enumeraci髇 que define los tipos de extensi髇 de imagen soportados por el motor.</div><div class="ttdef"><b>Definition</b> Prerequisites.h:63</div></div>
-<div class="ttc" id="aclass_device_context_html"><div class="ttname"><a href="class_device_context.html">DeviceContext</a></div><div class="ttdoc">Clase que encapsula el contexto del dispositivo (ID3D11DeviceContext) de Direct3D 11.</div><div class="ttdef"><b>Definition</b> DeviceContext.h:12</div></div>
-<div class="ttc" id="aclass_device_html"><div class="ttname"><a href="class_device.html">Device</a></div><div class="ttdoc">Clase que encapsula el dispositivo de Direct3D 11 (ID3D11Device).</div><div class="ttdef"><b>Definition</b> Device.h:12</div></div>
-<div class="ttc" id="aclass_texture2_d_html_a02b7f5952af042238837d4eab7eecab1"><div class="ttname"><a href="class_texture2_d.html#a02b7f5952af042238837d4eab7eecab1">Texture2D::render</a></div><div class="ttdeci">void render(DeviceContext &amp;deviceContext, unsigned int StartSlot, unsigned int NumViews)</div><div class="ttdoc">Enlaza el Shader Resource View (SRV) de la textura al pipeline del Pixel Shader.</div><div class="ttdef"><b>Definition</b> Texture2D.cpp:126</div></div>
-<div class="ttc" id="aclass_texture2_d_html_a051ab4f52ee1bc3a732475d3012123b3"><div class="ttname"><a href="class_texture2_d.html#a051ab4f52ee1bc3a732475d3012123b3">Texture2D::CreateCubemap</a></div><div class="ttdeci">HRESULT CreateCubemap(Device &amp;device, DeviceContext &amp;deviceContext, const std::array&lt; std::string, 6 &gt; facePaths, bool generateMips)</div><div class="ttdoc">Crea un Cubemap (textura c鷅ica) a partir de 6 texturas separadas.</div></div>
-<div class="ttc" id="aclass_texture2_d_html_a6a72b26f07d3ee9036517540d5f638e1"><div class="ttname"><a href="class_texture2_d.html#a6a72b26f07d3ee9036517540d5f638e1">Texture2D::init</a></div><div class="ttdeci">HRESULT init(Device &amp;device, const std::string &amp;textureName, ExtensionType extensionType)</div><div class="ttdoc">Inicializa la textura carg醤dola a partir de su nombre y extensi髇.</div><div class="ttdef"><b>Definition</b> Texture2D.cpp:24</div></div>
+<div class="ttc" id="a_prerequisites_8h_html_ab8685fb7f8f0003664786f0e1e04f65a"><div class="ttname"><a href="_prerequisites_8h.html#ab8685fb7f8f0003664786f0e1e04f65a">ExtensionType</a></div><div class="ttdeci">ExtensionType</div><div class="ttdoc">Enumeraci贸n que define los tipos de extensi贸n de imagen soportados por el motor.</div><div class="ttdef"><b>Definition</b> <a href="_prerequisites_8h_source.html#l00062">Prerequisites.h:63</a></div></div>
+<div class="ttc" id="aclass_device_context_html"><div class="ttname"><a href="class_device_context.html">DeviceContext</a></div><div class="ttdoc">Clase que encapsula el contexto del dispositivo (ID3D11DeviceContext) de Direct3D 11.</div><div class="ttdef"><b>Definition</b> <a href="_device_context_8h_source.html#l00011">DeviceContext.h:12</a></div></div>
+<div class="ttc" id="aclass_device_html"><div class="ttname"><a href="class_device.html">Device</a></div><div class="ttdoc">Clase que encapsula el dispositivo de Direct3D 11 (ID3D11Device).</div><div class="ttdef"><b>Definition</b> <a href="_device_8h_source.html#l00011">Device.h:12</a></div></div>
+<div class="ttc" id="aclass_texture2_d_html_a02b7f5952af042238837d4eab7eecab1"><div class="ttname"><a href="class_texture2_d.html#a02b7f5952af042238837d4eab7eecab1">Texture2D::render</a></div><div class="ttdeci">void render(DeviceContext &amp;deviceContext, unsigned int StartSlot, unsigned int NumViews)</div><div class="ttdoc">Enlaza el Shader Resource View (SRV) de la textura al pipeline del Pixel Shader.</div><div class="ttdef"><b>Definition</b> <a href="_texture2_d_8cpp_source.html#l00126">Texture2D.cpp:126</a></div></div>
+<div class="ttc" id="aclass_texture2_d_html_a051ab4f52ee1bc3a732475d3012123b3"><div class="ttname"><a href="class_texture2_d.html#a051ab4f52ee1bc3a732475d3012123b3">Texture2D::CreateCubemap</a></div><div class="ttdeci">HRESULT CreateCubemap(Device &amp;device, DeviceContext &amp;deviceContext, const std::array&lt; std::string, 6 &gt; facePaths, bool generateMips)</div><div class="ttdoc">Crea un Cubemap (textura c煤bica) a partir de 6 texturas separadas.</div></div>
+<div class="ttc" id="aclass_texture2_d_html_a6a72b26f07d3ee9036517540d5f638e1"><div class="ttname"><a href="class_texture2_d.html#a6a72b26f07d3ee9036517540d5f638e1">Texture2D::init</a></div><div class="ttdeci">HRESULT init(Device &amp;device, const std::string &amp;textureName, ExtensionType extensionType)</div><div class="ttdoc">Inicializa la textura carg谩ndola a partir de su nombre y extensi贸n.</div><div class="ttdef"><b>Definition</b> <a href="_texture2_d_8cpp_source.html#l00024">Texture2D.cpp:24</a></div></div>
 <div class="ttc" id="aclass_texture2_d_html_a6a7dbc3b9d162c4b6a8098459194529f"><div class="ttname"><a href="class_texture2_d.html#a6a7dbc3b9d162c4b6a8098459194529f">Texture2D::Texture2D</a></div><div class="ttdeci">Texture2D() noexcept=default</div><div class="ttdoc">Constructor por defecto.</div></div>
-<div class="ttc" id="aclass_texture2_d_html_a8fafcbf99748c8f1920c3c8eb95f0d0f"><div class="ttname"><a href="class_texture2_d.html#a8fafcbf99748c8f1920c3c8eb95f0d0f">Texture2D::InitTextureFromImage</a></div><div class="ttdeci">HRESULT InitTextureFromImage(Device &amp;device, const std::string &amp;fullPath, Texture2D &amp;texture)</div><div class="ttdoc">Carga y crea un recurso de textura directamente desde la ruta de una imagen.</div><div class="ttdef"><b>Definition</b> Texture2D.cpp:172</div></div>
-<div class="ttc" id="aclass_texture2_d_html_ad62432ff52e5f35a5cc9e2000500ba84"><div class="ttname"><a href="class_texture2_d.html#ad62432ff52e5f35a5cc9e2000500ba84">Texture2D::CreateCubemapFaceSRV</a></div><div class="ttdeci">ID3D11ShaderResourceView * CreateCubemapFaceSRV(ID3D11Device *device, ID3D10Texture2D *cubemapTex, DXGI_FORMAT format, unsigned int faceIndex, unsigned int mipLevels=1)</div><div class="ttdoc">Crea un Shader Resource View espec韋ico para una de las caras del Cubemap.</div></div>
-<div class="ttc" id="aclass_texture2_d_html_ae9a9a04a7133c0ccdf273a6374995fde"><div class="ttname"><a href="class_texture2_d.html#ae9a9a04a7133c0ccdf273a6374995fde">Texture2D::destroy</a></div><div class="ttdeci">void destroy()</div><div class="ttdoc">Libera los recursos nativos COM asociados a esta textura.</div><div class="ttdef"><b>Definition</b> Texture2D.cpp:143</div></div>
-<div class="ttc" id="aclass_texture2_d_html_af69a03843afd0096068162e5ed99fd49"><div class="ttname"><a href="class_texture2_d.html#af69a03843afd0096068162e5ed99fd49">Texture2D::update</a></div><div class="ttdeci">void update()</div><div class="ttdoc">M閠odo para actualizar l骻icamente la textura (actualmente en desarrollo/placeholder).</div></div>
-<div class="ttc" id="aclass_texture2_d_html_afad1554c198bf211131bce9864508f44"><div class="ttname"><a href="class_texture2_d.html#afad1554c198bf211131bce9864508f44">Texture2D::getTexture</a></div><div class="ttdeci">ID3D11Texture2D * getTexture() const noexcept</div><div class="ttdoc">Obtiene el puntero nativo de la textura.</div><div class="ttdef"><b>Definition</b> Texture2D.h:156</div></div>
-<div class="ttc" id="anamespacestd_html"><div class="ttname"><a href="namespacestd.html">std</a></div><div class="ttdef"><b>Definition</b> SimpleMath.h:1023</div></div>
+<div class="ttc" id="aclass_texture2_d_html_a8fafcbf99748c8f1920c3c8eb95f0d0f"><div class="ttname"><a href="class_texture2_d.html#a8fafcbf99748c8f1920c3c8eb95f0d0f">Texture2D::InitTextureFromImage</a></div><div class="ttdeci">HRESULT InitTextureFromImage(Device &amp;device, const std::string &amp;fullPath, Texture2D &amp;texture)</div><div class="ttdoc">Carga y crea un recurso de textura directamente desde la ruta de una imagen.</div><div class="ttdef"><b>Definition</b> <a href="_texture2_d_8cpp_source.html#l00172">Texture2D.cpp:172</a></div></div>
+<div class="ttc" id="aclass_texture2_d_html_ad62432ff52e5f35a5cc9e2000500ba84"><div class="ttname"><a href="class_texture2_d.html#ad62432ff52e5f35a5cc9e2000500ba84">Texture2D::CreateCubemapFaceSRV</a></div><div class="ttdeci">ID3D11ShaderResourceView * CreateCubemapFaceSRV(ID3D11Device *device, ID3D10Texture2D *cubemapTex, DXGI_FORMAT format, unsigned int faceIndex, unsigned int mipLevels=1)</div><div class="ttdoc">Crea un Shader Resource View espec铆fico para una de las caras del Cubemap.</div></div>
+<div class="ttc" id="aclass_texture2_d_html_ae9a9a04a7133c0ccdf273a6374995fde"><div class="ttname"><a href="class_texture2_d.html#ae9a9a04a7133c0ccdf273a6374995fde">Texture2D::destroy</a></div><div class="ttdeci">void destroy()</div><div class="ttdoc">Libera los recursos nativos COM asociados a esta textura.</div><div class="ttdef"><b>Definition</b> <a href="_texture2_d_8cpp_source.html#l00143">Texture2D.cpp:143</a></div></div>
+<div class="ttc" id="aclass_texture2_d_html_af69a03843afd0096068162e5ed99fd49"><div class="ttname"><a href="class_texture2_d.html#af69a03843afd0096068162e5ed99fd49">Texture2D::update</a></div><div class="ttdeci">void update()</div><div class="ttdoc">M茅todo para actualizar l贸gicamente la textura (actualmente en desarrollo/placeholder).</div></div>
+<div class="ttc" id="aclass_texture2_d_html_afad1554c198bf211131bce9864508f44"><div class="ttname"><a href="class_texture2_d.html#afad1554c198bf211131bce9864508f44">Texture2D::getTexture</a></div><div class="ttdeci">ID3D11Texture2D * getTexture() const noexcept</div><div class="ttdoc">Obtiene el puntero nativo de la textura.</div><div class="ttdef"><b>Definition</b> <a href="#l00156">Texture2D.h:156</a></div></div>
+<div class="ttc" id="anamespacestd_html"><div class="ttname"><a href="namespacestd.html">std</a></div><div class="ttdef"><b>Definition</b> <a href="_simple_math_8h_source.html#l01022">SimpleMath.h:1023</a></div></div>
 </div><!-- fragment --></div><!-- contents -->
-<!-- start footer part -->
-<hr class="footer"/><address class="footer"><small>
-Generated by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.18.0
-</small></address>
 </div><!-- doc-content -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="dir_5a1ebc351386c6a8a02c6bc6c09c13d1.html">GraficasComputacionales3D</a></li><li class="navelem"><a href="dir_13e439800e3d07f2a744ad0aa3a61855.html">Engine</a></li><li class="navelem"><a href="dir_c4c82202326019cc58e5a31da99d6516.html">include</a></li><li class="navelem"><a href="dir_b31b5a18a2e36e9ceb1d302a02691d3a.html">Rendering</a></li><li class="navelem"><a href="_texture2_d_8h.html">Texture2D.h</a></li>
+    <li class="footer">Generated by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.18.0 </li>
+  </ul>
+</div>
 </body>
 </html>

@@ -49,6 +49,6 @@ var searchData=
   ['worldview_46',['worldView',['../struct_direct_x_1_1_effect_matrices.html#abd74d0382d4339bfb3c3a08cba32357a',1,'DirectX::EffectMatrices']]],
   ['worldviewproj_47',['WorldViewProj',['../namespace_direct_x_1_1_effect_dirty_flags.html#a7db2bdf20789682f0106292f6b3f87b8',1,'DirectX::EffectDirtyFlags']]],
   ['worldviewprojection_48',['worldViewProjection',['../struct_engine_1_1_implementation_1_1_transform_buffer.html#a18c32983e9dddb457bf35bb3cf655b8f',1,'Engine::Implementation::TransformBuffer']]],
-  ['wrapper_49',['DeviceResources — Direct3D 11 Device Wrapper',['../md__graficas_computacionales3_d_2_third_parties_2_direct_x_t_k_2skills_2directxtk-tutorial_2reference_2step1.html#autotoc_md152',1,'']]],
+  ['wrapper_49',['DeviceResources â€” Direct3D 11 Device Wrapper',['../md__graficas_computacionales3_d_2_third_parties_2_direct_x_t_k_2skills_2directxtk-tutorial_2reference_2step1.html#autotoc_md152',1,'']]],
   ['wwinmain_50',['wWinMain',['../main_8cpp.html#a30f09c31a633a320c7d5da7e4008c2b0',1,'main.cpp']]]
 ];

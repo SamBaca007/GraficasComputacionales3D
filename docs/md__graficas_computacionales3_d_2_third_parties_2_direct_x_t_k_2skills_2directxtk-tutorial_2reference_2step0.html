@@ -7,8 +7,12 @@
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
 <title>GraficasComputacionales3D: Step 0: Prerequisites</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="dynsections.js"></script>
 <script type="text/javascript" src="codefolding.js"></script>
 <script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
 <script type="text/javascript" src="cookie.js"></script>
 <link href="search/search.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="search/searchdata.js"></script>
@@ -40,7 +44,7 @@ document.addEventListener('DOMContentLoaded', codefold.init);
 <script type="application/json" id="doxygen-config">
 {
   "relPath": "",
-  "generateTreeView": false,
+  "generateTreeView": true,
   "searchEngine": true,
   "serverBasedSearch": false,
   "disableIndex": false,
@@ -71,6 +75,21 @@ document.addEventListener('DOMContentLoaded', codefold.init);
     </li>
   </ul>
 </div><!-- main-nav -->
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded',() => { initNavTree('md__graficas_computacionales3_d_2_third_parties_2_direct_x_t_k_2skills_2directxtk-tutorial_2reference_2step0.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
 <!-- window showing the filter options -->
 <div id="MSearchSelectWindow">
 </div>
@@ -89,8 +108,6 @@ document.addEventListener('DOMContentLoaded', codefold.init);
 </div>
 </div>
 
-</div><!-- top -->
-<div id="doc-content">
 <div><div class="header">
   <div class="headertitle"><div class="title">Step 0: Prerequisites </div></div>
 </div><!--header-->
@@ -106,9 +123,9 @@ Required Software</h1>
 <tr class="markdownTableRowOdd">
 <td class="markdownTableBodyNone"><b>Visual Studio 2022</b> or <b>Visual Studio 2026</b>  </td><td class="markdownTableBodyNone">17.4+ / any  </td><td class="markdownTableBodyNone">IDE and C++ compiler  </td></tr>
 <tr class="markdownTableRowEven">
-<td class="markdownTableBodyNone"><b>Desktop development with C++</b> workload  </td><td class="markdownTableBodyNone">—  </td><td class="markdownTableBodyNone">Includes MSVC toolset, Windows SDK, and CMake tools  </td></tr>
+<td class="markdownTableBodyNone"><b>Desktop development with C++</b> workload  </td><td class="markdownTableBodyNone">â€”  </td><td class="markdownTableBodyNone">Includes MSVC toolset, Windows SDK, and CMake tools  </td></tr>
 <tr class="markdownTableRowOdd">
-<td class="markdownTableBodyNone"><b>VCPKG component</b> (<span class="tt">Microsoft.VisualStudio.Component.Vcpkg</span>)  </td><td class="markdownTableBodyNone">—  </td><td class="markdownTableBodyNone">Package manager integration for dependencies  </td></tr>
+<td class="markdownTableBodyNone"><b>VCPKG component</b> (<span class="tt">Microsoft.VisualStudio.Component.Vcpkg</span>)  </td><td class="markdownTableBodyNone">â€”  </td><td class="markdownTableBodyNone">Package manager integration for dependencies  </td></tr>
 <tr class="markdownTableRowEven">
 <td class="markdownTableBodyNone"><b>Windows SDK</b>  </td><td class="markdownTableBodyNone">10.0.22000.0+ (Windows 11)  </td><td class="markdownTableBodyNone"><a class="el" href="namespace_direct_x.html">DirectX</a> 11 headers and libraries  </td></tr>
 <tr class="markdownTableRowOdd">
@@ -152,9 +169,9 @@ Git</h2>
 </div><!-- fragment --><h1 class="doxsection"><a class="anchor" id="autotoc_md138"></a>
 Troubleshooting</h1>
 <ul>
-<li><b>Missing VCPKG component</b> — Open the Visual Studio Installer, click <b>Modify</b>, and ensure the "Desktop development with C++" workload is checked. In the Individual Components tab, confirm <span class="tt">Microsoft.VisualStudio.Component.Vcpkg</span> is selected.</li>
-<li><b>Windows SDK not found</b> — Install a Windows 11 SDK (10.0.22000.0 or later) through the Visual Studio Installer under Individual Components.</li>
-<li><b>Git not found</b> — Install Git from <a href="https://git-scm.com/">https://git-scm.com/</a> or via <span class="tt">winget install Git.Git</span>.</li>
+<li><b>Missing VCPKG component</b> â€” Open the Visual Studio Installer, click <b>Modify</b>, and ensure the "Desktop development with C++" workload is checked. In the Individual Components tab, confirm <span class="tt">Microsoft.VisualStudio.Component.Vcpkg</span> is selected.</li>
+<li><b>Windows SDK not found</b> â€” Install a Windows 11 SDK (10.0.22000.0 or later) through the Visual Studio Installer under Individual Components.</li>
+<li><b>Git not found</b> â€” Install Git from <a href="https://git-scm.com/">https://git-scm.com/</a> or via <span class="tt">winget install Git.Git</span>.</li>
 </ul>
 <h1 class="doxsection"><a class="anchor" id="autotoc_md139"></a>
 Technical Notes</h1>
@@ -164,21 +181,31 @@ Why vcpkg?</h2>
 <p>The tutorial uses vcpkg in <b>manifest mode</b> to manage <a class="el" href="namespace_direct_x.html">DirectX</a> Tool Kit as a dependency. This approach:</p>
 <ol type="1">
 <li><b>Pins dependency versions</b> via <span class="tt">vcpkg.json</span> and <span class="tt">vcpkg-configuration.json</span>, ensuring reproducible builds.</li>
-<li><b>Avoids manual library setup</b> — no need to download, build, or configure include/library paths yourself.</li>
-<li><b>Supports multiple configurations</b> — vcpkg handles Debug/Release and x64/ARM64 builds through triplets.</li>
+<li><b>Avoids manual library setup</b> â€” no need to download, build, or configure include/library paths yourself.</li>
+<li><b>Supports multiple configurations</b> â€” vcpkg handles Debug/Release and x64/ARM64 builds through triplets.</li>
 </ol>
 <h2 class="doxsection"><a class="anchor" id="autotoc_md141"></a>
 DirectX 11 and Windows</h2>
-<p>Direct3D 11 is available on Windows 10 and Windows 11 (all editions). The Windows SDK provides the <span class="tt">d3d11.h</span>, <span class="tt">dxgi1_2.h</span>, and related headers. No separate <a class="el" href="namespace_direct_x.html">DirectX</a> SDK download is required — the legacy standalone <a class="el" href="namespace_direct_x.html">DirectX</a> SDK (June 2010) is not needed for this tutorial.</p>
+<p>Direct3D 11 is available on Windows 10 and Windows 11 (all editions). The Windows SDK provides the <span class="tt">d3d11.h</span>, <span class="tt">dxgi1_2.h</span>, and related headers. No separate <a class="el" href="namespace_direct_x.html">DirectX</a> SDK download is required â€” the legacy standalone <a class="el" href="namespace_direct_x.html">DirectX</a> SDK (June 2010) is not needed for this tutorial.</p>
 <blockquote class="doxtable">
 <p>For more background on the modern Windows SDK vs. the legacy <a class="el" href="namespace_direct_x.html">DirectX</a> SDK, see <a href="https://walbourn.github.io/where-is-the-directx-sdk-2024-edition/">this blog post</a>. </p>
 </blockquote>
 </div></div><!-- contents -->
 </div><!-- PageDoc -->
-<!-- start footer part -->
-<hr class="footer"/><address class="footer"><small>
-Generated by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.18.0
-</small></address>
 </div><!-- doc-content -->
+<div id="page-nav" class="page-nav-panel">
+<div id="page-nav-resize-handle"></div>
+<div id="page-nav-tree">
+<div id="page-nav-contents">
+</div><!-- page-nav-contents -->
+</div><!-- page-nav-tree -->
+</div><!-- page-nav -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="footer">Generated by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.18.0 </li>
+  </ul>
+</div>
 </body>
 </html>

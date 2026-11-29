@@ -7,8 +7,12 @@
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
 <title>GraficasComputacionales3D: Step 4: Sprites and Textures</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="dynsections.js"></script>
 <script type="text/javascript" src="codefolding.js"></script>
 <script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
 <script type="text/javascript" src="cookie.js"></script>
 <link href="search/search.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="search/searchdata.js"></script>
@@ -40,7 +44,7 @@ document.addEventListener('DOMContentLoaded', codefold.init);
 <script type="application/json" id="doxygen-config">
 {
   "relPath": "",
-  "generateTreeView": false,
+  "generateTreeView": true,
   "searchEngine": true,
   "serverBasedSearch": false,
   "disableIndex": false,
@@ -71,6 +75,21 @@ document.addEventListener('DOMContentLoaded', codefold.init);
     </li>
   </ul>
 </div><!-- main-nav -->
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded',() => { initNavTree('md__graficas_computacionales3_d_2_third_parties_2_direct_x_t_k_2skills_2directxtk-tutorial_2reference_2step4.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
 <!-- window showing the filter options -->
 <div id="MSearchSelectWindow">
 </div>
@@ -89,8 +108,6 @@ document.addEventListener('DOMContentLoaded', codefold.init);
 </div>
 </div>
 
-</div><!-- top -->
-<div id="doc-content">
 <div><div class="header">
   <div class="headertitle"><div class="title">Step 4: Sprites and Textures </div></div>
 </div><!--header-->
@@ -118,9 +135,9 @@ Game.h</h2>
 <div class="line">Microsoft::WRL::ComPtr&lt;ID3D11ShaderResourceView&gt; m_texture;</div>
 <div class="line"><a class="code hl_struct" href="struct_direct_x_1_1_simple_math_1_1_vector2.html">DirectX::SimpleMath::Vector2</a> m_screenPos;</div>
 <div class="line"><a class="code hl_struct" href="struct_direct_x_1_1_simple_math_1_1_vector2.html">DirectX::SimpleMath::Vector2</a> m_origin;</div>
-<div class="ttc" id="astruct_direct_x_1_1_simple_math_1_1_vector2_html"><div class="ttname"><a href="struct_direct_x_1_1_simple_math_1_1_vector2.html">DirectX::SimpleMath::Vector2</a></div><div class="ttdef"><b>Definition</b> SimpleMath.h:140</div></div>
+<div class="ttc" id="astruct_direct_x_1_1_simple_math_1_1_vector2_html"><div class="ttname"><a href="struct_direct_x_1_1_simple_math_1_1_vector2.html">DirectX::SimpleMath::Vector2</a></div><div class="ttdef"><b>Definition</b> <a href="_simple_math_8h_source.html#l00139">SimpleMath.h:140</a></div></div>
 </div><!-- fragment --><h2 class="doxsection"><a class="anchor" id="autotoc_md174"></a>
-Game.cpp — CreateDeviceDependentResources</h2>
+Game.cpp â€” CreateDeviceDependentResources</h2>
 <p>In <span class="tt">CreateDeviceDependentResources</span>, create the <span class="tt">SpriteBatch</span>, load the texture, and compute its origin:</p>
 <div class="fragment"><div class="line"><span class="keyword">auto</span> context = m_deviceResources-&gt;GetD3DDeviceContext();</div>
 <div class="line">m_spriteBatch = std::make_unique&lt;DirectX::SpriteBatch&gt;(context);</div>
@@ -144,13 +161,13 @@ Game.cpp — CreateDeviceDependentResources</h2>
 <div class="line">m_origin.y = float(catDesc.Height / 2);</div>
 <div class="ttc" id="anamespace_direct_x_html_a6df9d4ac14c2eb87cf4cdeeb76afe4b8"><div class="ttname"><a href="namespace_direct_x.html#a6df9d4ac14c2eb87cf4cdeeb76afe4b8">DirectX::CreateWICTextureFromFile</a></div><div class="ttdeci">DIRECTX_TOOLKIT_API HRESULT __cdecl CreateWICTextureFromFile(_In_ ID3D11Device *d3dDevice, _In_z_ const wchar_t *szFileName, _Outptr_opt_ ID3D11Resource **texture, _Outptr_opt_ ID3D11ShaderResourceView **textureView, _In_ size_t maxsize=0) noexcept</div></div>
 </div><!-- fragment --><h2 class="doxsection"><a class="anchor" id="autotoc_md175"></a>
-Game.cpp — CreateWindowSizeDependentResources</h2>
+Game.cpp â€” CreateWindowSizeDependentResources</h2>
 <p>In <span class="tt">CreateWindowSizeDependentResources</span>, compute the screen center position:</p>
 <div class="fragment"><div class="line"><span class="keyword">auto</span> size = m_deviceResources-&gt;GetOutputSize();</div>
 <div class="line">m_screenPos.x = float(size.right) / 2.f;</div>
 <div class="line">m_screenPos.y = float(size.bottom) / 2.f;</div>
 </div><!-- fragment --><h2 class="doxsection"><a class="anchor" id="autotoc_md176"></a>
-Game.cpp — Render</h2>
+Game.cpp â€” Render</h2>
 <p>In the <span class="tt">Render</span> method, after clearing the render target and before <span class="tt">Present</span>, draw the sprite:</p>
 <div class="fragment"><div class="line">m_spriteBatch-&gt;Begin(<a class="code hl_enumvalue" href="namespace_direct_x_1_1_d_x11.html#a840409207f19e3cfb78d62d054fc8dd0a55c8909f0daf982d76dde54d7d5a2724">DirectX::SpriteSortMode_Deferred</a>, m_states-&gt;NonPremultiplied());</div>
 <div class="line"> </div>
@@ -158,9 +175,9 @@ Game.cpp — Render</h2>
 <div class="line">    DirectX::Colors::White, 0.f, m_origin);</div>
 <div class="line"> </div>
 <div class="line">m_spriteBatch-&gt;End();</div>
-<div class="ttc" id="anamespace_direct_x_1_1_d_x11_html_a840409207f19e3cfb78d62d054fc8dd0a55c8909f0daf982d76dde54d7d5a2724"><div class="ttname"><a href="namespace_direct_x_1_1_d_x11.html#a840409207f19e3cfb78d62d054fc8dd0a55c8909f0daf982d76dde54d7d5a2724">DirectX::DX11::SpriteSortMode_Deferred</a></div><div class="ttdeci">@ SpriteSortMode_Deferred</div><div class="ttdef"><b>Definition</b> SpriteBatch.h:51</div></div>
+<div class="ttc" id="anamespace_direct_x_1_1_d_x11_html_a840409207f19e3cfb78d62d054fc8dd0a55c8909f0daf982d76dde54d7d5a2724"><div class="ttname"><a href="namespace_direct_x_1_1_d_x11.html#a840409207f19e3cfb78d62d054fc8dd0a55c8909f0daf982d76dde54d7d5a2724">DirectX::DX11::SpriteSortMode_Deferred</a></div><div class="ttdeci">@ SpriteSortMode_Deferred</div><div class="ttdef"><b>Definition</b> <a href="_sprite_batch_8h_source.html#l00051">SpriteBatch.h:51</a></div></div>
 </div><!-- fragment --><h2 class="doxsection"><a class="anchor" id="autotoc_md177"></a>
-Game.cpp — OnDeviceLost</h2>
+Game.cpp â€” OnDeviceLost</h2>
 <p>In <span class="tt">OnDeviceLost</span>, release the resources:</p>
 <div class="fragment"><div class="line">m_states.reset();</div>
 <div class="line">m_spriteBatch.reset();</div>
@@ -200,21 +217,21 @@ Technical Notes</h1>
 SpriteBatch</h2>
 <p><span class="tt">SpriteBatch</span> is a high-performance batched 2D renderer. Under the hood it creates and manages:</p>
 <ul>
-<li><b><span class="tt">ID3D11VertexShader</span></b> and <b><span class="tt">ID3D11PixelShader</span></b> — Built-in HLSL shaders for textured quad rendering (compiled and embedded at build time).</li>
-<li><b><span class="tt">ID3D11InputLayout</span></b> — Describes the per-vertex data layout (position, color, texture coordinates).</li>
-<li><b><span class="tt">ID3D11Buffer</span></b> (dynamic vertex buffer) — Holds batched sprite quads. Uses <span class="tt">Map</span>/<span class="tt">Unmap</span> with <span class="tt">D3D11_MAP_WRITE_DISCARD</span> or <span class="tt">D3D11_MAP_WRITE_NO_OVERWRITE</span> for efficient streaming.</li>
-<li><b><span class="tt">ID3D11Buffer</span></b> (index buffer) — Pre-generated indices for drawing quads as triangle lists.</li>
-<li><b><span class="tt">ID3D11Buffer</span></b> (constant buffer) — Contains the orthographic projection matrix for screen-space rendering.</li>
+<li><b><span class="tt">ID3D11VertexShader</span></b> and <b><span class="tt">ID3D11PixelShader</span></b> â€” Built-in HLSL shaders for textured quad rendering (compiled and embedded at build time).</li>
+<li><b><span class="tt">ID3D11InputLayout</span></b> â€” Describes the per-vertex data layout (position, color, texture coordinates).</li>
+<li><b><span class="tt">ID3D11Buffer</span></b> (dynamic vertex buffer) â€” Holds batched sprite quads. Uses <span class="tt">Map</span>/<span class="tt">Unmap</span> with <span class="tt">D3D11_MAP_WRITE_DISCARD</span> or <span class="tt">D3D11_MAP_WRITE_NO_OVERWRITE</span> for efficient streaming.</li>
+<li><b><span class="tt">ID3D11Buffer</span></b> (index buffer) â€” Pre-generated indices for drawing quads as triangle lists.</li>
+<li><b><span class="tt">ID3D11Buffer</span></b> (constant buffer) â€” Contains the orthographic projection matrix for screen-space rendering.</li>
 </ul>
 <p>When you call <span class="tt">Begin()</span>/<span class="tt">End()</span>, SpriteBatch sets the full pipeline state: blend state (<span class="tt">OMSetBlendState</span>), depth/stencil state (<span class="tt">OMSetDepthStencilState</span>), rasterizer state (<span class="tt">RSSetState</span>), sampler (<span class="tt">PSSetSamplers</span>), shaders, input layout, and buffers. It then issues <span class="tt">DrawIndexed</span> calls, batching sprites that share the same texture into a single draw call.</p>
 <h2 class="doxsection"><a class="anchor" id="autotoc_md182"></a>
 CommonStates</h2>
 <p><span class="tt">CommonStates</span> is a lazy cache of reusable fixed-function pipeline state objects:</p>
 <ul>
-<li><b><span class="tt">ID3D11BlendState</span></b> — <span class="tt">Opaque</span>, <span class="tt">AlphaBlend</span>, <span class="tt">Additive</span>, <span class="tt">NonPremultiplied</span>. The <span class="tt">NonPremultiplied</span> state used here applies standard alpha blending for textures with straight (non-premultiplied) alpha.</li>
-<li><b><span class="tt">ID3D11DepthStencilState</span></b> — <span class="tt">DepthNone</span>, <span class="tt">DepthDefault</span>, <span class="tt">DepthRead</span>, etc.</li>
-<li><b><span class="tt">ID3D11RasterizerState</span></b> — <span class="tt">CullNone</span>, <span class="tt">CullClockwise</span>, <span class="tt">CullCounterClockwise</span>, <span class="tt">Wireframe</span>.</li>
-<li><b><span class="tt">ID3D11SamplerState</span></b> — <span class="tt">PointWrap</span>, <span class="tt">PointClamp</span>, <span class="tt">LinearWrap</span>, <span class="tt">LinearClamp</span>, <span class="tt">AnisotropicWrap</span>, <span class="tt">AnisotropicClamp</span>.</li>
+<li><b><span class="tt">ID3D11BlendState</span></b> â€” <span class="tt">Opaque</span>, <span class="tt">AlphaBlend</span>, <span class="tt">Additive</span>, <span class="tt">NonPremultiplied</span>. The <span class="tt">NonPremultiplied</span> state used here applies standard alpha blending for textures with straight (non-premultiplied) alpha.</li>
+<li><b><span class="tt">ID3D11DepthStencilState</span></b> â€” <span class="tt">DepthNone</span>, <span class="tt">DepthDefault</span>, <span class="tt">DepthRead</span>, etc.</li>
+<li><b><span class="tt">ID3D11RasterizerState</span></b> â€” <span class="tt">CullNone</span>, <span class="tt">CullClockwise</span>, <span class="tt">CullCounterClockwise</span>, <span class="tt">Wireframe</span>.</li>
+<li><b><span class="tt">ID3D11SamplerState</span></b> â€” <span class="tt">PointWrap</span>, <span class="tt">PointClamp</span>, <span class="tt">LinearWrap</span>, <span class="tt">LinearClamp</span>, <span class="tt">AnisotropicWrap</span>, <span class="tt">AnisotropicClamp</span>.</li>
 </ul>
 <p>Each state object is created on first access via <span class="tt">ID3D11Device::CreateBlendState</span> (or the corresponding <span class="tt">Create*State</span> method) and cached for reuse.</p>
 <h2 class="doxsection"><a class="anchor" id="autotoc_md183"></a>
@@ -230,7 +247,7 @@ WICTextureLoader</h2>
 Shaders</h2>
 <p>The SpriteBatch shaders are built-in HLSL shader 'blobs'. They are compiled at build time using the <span class="tt">CompileShader</span> batch file, and then included as binary data into the C++ library directly.</p>
 <p>The shaders in this case are fairly trivial:</p>
-<p><em><b><a class="el" href="struct_vertex.html" title="Representaci�n en memoria de la estructura b�sica de un v�rtice.">Vertex</a> Shader</b></em></p>
+<p><em><b><a class="el" href="struct_vertex.html" title="Representación en memoria de la estructura básica de un vértice.">Vertex</a> Shader</b></em></p>
 <div class="fragment"><div class="line">cbuffer Parameters : register(b0)</div>
 <div class="line">{</div>
 <div class="line">    row_major float4x4 MatrixTransform;</div>
@@ -253,10 +270,20 @@ Shaders</h2>
 <div class="line">}</div>
 </div><!-- fragment --> </div></div><!-- contents -->
 </div><!-- PageDoc -->
-<!-- start footer part -->
-<hr class="footer"/><address class="footer"><small>
-Generated by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.18.0
-</small></address>
 </div><!-- doc-content -->
+<div id="page-nav" class="page-nav-panel">
+<div id="page-nav-resize-handle"></div>
+<div id="page-nav-tree">
+<div id="page-nav-contents">
+</div><!-- page-nav-contents -->
+</div><!-- page-nav-tree -->
+</div><!-- page-nav -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="footer">Generated by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.18.0 </li>
+  </ul>
+</div>
 </body>
 </html>

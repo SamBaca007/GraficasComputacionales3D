@@ -1,6 +1,6 @@
 var searchData=
 [
-  ['main_20cpp_20—_20application_20entry_20point_0',['Main.cpp — Application Entry Point',['../md__graficas_computacionales3_d_2_third_parties_2_direct_x_t_k_2skills_2directxtk-tutorial_2reference_2step1.html#autotoc_md151',1,'']]],
+  ['main_20cpp_20â€”_20application_20entry_20point_0',['Main.cpp â€” Application Entry Point',['../md__graficas_computacionales3_d_2_third_parties_2_direct_x_t_k_2skills_2directxtk-tutorial_2reference_2step1.html#autotoc_md151',1,'']]],
   ['manifest_20mode_20recommended_1',['vcpkg manifest-mode (Recommended)',['../md__graficas_computacionales3_d_2_third_parties_2_direct_x_t_k_2skills_2directxtk-usage_2_s_k_i_l_l.html#autotoc_md260',1,'']]],
   ['march_2020_202025_2',['March 20, 2025',['../md__graficas_computacionales3_d_2_third_parties_2_direct_x_t_k_2_c_h_a_n_g_e_l_o_g.html#autotoc_md6',1,'']]],
   ['march_2024_202022_3',['March 24, 2022',['../md__graficas_computacionales3_d_2_third_parties_2_direct_x_t_k_2_c_h_a_n_g_e_l_o_g.html#autotoc_md23',1,'']]],

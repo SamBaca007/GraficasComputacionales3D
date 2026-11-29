@@ -7,8 +7,12 @@
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
 <title>GraficasComputacionales3D: GraficasComputacionales3D/ThirdParties/DirectXTK/Inc/BufferHelpers.h Source File</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="dynsections.js"></script>
 <script type="text/javascript" src="codefolding.js"></script>
 <script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
 <script type="text/javascript" src="cookie.js"></script>
 <link href="search/search.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="search/searchdata.js"></script>
@@ -40,7 +44,7 @@ document.addEventListener('DOMContentLoaded', codefold.init);
 <script type="application/json" id="doxygen-config">
 {
   "relPath": "",
-  "generateTreeView": false,
+  "generateTreeView": true,
   "searchEngine": true,
   "serverBasedSearch": false,
   "disableIndex": false,
@@ -71,6 +75,21 @@ document.addEventListener('DOMContentLoaded', codefold.init);
     </li>
   </ul>
 </div><!-- main-nav -->
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded',() => { initNavTree('_buffer_helpers_8h_source.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
 <!-- window showing the filter options -->
 <div id="MSearchSelectWindow">
 </div>
@@ -89,12 +108,6 @@ document.addEventListener('DOMContentLoaded', codefold.init);
 </div>
 </div>
 
-<div id="nav-path" class="navpath">
-  <ul>
-<li class="navelem"><a href="dir_5a1ebc351386c6a8a02c6bc6c09c13d1.html">GraficasComputacionales3D</a></li><li class="navelem"><a href="dir_34239c5273054c4a43711ed6f5e71911.html">ThirdParties</a></li><li class="navelem"><a href="dir_3ce12abf98c1169433d2fd95295b81f2.html">DirectXTK</a></li><li class="navelem"><a href="dir_adfcde92c91ca93d737d962f24d58e1e.html">Inc</a></li>  </ul>
-</div>
-</div><!-- top -->
-<div id="doc-content">
 <div class="header">
   <div class="headertitle"><div class="title">BufferHelpers.h</div></div>
 </div><!--header-->
@@ -311,27 +324,31 @@ document.addEventListener('DOMContentLoaded', codefold.init);
 </div>
 <div class="line"><a id="l00193" name="l00193"></a><span class="lineno">  193</span>}</div>
 <div class="ttc" id="a_graphics_memory_8h_html"><div class="ttname"><a href="_graphics_memory_8h.html">GraphicsMemory.h</a></div></div>
-<div class="ttc" id="a_sound_common_8h_html_ad40e6cf0b6fc56ca63e1e1d41a96ef74"><div class="ttname"><a href="_sound_common_8h.html#ad40e6cf0b6fc56ca63e1e1d41a96ef74">DIRECTX_TOOLKIT_API</a></div><div class="ttdeci">#define DIRECTX_TOOLKIT_API</div><div class="ttdef"><b>Definition</b> SoundCommon.h:44</div></div>
-<div class="ttc" id="aclass_direct_x_1_1_constant_buffer_html_a47d8fe5a2e43a1ab3e6067b6138840d8"><div class="ttname"><a href="class_direct_x_1_1_constant_buffer.html#a47d8fe5a2e43a1ab3e6067b6138840d8">DirectX::ConstantBuffer::Create</a></div><div class="ttdeci">void Create(_In_ ID3D11Device *device)</div><div class="ttdef"><b>Definition</b> BufferHelpers.h:153</div></div>
+<div class="ttc" id="a_sound_common_8h_html_ad40e6cf0b6fc56ca63e1e1d41a96ef74"><div class="ttname"><a href="_sound_common_8h.html#ad40e6cf0b6fc56ca63e1e1d41a96ef74">DIRECTX_TOOLKIT_API</a></div><div class="ttdeci">#define DIRECTX_TOOLKIT_API</div><div class="ttdef"><b>Definition</b> <a href="_sound_common_8h_source.html#l00044">SoundCommon.h:44</a></div></div>
+<div class="ttc" id="aclass_direct_x_1_1_constant_buffer_html_a47d8fe5a2e43a1ab3e6067b6138840d8"><div class="ttname"><a href="class_direct_x_1_1_constant_buffer.html#a47d8fe5a2e43a1ab3e6067b6138840d8">DirectX::ConstantBuffer::Create</a></div><div class="ttdeci">void Create(_In_ ID3D11Device *device)</div><div class="ttdef"><b>Definition</b> <a href="#l00153">BufferHelpers.h:153</a></div></div>
 <div class="ttc" id="aclass_direct_x_1_1_constant_buffer_html_a554fb727c2aaf97f9ad0b1e68d751a62"><div class="ttname"><a href="class_direct_x_1_1_constant_buffer.html#a554fb727c2aaf97f9ad0b1e68d751a62">DirectX::ConstantBuffer::ConstantBuffer</a></div><div class="ttdeci">ConstantBuffer(ConstantBuffer const &amp;)=delete</div></div>
 <div class="ttc" id="aclass_direct_x_1_1_constant_buffer_html_a590e3687f47b55af3e6a7c7a3f47a3f1"><div class="ttname"><a href="class_direct_x_1_1_constant_buffer.html#a590e3687f47b55af3e6a7c7a3f47a3f1">DirectX::ConstantBuffer::operator=</a></div><div class="ttdeci">ConstantBuffer &amp; operator=(ConstantBuffer &amp;&amp;)=default</div></div>
-<div class="ttc" id="aclass_direct_x_1_1_constant_buffer_html_a649f1e4ea9cdefb188e4a8b5aa8f726f"><div class="ttname"><a href="class_direct_x_1_1_constant_buffer.html#a649f1e4ea9cdefb188e4a8b5aa8f726f">DirectX::ConstantBuffer::ConstantBuffer</a></div><div class="ttdeci">ConstantBuffer(_In_ ID3D11Device *device) noexcept(false)</div><div class="ttdef"><b>Definition</b> BufferHelpers.h:142</div></div>
+<div class="ttc" id="aclass_direct_x_1_1_constant_buffer_html_a649f1e4ea9cdefb188e4a8b5aa8f726f"><div class="ttname"><a href="class_direct_x_1_1_constant_buffer.html#a649f1e4ea9cdefb188e4a8b5aa8f726f">DirectX::ConstantBuffer::ConstantBuffer</a></div><div class="ttdeci">ConstantBuffer(_In_ ID3D11Device *device) noexcept(false)</div><div class="ttdef"><b>Definition</b> <a href="#l00142">BufferHelpers.h:142</a></div></div>
 <div class="ttc" id="aclass_direct_x_1_1_constant_buffer_html_a72eac6f9567d498bb76996e076eae3fa"><div class="ttname"><a href="class_direct_x_1_1_constant_buffer.html#a72eac6f9567d498bb76996e076eae3fa">DirectX::ConstantBuffer::ConstantBuffer</a></div><div class="ttdeci">ConstantBuffer(ConstantBuffer &amp;&amp;)=default</div></div>
 <div class="ttc" id="aclass_direct_x_1_1_constant_buffer_html_a7749dcd6fdaade6a3239ac33b3364f7a"><div class="ttname"><a href="class_direct_x_1_1_constant_buffer.html#a7749dcd6fdaade6a3239ac33b3364f7a">DirectX::ConstantBuffer::ConstantBuffer</a></div><div class="ttdeci">ConstantBuffer()=default</div></div>
-<div class="ttc" id="aclass_direct_x_1_1_constant_buffer_html_acffca0457c222a17f814fdc8abd2f039"><div class="ttname"><a href="class_direct_x_1_1_constant_buffer.html#acffca0457c222a17f814fdc8abd2f039">DirectX::ConstantBuffer::GetBuffer</a></div><div class="ttdeci">ID3D11Buffer * GetBuffer() const noexcept</div><div class="ttdef"><b>Definition</b> BufferHelpers.h:188</div></div>
-<div class="ttc" id="aclass_direct_x_1_1_constant_buffer_html_ad9ba263c3bf6379fef208ebacbbd888d"><div class="ttname"><a href="class_direct_x_1_1_constant_buffer.html#ad9ba263c3bf6379fef208ebacbbd888d">DirectX::ConstantBuffer::SetData</a></div><div class="ttdeci">void __cdecl SetData(_In_ ID3D11DeviceContext *deviceContext, T const &amp;value) noexcept</div><div class="ttdef"><b>Definition</b> BufferHelpers.h:173</div></div>
-<div class="ttc" id="aclass_direct_x_1_1_d_x11_1_1_private_1_1_constant_buffer_base_html"><div class="ttname"><a href="class_direct_x_1_1_d_x11_1_1_private_1_1_constant_buffer_base.html">DirectX::DX11::Private::ConstantBufferBase</a></div><div class="ttdef"><b>Definition</b> BufferHelpers.h:129</div></div>
-<div class="ttc" id="aclass_direct_x_1_1_d_x11_1_1_private_1_1_constant_buffer_base_html_a025299f0f81c06d7c6bbfebb11231bbd"><div class="ttname"><a href="class_direct_x_1_1_d_x11_1_1_private_1_1_constant_buffer_base.html#a025299f0f81c06d7c6bbfebb11231bbd">DirectX::DX11::Private::ConstantBufferBase::CreateBuffer</a></div><div class="ttdeci">void __cdecl CreateBuffer(_In_ ID3D11Device *device, size_t bytes, _Outptr_ ID3D11Buffer **pBuffer)</div><div class="ttdef"><b>Definition</b> BufferHelpers.cpp:358</div></div>
-<div class="ttc" id="anamespace_direct_x_1_1_d_x11_1_1_private_html"><div class="ttname"><a href="namespace_direct_x_1_1_d_x11_1_1_private.html">DirectX::DX11::Private</a></div><div class="ttdef"><b>Definition</b> BufferHelpers.h:126</div></div>
-<div class="ttc" id="anamespace_direct_x_1_1_d_x11_html"><div class="ttname"><a href="namespace_direct_x_1_1_d_x11.html">DirectX::DX11</a></div><div class="ttdef"><b>Definition</b> BufferHelpers.h:124</div></div>
-<div class="ttc" id="anamespace_direct_x_html"><div class="ttname"><a href="namespace_direct_x.html">DirectX</a></div><div class="ttdef"><b>Definition</b> SoundCommon.h:50</div></div>
+<div class="ttc" id="aclass_direct_x_1_1_constant_buffer_html_acffca0457c222a17f814fdc8abd2f039"><div class="ttname"><a href="class_direct_x_1_1_constant_buffer.html#acffca0457c222a17f814fdc8abd2f039">DirectX::ConstantBuffer::GetBuffer</a></div><div class="ttdeci">ID3D11Buffer * GetBuffer() const noexcept</div><div class="ttdef"><b>Definition</b> <a href="#l00188">BufferHelpers.h:188</a></div></div>
+<div class="ttc" id="aclass_direct_x_1_1_constant_buffer_html_ad9ba263c3bf6379fef208ebacbbd888d"><div class="ttname"><a href="class_direct_x_1_1_constant_buffer.html#ad9ba263c3bf6379fef208ebacbbd888d">DirectX::ConstantBuffer::SetData</a></div><div class="ttdeci">void __cdecl SetData(_In_ ID3D11DeviceContext *deviceContext, T const &amp;value) noexcept</div><div class="ttdef"><b>Definition</b> <a href="#l00173">BufferHelpers.h:173</a></div></div>
+<div class="ttc" id="aclass_direct_x_1_1_d_x11_1_1_private_1_1_constant_buffer_base_html"><div class="ttname"><a href="class_direct_x_1_1_d_x11_1_1_private_1_1_constant_buffer_base.html">DirectX::DX11::Private::ConstantBufferBase</a></div><div class="ttdef"><b>Definition</b> <a href="#l00128">BufferHelpers.h:129</a></div></div>
+<div class="ttc" id="aclass_direct_x_1_1_d_x11_1_1_private_1_1_constant_buffer_base_html_a025299f0f81c06d7c6bbfebb11231bbd"><div class="ttname"><a href="class_direct_x_1_1_d_x11_1_1_private_1_1_constant_buffer_base.html#a025299f0f81c06d7c6bbfebb11231bbd">DirectX::DX11::Private::ConstantBufferBase::CreateBuffer</a></div><div class="ttdeci">void __cdecl CreateBuffer(_In_ ID3D11Device *device, size_t bytes, _Outptr_ ID3D11Buffer **pBuffer)</div><div class="ttdef"><b>Definition</b> <a href="_buffer_helpers_8cpp_source.html#l00358">BufferHelpers.cpp:358</a></div></div>
+<div class="ttc" id="anamespace_direct_x_1_1_d_x11_1_1_private_html"><div class="ttname"><a href="namespace_direct_x_1_1_d_x11_1_1_private.html">DirectX::DX11::Private</a></div><div class="ttdef"><b>Definition</b> <a href="#l00125">BufferHelpers.h:126</a></div></div>
+<div class="ttc" id="anamespace_direct_x_1_1_d_x11_html"><div class="ttname"><a href="namespace_direct_x_1_1_d_x11.html">DirectX::DX11</a></div><div class="ttdef"><b>Definition</b> <a href="#l00123">BufferHelpers.h:124</a></div></div>
+<div class="ttc" id="anamespace_direct_x_html"><div class="ttname"><a href="namespace_direct_x.html">DirectX</a></div><div class="ttdef"><b>Definition</b> <a href="_sound_common_8h_source.html#l00049">SoundCommon.h:50</a></div></div>
 <div class="ttc" id="anamespace_direct_x_html_a264f6678f9ae3d31a9775ab58c25bece"><div class="ttname"><a href="namespace_direct_x.html#a264f6678f9ae3d31a9775ab58c25bece">DirectX::CreateStaticBuffer</a></div><div class="ttdeci">DIRECTX_TOOLKIT_API HRESULT __cdecl CreateStaticBuffer(_In_ ID3D11Device *device, _In_reads_bytes_(count *stride) const void *ptr, size_t count, size_t stride, unsigned int bindFlags, _COM_Outptr_ ID3D11Buffer **pBuffer) noexcept</div></div>
 <div class="ttc" id="anamespace_direct_x_html_a73ad9d24661019fa765301745ea6da35"><div class="ttname"><a href="namespace_direct_x.html#a73ad9d24661019fa765301745ea6da35">DirectX::CreateTextureFromMemory</a></div><div class="ttdeci">DIRECTX_TOOLKIT_API HRESULT __cdecl CreateTextureFromMemory(_In_ ID3D11Device *device, size_t width, DXGI_FORMAT format, const D3D11_SUBRESOURCE_DATA &amp;initData, _COM_Outptr_opt_ ID3D11Texture1D **texture, _COM_Outptr_opt_ ID3D11ShaderResourceView **textureView, unsigned int bindFlags=D3D11_BIND_SHADER_RESOURCE) noexcept</div></div>
 </div><!-- fragment --></div><!-- contents -->
-<!-- start footer part -->
-<hr class="footer"/><address class="footer"><small>
-Generated by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.18.0
-</small></address>
 </div><!-- doc-content -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="dir_5a1ebc351386c6a8a02c6bc6c09c13d1.html">GraficasComputacionales3D</a></li><li class="navelem"><a href="dir_34239c5273054c4a43711ed6f5e71911.html">ThirdParties</a></li><li class="navelem"><a href="dir_3ce12abf98c1169433d2fd95295b81f2.html">DirectXTK</a></li><li class="navelem"><a href="dir_adfcde92c91ca93d737d962f24d58e1e.html">Inc</a></li><li class="navelem"><a href="_buffer_helpers_8h.html">BufferHelpers.h</a></li>
+    <li class="footer">Generated by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.18.0 </li>
+  </ul>
+</div>
 </body>
 </html>

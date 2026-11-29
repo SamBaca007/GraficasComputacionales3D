@@ -7,8 +7,12 @@
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
 <title>GraficasComputacionales3D: GraficasComputacionales3D/ThirdParties/DirectXTK/XWBTool/CmdLineHelpers.h Source File</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="dynsections.js"></script>
 <script type="text/javascript" src="codefolding.js"></script>
 <script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
 <script type="text/javascript" src="cookie.js"></script>
 <link href="search/search.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="search/searchdata.js"></script>
@@ -40,7 +44,7 @@ document.addEventListener('DOMContentLoaded', codefold.init);
 <script type="application/json" id="doxygen-config">
 {
   "relPath": "",
-  "generateTreeView": false,
+  "generateTreeView": true,
   "searchEngine": true,
   "serverBasedSearch": false,
   "disableIndex": false,
@@ -71,6 +75,21 @@ document.addEventListener('DOMContentLoaded', codefold.init);
     </li>
   </ul>
 </div><!-- main-nav -->
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded',() => { initNavTree('_cmd_line_helpers_8h_source.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
 <!-- window showing the filter options -->
 <div id="MSearchSelectWindow">
 </div>
@@ -89,12 +108,6 @@ document.addEventListener('DOMContentLoaded', codefold.init);
 </div>
 </div>
 
-<div id="nav-path" class="navpath">
-  <ul>
-<li class="navelem"><a href="dir_5a1ebc351386c6a8a02c6bc6c09c13d1.html">GraficasComputacionales3D</a></li><li class="navelem"><a href="dir_34239c5273054c4a43711ed6f5e71911.html">ThirdParties</a></li><li class="navelem"><a href="dir_3ce12abf98c1169433d2fd95295b81f2.html">DirectXTK</a></li><li class="navelem"><a href="dir_97df6bafba15a2c84c80c7e8fb806779.html">XWBTool</a></li>  </ul>
-</div>
-</div><!-- top -->
-<div id="doc-content">
 <div class="header">
   <div class="headertitle"><div class="title">CmdLineHelpers.h</div></div>
 </div><!--header-->
@@ -498,34 +511,38 @@ document.addEventListener('DOMContentLoaded', codefold.init);
 </div>
 <div class="line"><a id="l00375" name="l00375"></a><span class="lineno">  375</span>}</div>
 </div>
-<div class="ttc" id="anamespace_helpers_html"><div class="ttname"><a href="namespace_helpers.html">Helpers</a></div><div class="ttdef"><b>Definition</b> CmdLineHelpers.h:32</div></div>
-<div class="ttc" id="anamespace_helpers_html_a1da3e6decf4a05e6d195289d0dea8a6a"><div class="ttname"><a href="namespace_helpers.html#a1da3e6decf4a05e6d195289d0dea8a6a">Helpers::ScopedHandle</a></div><div class="ttdeci">std::unique_ptr&lt; void, handle_closer &gt; ScopedHandle</div><div class="ttdef"><b>Definition</b> CmdLineHelpers.h:35</div></div>
-<div class="ttc" id="anamespace_helpers_html_a231a54fde5c51f36227a10bc98c0d688"><div class="ttname"><a href="namespace_helpers.html#a231a54fde5c51f36227a10bc98c0d688">Helpers::LookupByName</a></div><div class="ttdeci">T LookupByName(const wchar_t _In_z_ *pName, const SValue&lt; T &gt; *pArray) noexcept</div><div class="ttdef"><b>Definition</b> CmdLineHelpers.h:61</div></div>
-<div class="ttc" id="anamespace_helpers_html_a3b5062c271d68c33ab7107122f6e308d"><div class="ttname"><a href="namespace_helpers.html#a3b5062c271d68c33ab7107122f6e308d">Helpers::GetErrorDesc</a></div><div class="ttdeci">const wchar_t * GetErrorDesc(HRESULT hr) noexcept</div><div class="ttdef"><b>Definition</b> CmdLineHelpers.h:339</div></div>
-<div class="ttc" id="anamespace_helpers_html_a460dc60779dfa22a2ea46994653ced7e"><div class="ttname"><a href="namespace_helpers.html#a460dc60779dfa22a2ea46994653ced7e">Helpers::LookupByValue</a></div><div class="ttdeci">const wchar_t * LookupByValue(T value, const SValue&lt; T &gt; *pArray) noexcept</div><div class="ttdef"><b>Definition</b> CmdLineHelpers.h:75</div></div>
-<div class="ttc" id="anamespace_helpers_html_a50f947081c685d41321564d327480335"><div class="ttname"><a href="namespace_helpers.html#a50f947081c685d41321564d327480335">Helpers::PrintList</a></div><div class="ttdeci">void PrintList(size_t cch, const SValue&lt; T &gt; *pValue) noexcept</div><div class="ttdef"><b>Definition</b> CmdLineHelpers.h:126</div></div>
-<div class="ttc" id="anamespace_helpers_html_a778d5a6eb49c5c0fff35818857e7834f"><div class="ttname"><a href="namespace_helpers.html#a778d5a6eb49c5c0fff35818857e7834f">Helpers::PrintFormat</a></div><div class="ttdeci">void PrintFormat(DXGI_FORMAT Format, const SValue&lt; DXGI_FORMAT &gt; *pFormatList) noexcept</div><div class="ttdef"><b>Definition</b> CmdLineHelpers.h:88</div></div>
-<div class="ttc" id="anamespace_helpers_html_a7d6c50a173a89ce4d1562a3af6f76a87"><div class="ttname"><a href="namespace_helpers.html#a7d6c50a173a89ce4d1562a3af6f76a87">Helpers::PrintLogo</a></div><div class="ttdeci">void PrintLogo(bool versionOnly, _In_z_ const wchar_t *name, _In_z_ const wchar_t *desc) noexcept</div><div class="ttdef"><b>Definition</b> CmdLineHelpers.h:146</div></div>
-<div class="ttc" id="anamespace_helpers_html_ab6d5292a41a46787607d392f99fc74b0"><div class="ttname"><a href="namespace_helpers.html#ab6d5292a41a46787607d392f99fc74b0">Helpers::SearchForFiles</a></div><div class="ttdeci">void SearchForFiles(const std::filesystem::path &amp;path, std::list&lt; SConversion &gt; &amp;files, bool recursive, _In_opt_z_ const wchar_t *folder)</div><div class="ttdef"><b>Definition</b> CmdLineHelpers.h:189</div></div>
-<div class="ttc" id="anamespace_helpers_html_ac4c19ab855182b591e811cd3b8763761"><div class="ttname"><a href="namespace_helpers.html#ac4c19ab855182b591e811cd3b8763761">Helpers::safe_handle</a></div><div class="ttdeci">HANDLE safe_handle(HANDLE h) noexcept</div><div class="ttdef"><b>Definition</b> CmdLineHelpers.h:37</div></div>
-<div class="ttc" id="anamespace_helpers_html_acf96e6bfc6829d0e0980afb57d08d41c"><div class="ttname"><a href="namespace_helpers.html#acf96e6bfc6829d0e0980afb57d08d41c">Helpers::ProcessFileList</a></div><div class="ttdeci">void ProcessFileList(std::wifstream &amp;inFile, std::list&lt; SConversion &gt; &amp;files)</div><div class="ttdef"><b>Definition</b> CmdLineHelpers.h:251</div></div>
-<div class="ttc" id="anamespace_helpers_html_af9bfd2de5ec4c68b0beb0e3097fc10d8"><div class="ttname"><a href="namespace_helpers.html#af9bfd2de5ec4c68b0beb0e3097fc10d8">Helpers::ScopedFindHandle</a></div><div class="ttdeci">std::unique_ptr&lt; void, find_closer &gt; ScopedFindHandle</div><div class="ttdef"><b>Definition</b> CmdLineHelpers.h:41</div></div>
-<div class="ttc" id="astruct_helpers_1_1_s_conversion_html"><div class="ttname"><a href="struct_helpers_1_1_s_conversion.html">Helpers::SConversion</a></div><div class="ttdef"><b>Definition</b> CmdLineHelpers.h:48</div></div>
-<div class="ttc" id="astruct_helpers_1_1_s_conversion_html_a36a4f6d562f14816d2a732c355c0a9a8"><div class="ttname"><a href="struct_helpers_1_1_s_conversion.html#a36a4f6d562f14816d2a732c355c0a9a8">Helpers::SConversion::szFolder</a></div><div class="ttdeci">std::wstring szFolder</div><div class="ttdef"><b>Definition</b> CmdLineHelpers.h:50</div></div>
-<div class="ttc" id="astruct_helpers_1_1_s_conversion_html_a58b64472cf52ae7efa27b05d7defd6e7"><div class="ttname"><a href="struct_helpers_1_1_s_conversion.html#a58b64472cf52ae7efa27b05d7defd6e7">Helpers::SConversion::szSrc</a></div><div class="ttdeci">std::wstring szSrc</div><div class="ttdef"><b>Definition</b> CmdLineHelpers.h:49</div></div>
-<div class="ttc" id="astruct_helpers_1_1_s_value_html"><div class="ttname"><a href="struct_helpers_1_1_s_value.html">Helpers::SValue</a></div><div class="ttdef"><b>Definition</b> CmdLineHelpers.h:55</div></div>
-<div class="ttc" id="astruct_helpers_1_1_s_value_html_a05b4ab9e61337e137df9c86dfc3c6ea9"><div class="ttname"><a href="struct_helpers_1_1_s_value.html#a05b4ab9e61337e137df9c86dfc3c6ea9">Helpers::SValue::name</a></div><div class="ttdeci">const wchar_t * name</div><div class="ttdef"><b>Definition</b> CmdLineHelpers.h:56</div></div>
-<div class="ttc" id="astruct_helpers_1_1_s_value_html_a51b5ca1dc0d8fe1ba112758b5057f5ca"><div class="ttname"><a href="struct_helpers_1_1_s_value.html#a51b5ca1dc0d8fe1ba112758b5057f5ca">Helpers::SValue::value</a></div><div class="ttdeci">T value</div><div class="ttdef"><b>Definition</b> CmdLineHelpers.h:57</div></div>
-<div class="ttc" id="astruct_helpers_1_1find__closer_html"><div class="ttname"><a href="struct_helpers_1_1find__closer.html">Helpers::find_closer</a></div><div class="ttdef"><b>Definition</b> CmdLineHelpers.h:39</div></div>
-<div class="ttc" id="astruct_helpers_1_1find__closer_html_a8670101fecf1964975b7e5d82ab6b6b5"><div class="ttname"><a href="struct_helpers_1_1find__closer.html#a8670101fecf1964975b7e5d82ab6b6b5">Helpers::find_closer::operator()</a></div><div class="ttdeci">void operator()(HANDLE h) noexcept</div><div class="ttdef"><b>Definition</b> CmdLineHelpers.h:39</div></div>
-<div class="ttc" id="astruct_helpers_1_1handle__closer_html"><div class="ttname"><a href="struct_helpers_1_1handle__closer.html">Helpers::handle_closer</a></div><div class="ttdef"><b>Definition</b> CmdLineHelpers.h:33</div></div>
-<div class="ttc" id="astruct_helpers_1_1handle__closer_html_a6904189205bf3b03a9fc8eb7657dab39"><div class="ttname"><a href="struct_helpers_1_1handle__closer.html#a6904189205bf3b03a9fc8eb7657dab39">Helpers::handle_closer::operator()</a></div><div class="ttdeci">void operator()(HANDLE h)</div><div class="ttdef"><b>Definition</b> CmdLineHelpers.h:33</div></div>
-<div class="ttc" id="axwbtool_8cpp_html_a1ac928a6a54158a6a596ce4190b960a6"><div class="ttname"><a href="xwbtool_8cpp.html#a1ac928a6a54158a6a596ce4190b960a6">TOOL_VERSION</a></div><div class="ttdeci">#define TOOL_VERSION</div><div class="ttdef"><b>Definition</b> xwbtool.cpp:70</div></div>
+<div class="ttc" id="anamespace_helpers_html"><div class="ttname"><a href="namespace_helpers.html">Helpers</a></div><div class="ttdef"><b>Definition</b> <a href="#l00031">CmdLineHelpers.h:32</a></div></div>
+<div class="ttc" id="anamespace_helpers_html_a1da3e6decf4a05e6d195289d0dea8a6a"><div class="ttname"><a href="namespace_helpers.html#a1da3e6decf4a05e6d195289d0dea8a6a">Helpers::ScopedHandle</a></div><div class="ttdeci">std::unique_ptr&lt; void, handle_closer &gt; ScopedHandle</div><div class="ttdef"><b>Definition</b> <a href="#l00035">CmdLineHelpers.h:35</a></div></div>
+<div class="ttc" id="anamespace_helpers_html_a231a54fde5c51f36227a10bc98c0d688"><div class="ttname"><a href="namespace_helpers.html#a231a54fde5c51f36227a10bc98c0d688">Helpers::LookupByName</a></div><div class="ttdeci">T LookupByName(const wchar_t _In_z_ *pName, const SValue&lt; T &gt; *pArray) noexcept</div><div class="ttdef"><b>Definition</b> <a href="#l00061">CmdLineHelpers.h:61</a></div></div>
+<div class="ttc" id="anamespace_helpers_html_a3b5062c271d68c33ab7107122f6e308d"><div class="ttname"><a href="namespace_helpers.html#a3b5062c271d68c33ab7107122f6e308d">Helpers::GetErrorDesc</a></div><div class="ttdeci">const wchar_t * GetErrorDesc(HRESULT hr) noexcept</div><div class="ttdef"><b>Definition</b> <a href="#l00339">CmdLineHelpers.h:339</a></div></div>
+<div class="ttc" id="anamespace_helpers_html_a460dc60779dfa22a2ea46994653ced7e"><div class="ttname"><a href="namespace_helpers.html#a460dc60779dfa22a2ea46994653ced7e">Helpers::LookupByValue</a></div><div class="ttdeci">const wchar_t * LookupByValue(T value, const SValue&lt; T &gt; *pArray) noexcept</div><div class="ttdef"><b>Definition</b> <a href="#l00075">CmdLineHelpers.h:75</a></div></div>
+<div class="ttc" id="anamespace_helpers_html_a50f947081c685d41321564d327480335"><div class="ttname"><a href="namespace_helpers.html#a50f947081c685d41321564d327480335">Helpers::PrintList</a></div><div class="ttdeci">void PrintList(size_t cch, const SValue&lt; T &gt; *pValue) noexcept</div><div class="ttdef"><b>Definition</b> <a href="#l00126">CmdLineHelpers.h:126</a></div></div>
+<div class="ttc" id="anamespace_helpers_html_a778d5a6eb49c5c0fff35818857e7834f"><div class="ttname"><a href="namespace_helpers.html#a778d5a6eb49c5c0fff35818857e7834f">Helpers::PrintFormat</a></div><div class="ttdeci">void PrintFormat(DXGI_FORMAT Format, const SValue&lt; DXGI_FORMAT &gt; *pFormatList) noexcept</div><div class="ttdef"><b>Definition</b> <a href="#l00088">CmdLineHelpers.h:88</a></div></div>
+<div class="ttc" id="anamespace_helpers_html_a7d6c50a173a89ce4d1562a3af6f76a87"><div class="ttname"><a href="namespace_helpers.html#a7d6c50a173a89ce4d1562a3af6f76a87">Helpers::PrintLogo</a></div><div class="ttdeci">void PrintLogo(bool versionOnly, _In_z_ const wchar_t *name, _In_z_ const wchar_t *desc) noexcept</div><div class="ttdef"><b>Definition</b> <a href="#l00146">CmdLineHelpers.h:146</a></div></div>
+<div class="ttc" id="anamespace_helpers_html_ab6d5292a41a46787607d392f99fc74b0"><div class="ttname"><a href="namespace_helpers.html#ab6d5292a41a46787607d392f99fc74b0">Helpers::SearchForFiles</a></div><div class="ttdeci">void SearchForFiles(const std::filesystem::path &amp;path, std::list&lt; SConversion &gt; &amp;files, bool recursive, _In_opt_z_ const wchar_t *folder)</div><div class="ttdef"><b>Definition</b> <a href="#l00189">CmdLineHelpers.h:189</a></div></div>
+<div class="ttc" id="anamespace_helpers_html_ac4c19ab855182b591e811cd3b8763761"><div class="ttname"><a href="namespace_helpers.html#ac4c19ab855182b591e811cd3b8763761">Helpers::safe_handle</a></div><div class="ttdeci">HANDLE safe_handle(HANDLE h) noexcept</div><div class="ttdef"><b>Definition</b> <a href="#l00037">CmdLineHelpers.h:37</a></div></div>
+<div class="ttc" id="anamespace_helpers_html_acf96e6bfc6829d0e0980afb57d08d41c"><div class="ttname"><a href="namespace_helpers.html#acf96e6bfc6829d0e0980afb57d08d41c">Helpers::ProcessFileList</a></div><div class="ttdeci">void ProcessFileList(std::wifstream &amp;inFile, std::list&lt; SConversion &gt; &amp;files)</div><div class="ttdef"><b>Definition</b> <a href="#l00251">CmdLineHelpers.h:251</a></div></div>
+<div class="ttc" id="anamespace_helpers_html_af9bfd2de5ec4c68b0beb0e3097fc10d8"><div class="ttname"><a href="namespace_helpers.html#af9bfd2de5ec4c68b0beb0e3097fc10d8">Helpers::ScopedFindHandle</a></div><div class="ttdeci">std::unique_ptr&lt; void, find_closer &gt; ScopedFindHandle</div><div class="ttdef"><b>Definition</b> <a href="#l00041">CmdLineHelpers.h:41</a></div></div>
+<div class="ttc" id="astruct_helpers_1_1_s_conversion_html"><div class="ttname"><a href="struct_helpers_1_1_s_conversion.html">Helpers::SConversion</a></div><div class="ttdef"><b>Definition</b> <a href="#l00047">CmdLineHelpers.h:48</a></div></div>
+<div class="ttc" id="astruct_helpers_1_1_s_conversion_html_a36a4f6d562f14816d2a732c355c0a9a8"><div class="ttname"><a href="struct_helpers_1_1_s_conversion.html#a36a4f6d562f14816d2a732c355c0a9a8">Helpers::SConversion::szFolder</a></div><div class="ttdeci">std::wstring szFolder</div><div class="ttdef"><b>Definition</b> <a href="#l00050">CmdLineHelpers.h:50</a></div></div>
+<div class="ttc" id="astruct_helpers_1_1_s_conversion_html_a58b64472cf52ae7efa27b05d7defd6e7"><div class="ttname"><a href="struct_helpers_1_1_s_conversion.html#a58b64472cf52ae7efa27b05d7defd6e7">Helpers::SConversion::szSrc</a></div><div class="ttdeci">std::wstring szSrc</div><div class="ttdef"><b>Definition</b> <a href="#l00049">CmdLineHelpers.h:49</a></div></div>
+<div class="ttc" id="astruct_helpers_1_1_s_value_html"><div class="ttname"><a href="struct_helpers_1_1_s_value.html">Helpers::SValue</a></div><div class="ttdef"><b>Definition</b> <a href="#l00054">CmdLineHelpers.h:55</a></div></div>
+<div class="ttc" id="astruct_helpers_1_1_s_value_html_a05b4ab9e61337e137df9c86dfc3c6ea9"><div class="ttname"><a href="struct_helpers_1_1_s_value.html#a05b4ab9e61337e137df9c86dfc3c6ea9">Helpers::SValue::name</a></div><div class="ttdeci">const wchar_t * name</div><div class="ttdef"><b>Definition</b> <a href="#l00056">CmdLineHelpers.h:56</a></div></div>
+<div class="ttc" id="astruct_helpers_1_1_s_value_html_a51b5ca1dc0d8fe1ba112758b5057f5ca"><div class="ttname"><a href="struct_helpers_1_1_s_value.html#a51b5ca1dc0d8fe1ba112758b5057f5ca">Helpers::SValue::value</a></div><div class="ttdeci">T value</div><div class="ttdef"><b>Definition</b> <a href="#l00057">CmdLineHelpers.h:57</a></div></div>
+<div class="ttc" id="astruct_helpers_1_1find__closer_html"><div class="ttname"><a href="struct_helpers_1_1find__closer.html">Helpers::find_closer</a></div><div class="ttdef"><b>Definition</b> <a href="#l00039">CmdLineHelpers.h:39</a></div></div>
+<div class="ttc" id="astruct_helpers_1_1find__closer_html_a8670101fecf1964975b7e5d82ab6b6b5"><div class="ttname"><a href="struct_helpers_1_1find__closer.html#a8670101fecf1964975b7e5d82ab6b6b5">Helpers::find_closer::operator()</a></div><div class="ttdeci">void operator()(HANDLE h) noexcept</div><div class="ttdef"><b>Definition</b> <a href="#l00039">CmdLineHelpers.h:39</a></div></div>
+<div class="ttc" id="astruct_helpers_1_1handle__closer_html"><div class="ttname"><a href="struct_helpers_1_1handle__closer.html">Helpers::handle_closer</a></div><div class="ttdef"><b>Definition</b> <a href="#l00033">CmdLineHelpers.h:33</a></div></div>
+<div class="ttc" id="astruct_helpers_1_1handle__closer_html_a6904189205bf3b03a9fc8eb7657dab39"><div class="ttname"><a href="struct_helpers_1_1handle__closer.html#a6904189205bf3b03a9fc8eb7657dab39">Helpers::handle_closer::operator()</a></div><div class="ttdeci">void operator()(HANDLE h)</div><div class="ttdef"><b>Definition</b> <a href="#l00033">CmdLineHelpers.h:33</a></div></div>
+<div class="ttc" id="axwbtool_8cpp_html_a1ac928a6a54158a6a596ce4190b960a6"><div class="ttname"><a href="xwbtool_8cpp.html#a1ac928a6a54158a6a596ce4190b960a6">TOOL_VERSION</a></div><div class="ttdeci">#define TOOL_VERSION</div><div class="ttdef"><b>Definition</b> <a href="xwbtool_8cpp_source.html#l00070">xwbtool.cpp:70</a></div></div>
 </div><!-- fragment --></div><!-- contents -->
-<!-- start footer part -->
-<hr class="footer"/><address class="footer"><small>
-Generated by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.18.0
-</small></address>
 </div><!-- doc-content -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="dir_5a1ebc351386c6a8a02c6bc6c09c13d1.html">GraficasComputacionales3D</a></li><li class="navelem"><a href="dir_34239c5273054c4a43711ed6f5e71911.html">ThirdParties</a></li><li class="navelem"><a href="dir_3ce12abf98c1169433d2fd95295b81f2.html">DirectXTK</a></li><li class="navelem"><a href="dir_97df6bafba15a2c84c80c7e8fb806779.html">XWBTool</a></li><li class="navelem"><a href="_cmd_line_helpers_8h.html">CmdLineHelpers.h</a></li>
+    <li class="footer">Generated by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.18.0 </li>
+  </ul>
+</div>
 </body>
 </html>

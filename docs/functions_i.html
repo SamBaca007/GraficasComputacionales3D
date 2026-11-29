@@ -7,8 +7,12 @@
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
 <title>GraficasComputacionales3D: Class Members</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="dynsections.js"></script>
 <script type="text/javascript" src="codefolding.js"></script>
 <script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
 <script type="text/javascript" src="cookie.js"></script>
 <link href="search/search.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="search/searchdata.js"></script>
@@ -40,7 +44,7 @@ document.addEventListener('DOMContentLoaded', codefold.init);
 <script type="application/json" id="doxygen-config">
 {
   "relPath": "",
-  "generateTreeView": false,
+  "generateTreeView": true,
   "searchEngine": true,
   "serverBasedSearch": false,
   "disableIndex": false,
@@ -72,6 +76,19 @@ document.addEventListener('DOMContentLoaded', codefold.init);
   </ul>
 </div><!-- main-nav -->
 </div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded',() => { initNavTree('functions_i.html','',''); });
+</script>
+<div id="container">
 <div id="doc-content">
 <!-- window showing the filter options -->
 <div id="MSearchSelectWindow">
@@ -129,13 +146,14 @@ document.addEventListener('DOMContentLoaded', codefold.init);
 <li>IndexType&#160;:&#160;<a class="el" href="struct_d_x_u_t_1_1_s_d_k_m_e_s_h___i_n_d_e_x___b_u_f_f_e_r___h_e_a_d_e_r.html#ab423d70efc8cc8173d71b81342d4f48f">DXUT::SDKMESH_INDEX_BUFFER_HEADER</a></li>
 <li>indices&#160;:&#160;<a class="el" href="struct_direct_x_1_1_d_x11_1_1_vertex_position_normal_tangent_color_texture_skinning.html#ae7e5c432f41c6aa4c64a3f9f75f89cbc">DirectX::DX11::VertexPositionNormalTangentColorTextureSkinning</a></li>
 <li>Inflate()&#160;:&#160;<a class="el" href="struct_direct_x_1_1_simple_math_1_1_rectangle.html#a51f900cd437eb084a07c8dece9d079fa">DirectX::SimpleMath::Rectangle</a></li>
-<li>init()&#160;:&#160;<a class="el" href="class_buffer.html#a38292a603c7858826064b70a111ab9ad">Buffer</a>, <a class="el" href="class_device.html#aa563dc9fbfc6f57be78d9e8ba612a388">Device</a>, <a class="el" href="class_swap_chain.html#a5c6aa26a95d96e3998af61416d80c926">SwapChain</a>, <a class="el" href="class_texture2_d.html#a6a72b26f07d3ee9036517540d5f638e1">Texture2D</a></li>
+<li>init()&#160;:&#160;<a class="el" href="class_buffer.html#a38292a603c7858826064b70a111ab9ad">Buffer</a>, <a class="el" href="class_depth_stencil_view.html#a8e039e157c84b376bd86b7909875afd6">DepthStencilView</a>, <a class="el" href="class_device.html#aa563dc9fbfc6f57be78d9e8ba612a388">Device</a>, <a class="el" href="class_input_layout.html#a7621533fce77f2292a8e81ad1a8ae1b8">InputLayout</a>, <a class="el" href="class_rasterizer_state.html#a4504fec7e8a72ac1ca4c9c98bec2a642">RasterizerState</a>, <a class="el" href="class_render_target_view.html#add5e737ffa7f128b92c699199fc10f29">RenderTargetView</a>, <a class="el" href="class_shader_program.html#ae0aab1e13ba483c5e055b6bde5e5ca5f">ShaderProgram</a>, <a class="el" href="class_swap_chain.html#a5c6aa26a95d96e3998af61416d80c926">SwapChain</a>, <a class="el" href="class_texture2_d.html#a6a72b26f07d3ee9036517540d5f638e1">Texture2D</a></li>
 <li>Initialize()&#160;:&#160;<a class="el" href="class_d_g_s_l_effect_1_1_impl.html#a6c0a64694a4b455fca4c130978b9c46b">DGSLEffect::Impl</a>, <a class="el" href="class_audio_engine_1_1_impl.html#af770059965e4b06cdd70c912728ddd60">DirectX::AudioEngine::Impl</a>, <a class="el" href="class_graphics_memory_1_1_impl.html#ab1bc5bf727d6bb918f258513d87a60d3">DirectX::GraphicsMemory::Impl</a>, <a class="el" href="class_normal_map_effect_1_1_impl.html#aa0dcba55d687333cc964fc14b854a4cb">DirectX::NormalMapEffect::Impl</a>, <a class="el" href="class_n_p_r_effect_1_1_impl.html#a7ee8b1c4f1ece2d40f79af9e2aa4ef42">DirectX::NPREffect::Impl</a>, <a class="el" href="class_p_b_r_effect_1_1_impl.html#ac9f41bd5bc17162525f573ab0bbd755f">DirectX::PBREffect::Impl</a>, <a class="el" href="class_sound_effect_1_1_impl.html#aea61ab41467b8684d89a5fc2f5058d86">DirectX::SoundEffect::Impl</a>, <a class="el" href="class_direct_x_1_1_sound_effect_instance_base.html#a156ff051813b4b15be4f14fa74b94123">DirectX::SoundEffectInstanceBase</a>, <a class="el" href="class_wave_bank_1_1_impl.html#a020a069d17abad54bfba2944d648f643">DirectX::WaveBank::Impl</a>, <a class="el" href="class_engine.html#a975a728aa2c7b8b2a2cedfeed54c50cd">Engine</a>, <a class="el" href="class_geometric_primitive_1_1_impl.html#af50f7e41012f17b4b518968232560d87">GeometricPrimitive::Impl</a></li>
 <li>InitializeConstants()&#160;:&#160;<a class="el" href="struct_direct_x_1_1_effect_lights.html#ab53a1736191595296dcde27bbba13b89">DirectX::EffectLights</a></li>
 <li>InitTextureFromImage()&#160;:&#160;<a class="el" href="class_texture2_d.html#a8fafcbf99748c8f1920c3c8eb95f0d0f">Texture2D</a></li>
 <li>InputElementCount&#160;:&#160;<a class="el" href="struct_direct_x_1_1_d_x11_1_1_vertex_position.html#a35c7e0251f7fff91933e84df1e70f41e">DirectX::DX11::VertexPosition</a>, <a class="el" href="struct_direct_x_1_1_d_x11_1_1_vertex_position_color.html#abe6c522fa95376907ef788fa57b69f62">DirectX::DX11::VertexPositionColor</a>, <a class="el" href="struct_direct_x_1_1_d_x11_1_1_vertex_position_color_texture.html#a6e0895e2d462b9d7bbe046f48e8c524f">DirectX::DX11::VertexPositionColorTexture</a>, <a class="el" href="struct_direct_x_1_1_d_x11_1_1_vertex_position_dual_texture.html#a3d926cf16f9da81137b50884b0f4b328">DirectX::DX11::VertexPositionDualTexture</a>, <a class="el" href="struct_direct_x_1_1_d_x11_1_1_vertex_position_normal.html#a97705f223a8d23af94507d7a1c3caf79">DirectX::DX11::VertexPositionNormal</a>, <a class="el" href="struct_direct_x_1_1_d_x11_1_1_vertex_position_normal_color.html#a31803d57828017ee1090a9e23523d14c">DirectX::DX11::VertexPositionNormalColor</a>, <a class="el" href="struct_direct_x_1_1_d_x11_1_1_vertex_position_normal_color_texture.html#a0b4c51c382df5c7f8dd4fac013c5c545">DirectX::DX11::VertexPositionNormalColorTexture</a>, <a class="el" href="struct_direct_x_1_1_d_x11_1_1_vertex_position_normal_tangent_color_texture.html#a5a952ebc3d09964744dc3596a2295a1c">DirectX::DX11::VertexPositionNormalTangentColorTexture</a>, <a class="el" href="struct_direct_x_1_1_d_x11_1_1_vertex_position_normal_tangent_color_texture_skinning.html#a8730880eed0bee8bfc3cacbf0a7fce18">DirectX::DX11::VertexPositionNormalTangentColorTextureSkinning</a>, <a class="el" href="struct_direct_x_1_1_d_x11_1_1_vertex_position_normal_texture.html#a137970e6740246896691be7f4324c0be">DirectX::DX11::VertexPositionNormalTexture</a>, <a class="el" href="struct_direct_x_1_1_d_x11_1_1_vertex_position_texture.html#adc26601cb196dd476f76d23523e0c5dc">DirectX::DX11::VertexPositionTexture</a></li>
 <li>InputElements&#160;:&#160;<a class="el" href="struct_direct_x_1_1_d_x11_1_1_vertex_position.html#a091d1d09360739da2168a82edbf3daef">DirectX::DX11::VertexPosition</a>, <a class="el" href="struct_direct_x_1_1_d_x11_1_1_vertex_position_color.html#ae9e5f039b8065c2ce1fd8fb7dc063c17">DirectX::DX11::VertexPositionColor</a>, <a class="el" href="struct_direct_x_1_1_d_x11_1_1_vertex_position_color_texture.html#aa24f380c791f494c0151ac3d52fe8fa2">DirectX::DX11::VertexPositionColorTexture</a>, <a class="el" href="struct_direct_x_1_1_d_x11_1_1_vertex_position_dual_texture.html#a153dce1d41525a8a4cbfa69e1418372d">DirectX::DX11::VertexPositionDualTexture</a>, <a class="el" href="struct_direct_x_1_1_d_x11_1_1_vertex_position_normal.html#a616f9d7fd12efe1b5bc429586da84410">DirectX::DX11::VertexPositionNormal</a>, <a class="el" href="struct_direct_x_1_1_d_x11_1_1_vertex_position_normal_color.html#a31a02ab0cd3f9c44fa369ec39f50cabc">DirectX::DX11::VertexPositionNormalColor</a>, <a class="el" href="struct_direct_x_1_1_d_x11_1_1_vertex_position_normal_color_texture.html#ac246aa9aee9bc684bba8f89b615cafd6">DirectX::DX11::VertexPositionNormalColorTexture</a>, <a class="el" href="struct_direct_x_1_1_d_x11_1_1_vertex_position_normal_tangent_color_texture.html#a8d357ad7cd021696d31601c6daf11322">DirectX::DX11::VertexPositionNormalTangentColorTexture</a>, <a class="el" href="struct_direct_x_1_1_d_x11_1_1_vertex_position_normal_tangent_color_texture_skinning.html#a3b54c42831544e7118d88f277adf3886">DirectX::DX11::VertexPositionNormalTangentColorTextureSkinning</a>, <a class="el" href="struct_direct_x_1_1_d_x11_1_1_vertex_position_normal_texture.html#af1b99b5a47848a245d5c67090073a4c5">DirectX::DX11::VertexPositionNormalTexture</a>, <a class="el" href="struct_direct_x_1_1_d_x11_1_1_vertex_position_texture.html#aea4ef41699a6e9eb383112f7ca9f9ea7">DirectX::DX11::VertexPositionTexture</a></li>
-<li>inputLayout&#160;:&#160;<a class="el" href="class_direct_x_1_1_d_x11_1_1_model_mesh_part.html#a537e84d16d5a75028919680251aed087">DirectX::DX11::ModelMeshPart</a>, <a class="el" href="struct_engine_1_1_implementation.html#a460eecb0f39cdf6601e5d2f54bdcaddc">Engine::Implementation</a></li>
+<li>InputLayout()&#160;:&#160;<a class="el" href="class_input_layout.html#af5294c6ab534b1e388897c146f6c9b44">InputLayout</a></li>
+<li>inputLayout&#160;:&#160;<a class="el" href="class_direct_x_1_1_d_x11_1_1_model_mesh_part.html#a537e84d16d5a75028919680251aed087">DirectX::DX11::ModelMeshPart</a></li>
 <li>InputLayoutCollection&#160;:&#160;<a class="el" href="class_direct_x_1_1_d_x11_1_1_model_mesh_part.html#aae47e92f42b1b376ca175ccd33850e66">DirectX::DX11::ModelMeshPart</a></li>
 <li>Insert&#160;:&#160;<a class="el" href="class_direct_x_1_1_keyboard.html#a21dd19235a46fda68f9590e9640b5b7baa38c9e2451c674f9a7cd5444838a2d04">DirectX::Keyboard</a>, <a class="el" href="struct_direct_x_1_1_keyboard_1_1_state.html#aa2198adcea2f3902d7becc47760e1441">DirectX::Keyboard::State</a></li>
 <li>instancePool&#160;:&#160;<a class="el" href="class_common_states_1_1_impl.html#a14c9e5d9bf99dee117dafb4527b54019">DirectX::CommonStates::Impl</a>, <a class="el" href="class_d_g_s_l_effect_factory_1_1_impl.html#abbfe23cad105ce6678eab0a713eeb19c">DirectX::DGSLEffectFactory::Impl</a>, <a class="el" href="class_effect_factory_1_1_impl.html#a7628e26ff08200bb4cc117817144b71e">DirectX::EffectFactory::Impl</a>, <a class="el" href="class_n_p_r_effect_factory_1_1_impl.html#a90586261ddc7cb4006ffc0c2dd9bcd81">DirectX::NPREffectFactory::Impl</a>, <a class="el" href="class_p_b_r_effect_factory_1_1_impl.html#a00fa6ebf6ab130d27da5c342d1692d0c">DirectX::PBREffectFactory::Impl</a></li>
@@ -195,10 +213,13 @@ document.addEventListener('DOMContentLoaded', codefold.init);
 <li>IVoiceNotify()&#160;:&#160;<a class="el" href="class_direct_x_1_1_i_voice_notify.html#a0bac93b06f7e6963d0bb9be930f76b3f">DirectX::IVoiceNotify</a></li>
 </ul>
 </div><!-- contents -->
-<!-- start footer part -->
-<hr class="footer"/><address class="footer"><small>
-Generated by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.18.0
-</small></address>
 </div><!-- doc-content -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="footer">Generated by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.18.0 </li>
+  </ul>
+</div>
 </body>
 </html>

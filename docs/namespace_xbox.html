@@ -7,8 +7,12 @@
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
 <title>GraficasComputacionales3D: Xbox Namespace Reference</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="dynsections.js"></script>
 <script type="text/javascript" src="codefolding.js"></script>
 <script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
 <script type="text/javascript" src="cookie.js"></script>
 <link href="search/search.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="search/searchdata.js"></script>
@@ -40,7 +44,7 @@ document.addEventListener('DOMContentLoaded', codefold.init);
 <script type="application/json" id="doxygen-config">
 {
   "relPath": "",
-  "generateTreeView": false,
+  "generateTreeView": true,
   "searchEngine": true,
   "serverBasedSearch": false,
   "disableIndex": false,
@@ -71,6 +75,21 @@ document.addEventListener('DOMContentLoaded', codefold.init);
     </li>
   </ul>
 </div><!-- main-nav -->
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded',() => { initNavTree('namespace_xbox.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
 <!-- window showing the filter options -->
 <div id="MSearchSelectWindow">
 </div>
@@ -89,14 +108,7 @@ document.addEventListener('DOMContentLoaded', codefold.init);
 </div>
 </div>
 
-</div><!-- top -->
-<div id="doc-content">
 <div class="header">
-  <div class="summary">
-<a href="#nested-classes">Classes</a> &#124;
-<a href="#enum-members">Enumerations</a> &#124;
-<a href="#func-members">Functions</a> &#124;
-<a href="#var-members">Variables</a>  </div>
   <div class="headertitle"><div class="title">Xbox Namespace Reference</div></div>
 </div><!--header-->
 <div class="contents">
@@ -133,6 +145,8 @@ Variables</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
+
+<p class="definition">Definition at line <a class="el" href="_d_d_s_texture_loader_8h_source.html#l00051">51</a> of file <a class="el" href="_d_d_s_texture_loader_8h_source.html">DDSTextureLoader.h</a>.</p>
 
 </div>
 </div>
@@ -296,6 +310,8 @@ Variables</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
+<p class="definition">Definition at line <a class="el" href="_d_d_s_8h_source.html#l00327">327</a> of file <a class="el" href="_d_d_s_8h_source.html">DDS.h</a>.</p>
+
 </div>
 </div>
 <a id="a9caf415cefde5f4e81250eeef101d756" name="a9caf415cefde5f4e81250eeef101d756"></a>
@@ -311,10 +327,12 @@ Variables</h2></td></tr>
 </div><div class="memdoc">
 <b>Initial value:</b><div class="fragment"><div class="line">                                                   =</div>
 <div class="line">{ <span class="keyword">sizeof</span>(<a class="code hl_struct" href="struct_direct_x_1_1_d_d_s___p_i_x_e_l_f_o_r_m_a_t.html">DirectX::DDS_PIXELFORMAT</a>), <a class="code hl_define" href="_d_d_s_8h.html#a2c73ce18aa59e9c09bad644d3cd38f7e">DDS_FOURCC</a>, <a class="code hl_define" href="_d_d_s_8h.html#a706a9d1784b228428ecc412848c32d83">MAKEFOURCC</a>(<span class="charliteral">&#39;X&#39;</span>,<span class="charliteral">&#39;B&#39;</span>,<span class="charliteral">&#39;O&#39;</span>,<span class="charliteral">&#39;X&#39;</span>), 0, 0, 0, 0, 0 }</div>
-<div class="ttc" id="a_d_d_s_8h_html_a2c73ce18aa59e9c09bad644d3cd38f7e"><div class="ttname"><a href="_d_d_s_8h.html#a2c73ce18aa59e9c09bad644d3cd38f7e">DDS_FOURCC</a></div><div class="ttdeci">#define DDS_FOURCC</div><div class="ttdef"><b>Definition</b> DDS.h:42</div></div>
-<div class="ttc" id="a_d_d_s_8h_html_a706a9d1784b228428ecc412848c32d83"><div class="ttname"><a href="_d_d_s_8h.html#a706a9d1784b228428ecc412848c32d83">MAKEFOURCC</a></div><div class="ttdeci">#define MAKEFOURCC(ch0, ch1, ch2, ch3)</div><div class="ttdef"><b>Definition</b> DDS.h:56</div></div>
-<div class="ttc" id="astruct_direct_x_1_1_d_d_s___p_i_x_e_l_f_o_r_m_a_t_html"><div class="ttname"><a href="struct_direct_x_1_1_d_d_s___p_i_x_e_l_f_o_r_m_a_t.html">DirectX::DDS_PIXELFORMAT</a></div><div class="ttdef"><b>Definition</b> DDS.h:31</div></div>
+<div class="ttc" id="a_d_d_s_8h_html_a2c73ce18aa59e9c09bad644d3cd38f7e"><div class="ttname"><a href="_d_d_s_8h.html#a2c73ce18aa59e9c09bad644d3cd38f7e">DDS_FOURCC</a></div><div class="ttdeci">#define DDS_FOURCC</div><div class="ttdef"><b>Definition</b> <a href="_d_d_s_8h_source.html#l00042">DDS.h:42</a></div></div>
+<div class="ttc" id="a_d_d_s_8h_html_a706a9d1784b228428ecc412848c32d83"><div class="ttname"><a href="_d_d_s_8h.html#a706a9d1784b228428ecc412848c32d83">MAKEFOURCC</a></div><div class="ttdeci">#define MAKEFOURCC(ch0, ch1, ch2, ch3)</div><div class="ttdef"><b>Definition</b> <a href="_d_d_s_8h_source.html#l00056">DDS.h:56</a></div></div>
+<div class="ttc" id="astruct_direct_x_1_1_d_d_s___p_i_x_e_l_f_o_r_m_a_t_html"><div class="ttname"><a href="struct_direct_x_1_1_d_d_s___p_i_x_e_l_f_o_r_m_a_t.html">DirectX::DDS_PIXELFORMAT</a></div><div class="ttdef"><b>Definition</b> <a href="_d_d_s_8h_source.html#l00030">DDS.h:31</a></div></div>
 </div><!-- fragment -->
+<p class="definition">Definition at line <a class="el" href="_d_d_s_8h_source.html#l00303">303</a> of file <a class="el" href="_d_d_s_8h_source.html">DDS.h</a>.</p>
+
 </div>
 </div>
 <a id="af9455cf33a6d353d5e52306859ae8bcc" name="af9455cf33a6d353d5e52306859ae8bcc"></a>
@@ -337,13 +355,26 @@ Variables</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
+<p class="definition">Definition at line <a class="el" href="_d_d_s_8h_source.html#l00329">329</a> of file <a class="el" href="_d_d_s_8h_source.html">DDS.h</a>.</p>
+
 </div>
 </div>
 </div><!-- contents -->
-<!-- start footer part -->
-<hr class="footer"/><address class="footer"><small>
-Generated by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.18.0
-</small></address>
 </div><!-- doc-content -->
+<div id="page-nav" class="page-nav-panel">
+<div id="page-nav-resize-handle"></div>
+<div id="page-nav-tree">
+<div id="page-nav-contents">
+</div><!-- page-nav-contents -->
+</div><!-- page-nav-tree -->
+</div><!-- page-nav -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="namespace_xbox.html">Xbox</a></li>
+    <li class="footer">Generated by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.18.0 </li>
+  </ul>
+</div>
 </body>
 </html>

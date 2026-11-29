@@ -7,8 +7,12 @@
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
 <title>GraficasComputacionales3D: Step 6: Simple Rendering</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="dynsections.js"></script>
 <script type="text/javascript" src="codefolding.js"></script>
 <script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
 <script type="text/javascript" src="cookie.js"></script>
 <link href="search/search.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="search/searchdata.js"></script>
@@ -40,7 +44,7 @@ document.addEventListener('DOMContentLoaded', codefold.init);
 <script type="application/json" id="doxygen-config">
 {
   "relPath": "",
-  "generateTreeView": false,
+  "generateTreeView": true,
   "searchEngine": true,
   "serverBasedSearch": false,
   "disableIndex": false,
@@ -71,6 +75,21 @@ document.addEventListener('DOMContentLoaded', codefold.init);
     </li>
   </ul>
 </div><!-- main-nav -->
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded',() => { initNavTree('md__graficas_computacionales3_d_2_third_parties_2_direct_x_t_k_2skills_2directxtk-tutorial_2reference_2step6.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
 <!-- window showing the filter options -->
 <div id="MSearchSelectWindow">
 </div>
@@ -89,8 +108,6 @@ document.addEventListener('DOMContentLoaded', codefold.init);
 </div>
 </div>
 
-</div><!-- top -->
-<div id="doc-content">
 <div><div class="header">
   <div class="headertitle"><div class="title">Step 6: Simple Rendering </div></div>
 </div><!--header-->
@@ -112,18 +129,18 @@ Background</h1>
 <tr class="markdownTableHead">
 <th class="markdownTableHeadNone">Requirement  </th><th class="markdownTableHeadNone">DirectXTK Class  </th></tr>
 <tr class="markdownTableRowOdd">
-<td class="markdownTableBodyNone"><a class="el" href="struct_vertex.html" title="Representaci�n en memoria de la estructura b�sica de un v�rtice.">Vertex</a> buffer + topology  </td><td class="markdownTableBodyNone"><span class="tt">PrimitiveBatch&lt;T&gt;</span>  </td></tr>
+<td class="markdownTableBodyNone"><a class="el" href="struct_vertex.html" title="Representación en memoria de la estructura básica de un vértice.">Vertex</a> buffer + topology  </td><td class="markdownTableBodyNone"><span class="tt">PrimitiveBatch&lt;T&gt;</span>  </td></tr>
 <tr class="markdownTableRowEven">
 <td class="markdownTableBodyNone">Input layout + shaders  </td><td class="markdownTableBodyNone"><span class="tt">BasicEffect</span> + <span class="tt">CreateInputLayoutFromEffect</span>  </td></tr>
 <tr class="markdownTableRowOdd">
 <td class="markdownTableBodyNone">State objects  </td><td class="markdownTableBodyNone"><span class="tt">CommonStates</span>  </td></tr>
 <tr class="markdownTableRowEven">
-<td class="markdownTableBodyNone"><a class="el" href="struct_vertex.html" title="Representaci�n en memoria de la estructura b�sica de un v�rtice.">Vertex</a> format  </td><td class="markdownTableBodyNone"><span class="tt">VertexPositionColor</span>  </td></tr>
+<td class="markdownTableBodyNone"><a class="el" href="struct_vertex.html" title="Representación en memoria de la estructura básica de un vértice.">Vertex</a> format  </td><td class="markdownTableBodyNone"><span class="tt">VertexPositionColor</span>  </td></tr>
 </table>
 <h1 class="doxsection"><a class="anchor" id="autotoc_md199"></a>
 Code Changes</h1>
 <h2 class="doxsection"><a class="anchor" id="autotoc_md200"></a>
-Game.cpp — Render (comment out sprite drawing keeping the text)</h2>
+Game.cpp â€” Render (comment out sprite drawing keeping the text)</h2>
 <p>First, comment out or remove the sprite drawing code from Steps 4 in the <span class="tt">Render</span> method, since the triangle will cover the sprite:</p>
 <div class="fragment"><div class="line"><span class="comment">// m_spriteBatch-&gt;Draw(m_texture.Get(), m_screenPos, nullptr,</span></div>
 <div class="line"><span class="comment">//     DirectX::Colors::White, 0.f, m_origin);</span></div>
@@ -144,11 +161,11 @@ Game.h</h2>
 <div class="line">std::unique_ptr&lt;DirectX::BasicEffect&gt; m_effect;</div>
 <div class="line">std::unique_ptr&lt;DirectX::PrimitiveBatch&lt;VertexType&gt;&gt; m_batch;</div>
 <div class="line">Microsoft::WRL::ComPtr&lt;ID3D11InputLayout&gt; m_inputLayout;</div>
-<div class="ttc" id="astruct_direct_x_1_1_d_x11_1_1_vertex_position_color_html"><div class="ttname"><a href="struct_direct_x_1_1_d_x11_1_1_vertex_position_color.html">DirectX::VertexPositionColor</a></div><div class="ttdef"><b>Definition</b> VertexTypes.h:79</div></div>
+<div class="ttc" id="astruct_direct_x_1_1_d_x11_1_1_vertex_position_color_html"><div class="ttname"><a href="struct_direct_x_1_1_d_x11_1_1_vertex_position_color.html">DirectX::VertexPositionColor</a></div><div class="ttdef"><b>Definition</b> <a href="_vertex_types_8h_source.html#l00078">VertexTypes.h:79</a></div></div>
 </div><!-- fragment --><p>Add this as well if not already present:</p>
 <div class="fragment"><div class="line">std::unique_ptr&lt;DirectX::CommonStates&gt; m_states;</div>
 </div><!-- fragment --><h2 class="doxsection"><a class="anchor" id="autotoc_md203"></a>
-Game.cpp — CreateDeviceDependentResources</h2>
+Game.cpp â€” CreateDeviceDependentResources</h2>
 <p>In <span class="tt">CreateDeviceDependentResources</span>, create the effect, input layout, and primitive batch:</p>
 <p>These both should be in the function already, but if it is missing add it:</p>
 <div class="fragment"><div class="line"><span class="keyword">auto</span> device = m_deviceResources-&gt;GetD3DDevice();</div>
@@ -170,17 +187,17 @@ Game.cpp — CreateDeviceDependentResources</h2>
 <p><b>Important:</b> Call <span class="tt">SetVertexColorEnabled(true)</span> <em>before</em> creating the input layout. This ensures <span class="tt">BasicEffect</span> selects the correct shader permutation that includes the <span class="tt">COLOR</span> vertex element. </p>
 </blockquote>
 <h2 class="doxsection"><a class="anchor" id="autotoc_md204"></a>
-Game.cpp — CreateWindowSizeDependentResources</h2>
+Game.cpp â€” CreateWindowSizeDependentResources</h2>
 <p>In <span class="tt">CreateWindowSizeDependentResources</span>, set up a projection matrix so we can use pixel coordinates (matching the SpriteBatch coordinate system):</p>
 <div class="fragment"><div class="line"><span class="keyword">auto</span> size = m_deviceResources-&gt;GetOutputSize();</div>
 <div class="line"> </div>
 <div class="line"><a class="code hl_struct" href="struct_direct_x_1_1_simple_math_1_1_matrix.html">DirectX::SimpleMath::Matrix</a> proj = <a class="code hl_function" href="struct_direct_x_1_1_simple_math_1_1_matrix.html#abd2bba50da67f6fb258bdc1387d4ee75">DirectX::SimpleMath::Matrix::CreateOrthographicOffCenter</a>(</div>
 <div class="line">    0.f, <span class="keywordtype">float</span>(size.right), <span class="keywordtype">float</span>(size.bottom), 0.f, 0.f, 1.f);</div>
 <div class="line">m_effect-&gt;SetProjection(proj);</div>
-<div class="ttc" id="astruct_direct_x_1_1_simple_math_1_1_matrix_html"><div class="ttname"><a href="struct_direct_x_1_1_simple_math_1_1_matrix.html">DirectX::SimpleMath::Matrix</a></div><div class="ttdef"><b>Definition</b> SimpleMath.h:490</div></div>
-<div class="ttc" id="astruct_direct_x_1_1_simple_math_1_1_matrix_html_abd2bba50da67f6fb258bdc1387d4ee75"><div class="ttname"><a href="struct_direct_x_1_1_simple_math_1_1_matrix.html#abd2bba50da67f6fb258bdc1387d4ee75">DirectX::SimpleMath::Matrix::CreateOrthographicOffCenter</a></div><div class="ttdeci">static Matrix CreateOrthographicOffCenter(float left, float right, float bottom, float top, float zNearPlane, float zFarPlane) noexcept</div><div class="ttdef"><b>Definition</b> SimpleMath.h:2226</div></div>
+<div class="ttc" id="astruct_direct_x_1_1_simple_math_1_1_matrix_html"><div class="ttname"><a href="struct_direct_x_1_1_simple_math_1_1_matrix.html">DirectX::SimpleMath::Matrix</a></div><div class="ttdef"><b>Definition</b> <a href="_simple_math_8h_source.html#l00489">SimpleMath.h:490</a></div></div>
+<div class="ttc" id="astruct_direct_x_1_1_simple_math_1_1_matrix_html_abd2bba50da67f6fb258bdc1387d4ee75"><div class="ttname"><a href="struct_direct_x_1_1_simple_math_1_1_matrix.html#abd2bba50da67f6fb258bdc1387d4ee75">DirectX::SimpleMath::Matrix::CreateOrthographicOffCenter</a></div><div class="ttdeci">static Matrix CreateOrthographicOffCenter(float left, float right, float bottom, float top, float zNearPlane, float zFarPlane) noexcept</div><div class="ttdef"><b>Definition</b> <a href="_simple_math_8h_source.html#l02226">SimpleMath.h:2226</a></div></div>
 </div><!-- fragment --><h2 class="doxsection"><a class="anchor" id="autotoc_md205"></a>
-Game.cpp — Render</h2>
+Game.cpp â€” Render</h2>
 <p>In the <span class="tt">Render</span> method, after clearing the render target and before <span class="tt">Present</span>, draw the triangle:</p>
 <div class="fragment"><div class="line">context-&gt;OMSetBlendState(m_states-&gt;Opaque(), <span class="keyword">nullptr</span>, 0xFFFFFFFF);</div>
 <div class="line">context-&gt;OMSetDepthStencilState(m_states-&gt;DepthNone(), 0);</div>
@@ -199,9 +216,9 @@ Game.cpp — Render</h2>
 <div class="line">m_batch-&gt;DrawTriangle(v1, v2, v3);</div>
 <div class="line"> </div>
 <div class="line">m_batch-&gt;End();</div>
-<div class="ttc" id="astruct_direct_x_1_1_simple_math_1_1_vector3_html"><div class="ttname"><a href="struct_direct_x_1_1_simple_math_1_1_vector3.html">DirectX::SimpleMath::Vector3</a></div><div class="ttdef"><b>Definition</b> SimpleMath.h:254</div></div>
+<div class="ttc" id="astruct_direct_x_1_1_simple_math_1_1_vector3_html"><div class="ttname"><a href="struct_direct_x_1_1_simple_math_1_1_vector3.html">DirectX::SimpleMath::Vector3</a></div><div class="ttdef"><b>Definition</b> <a href="_simple_math_8h_source.html#l00253">SimpleMath.h:254</a></div></div>
 </div><!-- fragment --><h2 class="doxsection"><a class="anchor" id="autotoc_md206"></a>
-Game.cpp — OnDeviceLost</h2>
+Game.cpp â€” OnDeviceLost</h2>
 <p>In <span class="tt">OnDeviceLost</span>, release the resources:</p>
 <p>If <span class="tt">m_states</span> is not already in the function, reset it:</p>
 <div class="fragment"><div class="line">m_states.reset();</div>
@@ -211,7 +228,7 @@ Game.cpp — OnDeviceLost</h2>
 <div class="line">m_inputLayout.Reset();</div>
 </div><!-- fragment --><h1 class="doxsection"><a class="anchor" id="autotoc_md207"></a>
 Build and Verify</h1>
-<p>Build the project using the commands from <a class="el" href="md__graficas_computacionales3_d_2_third_parties_2_direct_x_t_k_2skills_2directxtk-tutorial_2reference_2step2.html" title="Step 2: Building the Project">Step 2</a>. When you run the application, you should see a triangle with smoothly interpolated red, green, and blue colors — the classic "rainbow triangle" — rendered on the cornflower blue background.</p>
+<p>Build the project using the commands from <a class="el" href="md__graficas_computacionales3_d_2_third_parties_2_direct_x_t_k_2skills_2directxtk-tutorial_2reference_2step2.html" title="Step 2: Building the Project">Step 2</a>. When you run the application, you should see a triangle with smoothly interpolated red, green, and blue colors â€” the classic "rainbow triangle" â€” rendered on the cornflower blue background.</p>
 <p>The per-vertex colors are interpolated by the GPU rasterizer across the triangle surface, producing a smooth gradient between the three corner colors.</p>
 <h1 class="doxsection"><a class="anchor" id="autotoc_md208"></a>
 Coordinate Systems</h1>
@@ -240,19 +257,19 @@ Technical Notes</h1>
 BasicEffect</h2>
 <p><span class="tt">BasicEffect</span> is a versatile shader class that supports multiple rendering modes. Under the hood it manages:</p>
 <ul>
-<li><b>Multiple shader permutations</b> — Pre-compiled vertex and pixel shader blobs embedded in the library. The active permutation depends on which features are enabled (vertex color, texture, lighting, fog).</li>
-<li><b><span class="tt">ID3D11Buffer</span></b> (constant buffer) — Contains the world/view/projection matrices, material colors, and light parameters. Updated via <span class="tt">Map</span>/<span class="tt">Unmap</span> when <span class="tt">Apply()</span> is called.</li>
-<li><b>Shader selection</b> — <span class="tt">GetVertexShaderBytecode</span> returns the bytecode for the currently selected permutation, which is why you must configure the effect (e.g., <span class="tt">SetVertexColorEnabled</span>) before creating the input layout.</li>
+<li><b>Multiple shader permutations</b> â€” Pre-compiled vertex and pixel shader blobs embedded in the library. The active permutation depends on which features are enabled (vertex color, texture, lighting, fog).</li>
+<li><b><span class="tt">ID3D11Buffer</span></b> (constant buffer) â€” Contains the world/view/projection matrices, material colors, and light parameters. Updated via <span class="tt">Map</span>/<span class="tt">Unmap</span> when <span class="tt">Apply()</span> is called.</li>
+<li><b>Shader selection</b> â€” <span class="tt">GetVertexShaderBytecode</span> returns the bytecode for the currently selected permutation, which is why you must configure the effect (e.g., <span class="tt">SetVertexColorEnabled</span>) before creating the input layout.</li>
 </ul>
 <p>When <span class="tt">SetVertexColorEnabled(true)</span> is set, the vertex shader passes through the per-vertex <span class="tt">COLOR</span> attribute, and the pixel shader multiplies the interpolated vertex color with the material's diffuse color.</p>
 <h2 class="doxsection"><a class="anchor" id="autotoc_md212"></a>
 PrimitiveBatch</h2>
 <p><span class="tt">PrimitiveBatch&lt;T&gt;</span> is a lightweight immediate-mode geometry renderer, similar to the old D3D9 <span class="tt">DrawPrimitiveUP</span> API:</p>
 <ul>
-<li><b><span class="tt">ID3D11Buffer</span></b> (dynamic vertex buffer) — Created with <span class="tt">D3D11_USAGE_DYNAMIC</span> and <span class="tt">D3D11_CPU_ACCESS_WRITE</span>. Uses <span class="tt">Map</span>/<span class="tt">Unmap</span> with <span class="tt">D3D11_MAP_WRITE_DISCARD</span> or <span class="tt">D3D11_MAP_WRITE_NO_OVERWRITE</span> for efficient CPU-to-GPU streaming.</li>
-<li><b><span class="tt">ID3D11Buffer</span></b> (dynamic index buffer) — Used when drawing indexed primitives (e.g., <span class="tt">DrawQuad</span>, <span class="tt">DrawIndexed</span>).</li>
-<li><b>No shader management</b> — Unlike <span class="tt">SpriteBatch</span>, <span class="tt">PrimitiveBatch</span> does not set shaders, input layout, or state. You must set these yourself (typically via an <span class="tt">IEffect</span> and <span class="tt">CommonStates</span>).</li>
-<li><b>Topology</b> — Each draw call specifies the primitive topology. <span class="tt">DrawTriangle</span> uses <span class="tt">D3D11_PRIMITIVE_TOPOLOGY_TRIANGLELIST</span>, <span class="tt">DrawLine</span> uses <span class="tt">LINELIST</span>.</li>
+<li><b><span class="tt">ID3D11Buffer</span></b> (dynamic vertex buffer) â€” Created with <span class="tt">D3D11_USAGE_DYNAMIC</span> and <span class="tt">D3D11_CPU_ACCESS_WRITE</span>. Uses <span class="tt">Map</span>/<span class="tt">Unmap</span> with <span class="tt">D3D11_MAP_WRITE_DISCARD</span> or <span class="tt">D3D11_MAP_WRITE_NO_OVERWRITE</span> for efficient CPU-to-GPU streaming.</li>
+<li><b><span class="tt">ID3D11Buffer</span></b> (dynamic index buffer) â€” Used when drawing indexed primitives (e.g., <span class="tt">DrawQuad</span>, <span class="tt">DrawIndexed</span>).</li>
+<li><b>No shader management</b> â€” Unlike <span class="tt">SpriteBatch</span>, <span class="tt">PrimitiveBatch</span> does not set shaders, input layout, or state. You must set these yourself (typically via an <span class="tt">IEffect</span> and <span class="tt">CommonStates</span>).</li>
+<li><b>Topology</b> â€” Each draw call specifies the primitive topology. <span class="tt">DrawTriangle</span> uses <span class="tt">D3D11_PRIMITIVE_TOPOLOGY_TRIANGLELIST</span>, <span class="tt">DrawLine</span> uses <span class="tt">LINELIST</span>.</li>
 </ul>
 <h2 class="doxsection"><a class="anchor" id="autotoc_md213"></a>
 Input Layout</h2>
@@ -266,12 +283,12 @@ Input Layout</h2>
 The Rendering Pipeline</h2>
 <p>When you call the render code above, here's what happens at the D3D11 level:</p>
 <ol type="1">
-<li><span class="tt">OMSetBlendState</span> / <span class="tt">OMSetDepthStencilState</span> / <span class="tt">RSSetState</span> — Configure the fixed-function output-merger and rasterizer stages.</li>
-<li><span class="tt">m_effect-&gt;Apply(context)</span> — Binds the vertex shader, pixel shader, and updates the constant buffer with the current matrices/colors.</li>
-<li><span class="tt">IASetInputLayout</span> — Tells the input assembler how to read vertex data.</li>
-<li><span class="tt">m_batch-&gt;Begin()</span> — Prepares the dynamic vertex buffer for writing.</li>
-<li><span class="tt">DrawTriangle</span> — Maps the vertex buffer, copies 3 vertices, sets the primitive topology to <span class="tt">TRIANGLELIST</span>, and issues a <span class="tt">Draw(3, ...)</span> call.</li>
-<li><span class="tt">m_batch-&gt;End()</span> — Flushes any remaining batched geometry.</li>
+<li><span class="tt">OMSetBlendState</span> / <span class="tt">OMSetDepthStencilState</span> / <span class="tt">RSSetState</span> â€” Configure the fixed-function output-merger and rasterizer stages.</li>
+<li><span class="tt">m_effect-&gt;Apply(context)</span> â€” Binds the vertex shader, pixel shader, and updates the constant buffer with the current matrices/colors.</li>
+<li><span class="tt">IASetInputLayout</span> â€” Tells the input assembler how to read vertex data.</li>
+<li><span class="tt">m_batch-&gt;Begin()</span> â€” Prepares the dynamic vertex buffer for writing.</li>
+<li><span class="tt">DrawTriangle</span> â€” Maps the vertex buffer, copies 3 vertices, sets the primitive topology to <span class="tt">TRIANGLELIST</span>, and issues a <span class="tt">Draw(3, ...)</span> call.</li>
+<li><span class="tt">m_batch-&gt;End()</span> â€” Flushes any remaining batched geometry.</li>
 </ol>
 <h2 class="doxsection"><a class="anchor" id="autotoc_md215"></a>
 Shaders</h2>
@@ -288,10 +305,20 @@ Shaders</h2>
 </ul>
 </div></div><!-- contents -->
 </div><!-- PageDoc -->
-<!-- start footer part -->
-<hr class="footer"/><address class="footer"><small>
-Generated by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.18.0
-</small></address>
 </div><!-- doc-content -->
+<div id="page-nav" class="page-nav-panel">
+<div id="page-nav-resize-handle"></div>
+<div id="page-nav-tree">
+<div id="page-nav-contents">
+</div><!-- page-nav-contents -->
+</div><!-- page-nav-tree -->
+</div><!-- page-nav -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="footer">Generated by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.18.0 </li>
+  </ul>
+</div>
 </body>
 </html>

@@ -7,8 +7,12 @@
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
 <title>GraficasComputacionales3D: SwapChain Class Reference</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="dynsections.js"></script>
 <script type="text/javascript" src="codefolding.js"></script>
 <script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
 <script type="text/javascript" src="cookie.js"></script>
 <link href="search/search.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="search/searchdata.js"></script>
@@ -40,7 +44,7 @@ document.addEventListener('DOMContentLoaded', codefold.init);
 <script type="application/json" id="doxygen-config">
 {
   "relPath": "",
-  "generateTreeView": false,
+  "generateTreeView": true,
   "searchEngine": true,
   "serverBasedSearch": false,
   "disableIndex": false,
@@ -71,6 +75,21 @@ document.addEventListener('DOMContentLoaded', codefold.init);
     </li>
   </ul>
 </div><!-- main-nav -->
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded',() => { initNavTree('class_swap_chain.html','','class_swap_chain-members'); });
+</script>
+<div id="container">
+<div id="doc-content">
 <!-- window showing the filter options -->
 <div id="MSearchSelectWindow">
 </div>
@@ -89,12 +108,7 @@ document.addEventListener('DOMContentLoaded', codefold.init);
 </div>
 </div>
 
-</div><!-- top -->
-<div id="doc-content">
 <div class="header">
-  <div class="summary">
-<a href="#pub-methods">Public Member Functions</a> &#124;
-<a href="class_swap_chain-members.html">List of all members</a>  </div>
   <div class="headertitle"><div class="title">SwapChain Class Reference</div></div>
 </div><!--header-->
 <div class="contents">
@@ -113,13 +127,13 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:acf76c2a5728d45080c5362d39da2c1b8" id="r_acf76c2a5728d45080c5362d39da2c1b8"><td class="memItemLeft">IDXGISwapChain *&#160;</td><td class="memItemRight"><a class="el" href="#acf76c2a5728d45080c5362d39da2c1b8">getSwapChain</a> () const noexcept</td></tr>
 <tr class="memdesc:acf76c2a5728d45080c5362d39da2c1b8"><td class="mdescLeft">&#160;</td><td class="mdescRight">Obtiene el puntero directo al recurso IDXGISwapChain nativo.  <br /></td></tr>
 <tr class="memitem:a49721c98bdacaaf1764fbe3e0d4e2dc2" id="r_a49721c98bdacaaf1764fbe3e0d4e2dc2"><td class="memItemLeft">IDXGISwapChain **&#160;</td><td class="memItemRight"><a class="el" href="#a49721c98bdacaaf1764fbe3e0d4e2dc2">getSwapChainAdress</a> () noexcept</td></tr>
-<tr class="memdesc:a49721c98bdacaaf1764fbe3e0d4e2dc2"><td class="mdescLeft">&#160;</td><td class="mdescRight">Obtiene la direcciÛn de memoria del puntero del <a class="el" href="class_swap_chain.html" title="Clase que encapsula la funcionalidad del SwapChain (Cadena de intercambio) de DXGI.">SwapChain</a>.  <br /></td></tr>
+<tr class="memdesc:a49721c98bdacaaf1764fbe3e0d4e2dc2"><td class="mdescLeft">&#160;</td><td class="mdescRight">Obtiene la direcci√≥n de memoria del puntero del <a class="el" href="class_swap_chain.html" title="Clase que encapsula la funcionalidad del SwapChain (Cadena de intercambio) de DXGI.">SwapChain</a>.  <br /></td></tr>
 <tr class="memitem:a3c797ac12969579443e45e8e660d9968" id="r_a3c797ac12969579443e45e8e660d9968"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a3c797ac12969579443e45e8e660d9968">SwapChain</a> (const <a class="el" href="class_swap_chain.html">SwapChain</a> &amp;)=delete</td></tr>
 <tr class="memitem:a75dfc70ef2d28722feea1e96a85e47d3" id="r_a75dfc70ef2d28722feea1e96a85e47d3"><td class="memItemLeft"><a class="el" href="class_swap_chain.html">SwapChain</a> &amp;&#160;</td><td class="memItemRight"><a class="el" href="#a75dfc70ef2d28722feea1e96a85e47d3">operator=</a> (const <a class="el" href="class_swap_chain.html">SwapChain</a> &amp;)=delete</td></tr>
 <tr class="memitem:a541010bb7fee8ff6b8ba3ebbb8cf9f5c" id="r_a541010bb7fee8ff6b8ba3ebbb8cf9f5c"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a541010bb7fee8ff6b8ba3ebbb8cf9f5c">SwapChain</a> (<a class="el" href="class_swap_chain.html">SwapChain</a> &amp;&amp;)=delete</td></tr>
 <tr class="memitem:ab3321672a55d1fd25fe2d5b26dc26e1e" id="r_ab3321672a55d1fd25fe2d5b26dc26e1e"><td class="memItemLeft"><a class="el" href="class_swap_chain.html">SwapChain</a> &amp;&#160;</td><td class="memItemRight"><a class="el" href="#ab3321672a55d1fd25fe2d5b26dc26e1e">operator=</a> (<a class="el" href="class_swap_chain.html">SwapChain</a> &amp;&amp;)=delete</td></tr>
 <tr class="memitem:a5c6aa26a95d96e3998af61416d80c926" id="r_a5c6aa26a95d96e3998af61416d80c926"><td class="memItemLeft">HRESULT&#160;</td><td class="memItemRight"><a class="el" href="#a5c6aa26a95d96e3998af61416d80c926">init</a> (<a class="el" href="class_device.html">Device</a> device, HWND windowHandle, unsigned int width, unsigned int height)</td></tr>
-<tr class="memdesc:a5c6aa26a95d96e3998af61416d80c926"><td class="mdescLeft">&#160;</td><td class="mdescRight">Inicializa el <a class="el" href="class_swap_chain.html" title="Clase que encapsula la funcionalidad del SwapChain (Cadena de intercambio) de DXGI.">SwapChain</a> configurando sus descriptores y vincul·ndolo a la ventana.  <br /></td></tr>
+<tr class="memdesc:a5c6aa26a95d96e3998af61416d80c926"><td class="mdescLeft">&#160;</td><td class="mdescRight">Inicializa el <a class="el" href="class_swap_chain.html" title="Clase que encapsula la funcionalidad del SwapChain (Cadena de intercambio) de DXGI.">SwapChain</a> configurando sus descriptores y vincul√°ndolo a la ventana.  <br /></td></tr>
 <tr class="memitem:a492d4bf86eae9e273068dee33056eed1" id="r_a492d4bf86eae9e273068dee33056eed1"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a492d4bf86eae9e273068dee33056eed1">destroy</a> ()</td></tr>
 <tr class="memdesc:a492d4bf86eae9e273068dee33056eed1"><td class="mdescLeft">&#160;</td><td class="mdescRight">Libera de manera segura la memoria del recurso COM del <a class="el" href="class_swap_chain.html" title="Clase que encapsula la funcionalidad del SwapChain (Cadena de intercambio) de DXGI.">SwapChain</a>.  <br /></td></tr>
 <tr class="memitem:ae652f00c5f60c83bb3c1f15391105319" id="r_ae652f00c5f60c83bb3c1f15391105319"><td class="memItemLeft">HRESULT&#160;</td><td class="memItemRight"><a class="el" href="#ae652f00c5f60c83bb3c1f15391105319">GetBuffer</a> (unsigned int Buffer, REFIID riid, void **ppSurface)</td></tr>
@@ -127,11 +141,13 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:a3df5e9a86f2b0d1f9e126c0211eb400d" id="r_a3df5e9a86f2b0d1f9e126c0211eb400d"><td class="memItemLeft">HRESULT&#160;</td><td class="memItemRight"><a class="el" href="#a3df5e9a86f2b0d1f9e126c0211eb400d">Present</a> (unsigned int SyncInterval, unsigned int Flags)</td></tr>
 <tr class="memdesc:a3df5e9a86f2b0d1f9e126c0211eb400d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Presenta la imagen renderizada en la pantalla intercambiando los buffers.  <br /></td></tr>
 <tr class="memitem:ae719b57591fbf69f3e9447e2d7346243" id="r_ae719b57591fbf69f3e9447e2d7346243"><td class="memItemLeft">HRESULT&#160;</td><td class="memItemRight"><a class="el" href="#ae719b57591fbf69f3e9447e2d7346243">ResizeBuffers</a> (unsigned int width, unsigned int height)</td></tr>
-<tr class="memdesc:ae719b57591fbf69f3e9447e2d7346243"><td class="mdescLeft">&#160;</td><td class="mdescRight">Redimensiona los buffers del <a class="el" href="class_swap_chain.html" title="Clase que encapsula la funcionalidad del SwapChain (Cadena de intercambio) de DXGI.">SwapChain</a>, ˙til cuando la ventana cambia de tamaÒo.  <br /></td></tr>
+<tr class="memdesc:ae719b57591fbf69f3e9447e2d7346243"><td class="mdescLeft">&#160;</td><td class="mdescRight">Redimensiona los buffers del <a class="el" href="class_swap_chain.html" title="Clase que encapsula la funcionalidad del SwapChain (Cadena de intercambio) de DXGI.">SwapChain</a>, √∫til cuando la ventana cambia de tama√±o.  <br /></td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>Clase que encapsula la funcionalidad del <a class="el" href="class_swap_chain.html" title="Clase que encapsula la funcionalidad del SwapChain (Cadena de intercambio) de DXGI.">SwapChain</a> (Cadena de intercambio) de DXGI. </p>
 <p>El <a class="el" href="class_swap_chain.html" title="Clase que encapsula la funcionalidad del SwapChain (Cadena de intercambio) de DXGI.">SwapChain</a> gestiona el intercambio de buffers (back buffer y front buffer) para presentar la imagen renderizada en la ventana del sistema operativo sin desgarro de pantalla (tearing). </p>
+
+<p class="definition">Definition at line <a class="el" href="_swap_chain_8h_source.html#l00014">14</a> of file <a class="el" href="_swap_chain_8h_source.html">SwapChain.h</a>.</p>
 </div><a name="doc-constructors" id="doc-constructors"></a><h2 id="header-doc-constructors" class="groupheader">Constructor &amp; Destructor Documentation</h2>
 <a id="ab3ae764944fda20c21c20f2a9f8b0a2d" name="ab3ae764944fda20c21c20f2a9f8b0a2d"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#ab3ae764944fda20c21c20f2a9f8b0a2d">&#9670;&#160;</a></span>SwapChain() <span class="overload">[1/3]</span></h2>
@@ -177,6 +193,8 @@ Public Member Functions</h2></td></tr>
 
 <p>Destructor de la clase. Llama internamente a <a class="el" href="#a492d4bf86eae9e273068dee33056eed1" title="Libera de manera segura la memoria del recurso COM del SwapChain.">destroy()</a> para liberar recursos. </p>
 <p>Destructor de la clase <a class="el" href="class_swap_chain.html" title="Clase que encapsula la funcionalidad del SwapChain (Cadena de intercambio) de DXGI.">SwapChain</a>. Llama a <a class="el" href="#a492d4bf86eae9e273068dee33056eed1" title="Libera de manera segura la memoria del recurso COM del SwapChain.">destroy()</a> para garantizar que no haya fugas de memoria (memory leaks). </p>
+
+<p class="definition">Definition at line <a class="el" href="_swap_chain_8cpp_source.html#l00091">91</a> of file <a class="el" href="_swap_chain_8cpp_source.html">SwapChain.cpp</a>.</p>
 
 </div>
 </div>
@@ -250,6 +268,8 @@ Public Member Functions</h2></td></tr>
 <p>Libera los recursos de memoria asignados a la cadena de intercambio.</p>
 <p>Utiliza la macro SafeRelease (o SAFE_RELEASE) para disminuir el conteo de referencias del puntero COM y asignarlo a nulo. </p>
 
+<p class="definition">Definition at line <a class="el" href="_swap_chain_8cpp_source.html#l00016">16</a> of file <a class="el" href="_swap_chain_8cpp_source.html">SwapChain.cpp</a>.</p>
+
 </div>
 </div>
 <a id="ae652f00c5f60c83bb3c1f15391105319" name="ae652f00c5f60c83bb3c1f15391105319"></a>
@@ -278,26 +298,28 @@ Public Member Functions</h2></td></tr>
 
 <p>Accede a uno de los buffers del <a class="el" href="class_swap_chain.html" title="Clase que encapsula la funcionalidad del SwapChain (Cadena de intercambio) de DXGI.">SwapChain</a> (generalmente el Back <a class="el" href="class_buffer.html" title="Clase que representa y administra un Buffer de Direct3D 11.">Buffer</a>). </p>
 <p>Obtiene el puntero a uno de los buffers administrados por el <a class="el" href="class_swap_chain.html" title="Clase que encapsula la funcionalidad del SwapChain (Cadena de intercambio) de DXGI.">SwapChain</a>.</p>
-<p>Act˙a como wrapper de la funciÛn IDXGISwapChain::GetBuffer.</p>
+<p>Act√∫a como wrapper de la funci√≥n IDXGISwapChain::GetBuffer.</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">Buffer</td><td>Õndice del buffer al que se desea acceder (0 para el back buffer actual). </td></tr>
+    <tr><td class="paramname">Buffer</td><td>√çndice del buffer al que se desea acceder (0 para el back buffer actual). </td></tr>
     <tr><td class="paramname">riid</td><td>Identificador de la interfaz (REFIID) solicitada (ej. __uuidof(ID3D11Texture2D)). </td></tr>
-    <tr><td class="paramname">ppSurface</td><td>Puntero doble donde se guardar· la superficie obtenida. </td></tr>
+    <tr><td class="paramname">ppSurface</td><td>Puntero doble donde se guardar√° la superficie obtenida. </td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section return"><dt>Returns</dt><dd>HRESULT S_OK en caso de Èxito.</dd></dl>
-<p>Normalmente se utiliza para obtener el Back <a class="el" href="class_buffer.html" title="Clase que representa y administra un Buffer de Direct3D 11.">Buffer</a> (<a class="el" href="class_buffer.html" title="Clase que representa y administra un Buffer de Direct3D 11.">Buffer</a> 0) y crear a partir de Èl el RenderTargetView principal.</p>
+<dl class="section return"><dt>Returns</dt><dd>HRESULT S_OK en caso de √©xito.</dd></dl>
+<p>Normalmente se utiliza para obtener el Back <a class="el" href="class_buffer.html" title="Clase que representa y administra un Buffer de Direct3D 11.">Buffer</a> (<a class="el" href="class_buffer.html" title="Clase que representa y administra un Buffer de Direct3D 11.">Buffer</a> 0) y crear a partir de √©l el <a class="el" href="class_render_target_view.html" title="Encapsula un recurso ID3D11RenderTargetView para enlazar y limpiar b√∫feres de color en la GPU.">RenderTargetView</a> principal.</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">Buffer</td><td>Õndice del buffer que se quiere obtener. </td></tr>
+    <tr><td class="paramname">Buffer</td><td>√çndice del buffer que se quiere obtener. </td></tr>
     <tr><td class="paramname">riid</td><td>Identificador de interfaz COM (REFIID) que se espera recuperar. </td></tr>
-    <tr><td class="paramname">ppSurface</td><td>Puntero doble donde se guardar· la direcciÛn de memoria del buffer. </td></tr>
+    <tr><td class="paramname">ppSurface</td><td>Puntero doble donde se guardar√° la direcci√≥n de memoria del buffer. </td></tr>
   </table>
   </dd>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>HRESULT S_OK si se obtiene el buffer exitosamente. </dd></dl>
+
+<p class="definition">Definition at line <a class="el" href="_swap_chain_8cpp_source.html#l00107">107</a> of file <a class="el" href="_swap_chain_8cpp_source.html">SwapChain.cpp</a>.</p>
 
 </div>
 </div>
@@ -327,6 +349,8 @@ Public Member Functions</h2></td></tr>
 <p>Obtiene el puntero directo al recurso IDXGISwapChain nativo. </p>
 <dl class="section return"><dt>Returns</dt><dd>IDXGISwapChain* Puntero a la cadena de intercambio. </dd></dl>
 
+<p class="definition">Definition at line <a class="el" href="_swap_chain_8h_source.html#l00032">32</a> of file <a class="el" href="_swap_chain_8h_source.html">SwapChain.h</a>.</p>
+
 </div>
 </div>
 <a id="a49721c98bdacaaf1764fbe3e0d4e2dc2" name="a49721c98bdacaaf1764fbe3e0d4e2dc2"></a>
@@ -352,8 +376,10 @@ Public Member Functions</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>Obtiene la direcciÛn de memoria del puntero del <a class="el" href="class_swap_chain.html" title="Clase que encapsula la funcionalidad del SwapChain (Cadena de intercambio) de DXGI.">SwapChain</a>. </p>
-<p>⁄til cuando las funciones de creaciÛn de la API de <a class="el" href="namespace_direct_x.html">DirectX</a> requieren un puntero doble. </p><dl class="section return"><dt>Returns</dt><dd>IDXGISwapChain** DirecciÛn de memoria del puntero m_SwapChain. </dd></dl>
+<p>Obtiene la direcci√≥n de memoria del puntero del <a class="el" href="class_swap_chain.html" title="Clase que encapsula la funcionalidad del SwapChain (Cadena de intercambio) de DXGI.">SwapChain</a>. </p>
+<p>√ötil cuando las funciones de creaci√≥n de la API de <a class="el" href="namespace_direct_x.html">DirectX</a> requieren un puntero doble. </p><dl class="section return"><dt>Returns</dt><dd>IDXGISwapChain** Direcci√≥n de memoria del puntero m_SwapChain. </dd></dl>
+
+<p class="definition">Definition at line <a class="el" href="_swap_chain_8h_source.html#l00043">43</a> of file <a class="el" href="_swap_chain_8h_source.html">SwapChain.h</a>.</p>
 
 </div>
 </div>
@@ -386,29 +412,31 @@ Public Member Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p>Inicializa el <a class="el" href="class_swap_chain.html" title="Clase que encapsula la funcionalidad del SwapChain (Cadena de intercambio) de DXGI.">SwapChain</a> configurando sus descriptores y vincul·ndolo a la ventana. </p>
+<p>Inicializa el <a class="el" href="class_swap_chain.html" title="Clase que encapsula la funcionalidad del SwapChain (Cadena de intercambio) de DXGI.">SwapChain</a> configurando sus descriptores y vincul√°ndolo a la ventana. </p>
 <p>Configura e inicializa el <a class="el" href="class_swap_chain.html" title="Clase que encapsula la funcionalidad del SwapChain (Cadena de intercambio) de DXGI.">SwapChain</a> (Cadena de intercambio).</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">device</td><td>Objeto <a class="el" href="class_device.html" title="Clase que encapsula el dispositivo de Direct3D 11 (ID3D11Device).">Device</a> utilizado para la creaciÛn (Nota: usualmente se pasa por referencia). </td></tr>
-    <tr><td class="paramname">windowHandle</td><td>Manejador (HWND) de la ventana de Windows donde se dibujar·. </td></tr>
+    <tr><td class="paramname">device</td><td>Objeto <a class="el" href="class_device.html" title="Clase que encapsula el dispositivo de Direct3D 11 (ID3D11Device).">Device</a> utilizado para la creaci√≥n (Nota: usualmente se pasa por referencia). </td></tr>
+    <tr><td class="paramname">windowHandle</td><td>Manejador (HWND) de la ventana de Windows donde se dibujar√°. </td></tr>
     <tr><td class="paramname">width</td><td>Ancho inicial del back buffer. </td></tr>
     <tr><td class="paramname">height</td><td>Alto inicial del back buffer. </td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section return"><dt>Returns</dt><dd>HRESULT S_OK si la creaciÛn del <a class="el" href="class_swap_chain.html" title="Clase que encapsula la funcionalidad del SwapChain (Cadena de intercambio) de DXGI.">SwapChain</a> fue exitosa, o un cÛdigo de error.</dd></dl>
-<p>Define las caracterÌsticas del back buffer (tamaÒo, formato, tasa de refresco, MSAA), extrae las interfaces DXGI (<a class="el" href="class_device.html" title="Clase que encapsula el dispositivo de Direct3D 11 (ID3D11Device).">Device</a>, Adapter y Factory) a partir del dispositivo de Direct3D, y finalmente crea la cadena de intercambio vincul·ndola a la ventana proporcionada.</p>
+<dl class="section return"><dt>Returns</dt><dd>HRESULT S_OK si la creaci√≥n del <a class="el" href="class_swap_chain.html" title="Clase que encapsula la funcionalidad del SwapChain (Cadena de intercambio) de DXGI.">SwapChain</a> fue exitosa, o un c√≥digo de error.</dd></dl>
+<p>Define las caracter√≠sticas del back buffer (tama√±o, formato, tasa de refresco, MSAA), extrae las interfaces DXGI (<a class="el" href="class_device.html" title="Clase que encapsula el dispositivo de Direct3D 11 (ID3D11Device).">Device</a>, Adapter y Factory) a partir del dispositivo de Direct3D, y finalmente crea la cadena de intercambio vincul√°ndola a la ventana proporcionada.</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramname">device</td><td>Objeto <a class="el" href="class_device.html" title="Clase que encapsula el dispositivo de Direct3D 11 (ID3D11Device).">Device</a> que contiene el ID3D11Device inicializado. </td></tr>
-    <tr><td class="paramname">windowHandle</td><td>Handle (HWND) de la ventana de salida donde se presentar· el render. </td></tr>
-    <tr><td class="paramname">width</td><td>Ancho en pÌxeles del back buffer. </td></tr>
-    <tr><td class="paramname">height</td><td>Alto en pÌxeles del back buffer. </td></tr>
+    <tr><td class="paramname">windowHandle</td><td>Handle (HWND) de la ventana de salida donde se presentar√° el render. </td></tr>
+    <tr><td class="paramname">width</td><td>Ancho en p√≠xeles del back buffer. </td></tr>
+    <tr><td class="paramname">height</td><td>Alto en p√≠xeles del back buffer. </td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section return"><dt>Returns</dt><dd>HRESULT S_OK si la creaciÛn es exitosa, o un cÛdigo de error detallado en caso contrario. </dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>HRESULT S_OK si la creaci√≥n es exitosa, o un c√≥digo de error detallado en caso contrario. </dd></dl>
+
+<p class="definition">Definition at line <a class="el" href="_swap_chain_8cpp_source.html#l00034">34</a> of file <a class="el" href="_swap_chain_8cpp_source.html">SwapChain.cpp</a>.</p>
 
 </div>
 </div>
@@ -482,24 +510,26 @@ Public Member Functions</h2></td></tr>
 </div><div class="memdoc">
 
 <p>Presenta la imagen renderizada en la pantalla intercambiando los buffers. </p>
-<p>Presenta la imagen renderizada en el back buffer llev·ndola a la pantalla frontal.</p>
-<p>Act˙a como wrapper de la funciÛn IDXGISwapChain::Present.</p>
+<p>Presenta la imagen renderizada en el back buffer llev√°ndola a la pantalla frontal.</p>
+<p>Act√∫a como wrapper de la funci√≥n IDXGISwapChain::Present.</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">SyncInterval</td><td>Intervalo de sincronizaciÛn vertical (VSync). 0 = sin VSync, 1 = activado. </td></tr>
-    <tr><td class="paramname">Flags</td><td>Opciones adicionales para la presentaciÛn de los frames. </td></tr>
+    <tr><td class="paramname">SyncInterval</td><td>Intervalo de sincronizaci√≥n vertical (VSync). 0 = sin VSync, 1 = activado. </td></tr>
+    <tr><td class="paramname">Flags</td><td>Opciones adicionales para la presentaci√≥n de los frames. </td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section return"><dt>Returns</dt><dd>HRESULT S_OK si el frame se presentÛ correctamente.</dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>HRESULT S_OK si el frame se present√≥ correctamente.</dd></dl>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">SyncInterval</td><td>Determina cÛmo se sincroniza la presentaciÛn con el monitor (0 = sin VSync, 1 = activado). </td></tr>
-    <tr><td class="paramname">Flags</td><td>Opciones de presentaciÛn de DXGI. </td></tr>
+    <tr><td class="paramname">SyncInterval</td><td>Determina c√≥mo se sincroniza la presentaci√≥n con el monitor (0 = sin VSync, 1 = activado). </td></tr>
+    <tr><td class="paramname">Flags</td><td>Opciones de presentaci√≥n de DXGI. </td></tr>
   </table>
   </dd>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>HRESULT S_OK si el frame fue presentado de manera correcta. </dd></dl>
+
+<p class="definition">Definition at line <a class="el" href="_swap_chain_8cpp_source.html#l00142">142</a> of file <a class="el" href="_swap_chain_8cpp_source.html">SwapChain.cpp</a>.</p>
 
 </div>
 </div>
@@ -522,8 +552,8 @@ Public Member Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p>Redimensiona los buffers del <a class="el" href="class_swap_chain.html" title="Clase que encapsula la funcionalidad del SwapChain (Cadena de intercambio) de DXGI.">SwapChain</a>, ˙til cuando la ventana cambia de tamaÒo. </p>
-<p>Cambia el tamaÒo de los buffers del <a class="el" href="class_swap_chain.html" title="Clase que encapsula la funcionalidad del SwapChain (Cadena de intercambio) de DXGI.">SwapChain</a>.</p>
+<p>Redimensiona los buffers del <a class="el" href="class_swap_chain.html" title="Clase que encapsula la funcionalidad del SwapChain (Cadena de intercambio) de DXGI.">SwapChain</a>, √∫til cuando la ventana cambia de tama√±o. </p>
+<p>Cambia el tama√±o de los buffers del <a class="el" href="class_swap_chain.html" title="Clase que encapsula la funcionalidad del SwapChain (Cadena de intercambio) de DXGI.">SwapChain</a>.</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramname">width</td><td>Nuevo ancho de los buffers. </td></tr>
@@ -531,8 +561,8 @@ Public Member Functions</h2></td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section return"><dt>Returns</dt><dd>HRESULT S_OK si la operaciÛn de redimensionado fue exitosa.</dd></dl>
-<p>Este mÈtodo se debe llamar cuando la ventana de la aplicaciÛn cambie de tamaÒo para actualizar las dimensiones de la superficie de renderizado sin tener que recrear por completo la cadena de intercambio.</p>
+<dl class="section return"><dt>Returns</dt><dd>HRESULT S_OK si la operaci√≥n de redimensionado fue exitosa.</dd></dl>
+<p>Este m√©todo se debe llamar cuando la ventana de la aplicaci√≥n cambie de tama√±o para actualizar las dimensiones de la superficie de renderizado sin tener que recrear por completo la cadena de intercambio.</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramname">width</td><td>Nuevo ancho de los buffers. </td></tr>
@@ -542,17 +572,30 @@ Public Member Functions</h2></td></tr>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>HRESULT S_OK si se redimensionan exitosamente. </dd></dl>
 
+<p class="definition">Definition at line <a class="el" href="_swap_chain_8cpp_source.html#l00166">166</a> of file <a class="el" href="_swap_chain_8cpp_source.html">SwapChain.cpp</a>.</p>
+
 </div>
 </div>
 <hr/>The documentation for this class was generated from the following files:<ul>
 <li>GraficasComputacionales3D/Engine/include/Rendering/<a class="el" href="_swap_chain_8h_source.html">SwapChain.h</a></li>
-<li>GraficasComputacionales3D/Engine/source/Rendering/<a class="el" href="_swap_chain_8cpp.html">SwapChain.cpp</a></li>
+<li>GraficasComputacionales3D/Engine/source/Rendering/<a class="el" href="_swap_chain_8cpp_source.html">SwapChain.cpp</a></li>
 </ul>
 </div><!-- contents -->
-<!-- start footer part -->
-<hr class="footer"/><address class="footer"><small>
-Generated by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.18.0
-</small></address>
 </div><!-- doc-content -->
+<div id="page-nav" class="page-nav-panel">
+<div id="page-nav-resize-handle"></div>
+<div id="page-nav-tree">
+<div id="page-nav-contents">
+</div><!-- page-nav-contents -->
+</div><!-- page-nav-tree -->
+</div><!-- page-nav -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="class_swap_chain.html">SwapChain</a></li>
+    <li class="footer">Generated by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.18.0 </li>
+  </ul>
+</div>
 </body>
 </html>

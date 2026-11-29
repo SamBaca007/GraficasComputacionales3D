@@ -7,8 +7,12 @@
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
 <title>GraficasComputacionales3D: GraficasComputacionales3D/ThirdParties/DirectXTK/Src/BinaryReader.h Source File</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="dynsections.js"></script>
 <script type="text/javascript" src="codefolding.js"></script>
 <script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
 <script type="text/javascript" src="cookie.js"></script>
 <link href="search/search.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="search/searchdata.js"></script>
@@ -40,7 +44,7 @@ document.addEventListener('DOMContentLoaded', codefold.init);
 <script type="application/json" id="doxygen-config">
 {
   "relPath": "",
-  "generateTreeView": false,
+  "generateTreeView": true,
   "searchEngine": true,
   "serverBasedSearch": false,
   "disableIndex": false,
@@ -71,6 +75,21 @@ document.addEventListener('DOMContentLoaded', codefold.init);
     </li>
   </ul>
 </div><!-- main-nav -->
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded',() => { initNavTree('_binary_reader_8h_source.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
 <!-- window showing the filter options -->
 <div id="MSearchSelectWindow">
 </div>
@@ -89,12 +108,6 @@ document.addEventListener('DOMContentLoaded', codefold.init);
 </div>
 </div>
 
-<div id="nav-path" class="navpath">
-  <ul>
-<li class="navelem"><a href="dir_5a1ebc351386c6a8a02c6bc6c09c13d1.html">GraficasComputacionales3D</a></li><li class="navelem"><a href="dir_34239c5273054c4a43711ed6f5e71911.html">ThirdParties</a></li><li class="navelem"><a href="dir_3ce12abf98c1169433d2fd95295b81f2.html">DirectXTK</a></li><li class="navelem"><a href="dir_13751bc8bae2f6876d40231a73a95b49.html">Src</a></li>  </ul>
-</div>
-</div><!-- top -->
-<div id="doc-content">
 <div class="header">
   <div class="headertitle"><div class="title">BinaryReader.h</div></div>
 </div><!--header-->
@@ -186,17 +199,21 @@ document.addEventListener('DOMContentLoaded', codefold.init);
 </div>
 <div class="line"><a id="l00080" name="l00080"></a><span class="lineno">   80</span>}</div>
 <div class="ttc" id="a_platform_helpers_8h_html"><div class="ttname"><a href="_platform_helpers_8h.html">PlatformHelpers.h</a></div></div>
-<div class="ttc" id="aclass_direct_x_1_1_binary_reader_html_a81fb23ce5440426c04043582e6d9113a"><div class="ttname"><a href="class_direct_x_1_1_binary_reader.html#a81fb23ce5440426c04043582e6d9113a">DirectX::BinaryReader::ReadEntireFile</a></div><div class="ttdeci">static HRESULT ReadEntireFile(_In_z_ wchar_t const *fileName, _Inout_ std::unique_ptr&lt; uint8_t[]&gt; &amp;data, _Out_ size_t *dataSize)</div><div class="ttdef"><b>Definition</b> BinaryReader.cpp:46</div></div>
+<div class="ttc" id="aclass_direct_x_1_1_binary_reader_html_a81fb23ce5440426c04043582e6d9113a"><div class="ttname"><a href="class_direct_x_1_1_binary_reader.html#a81fb23ce5440426c04043582e6d9113a">DirectX::BinaryReader::ReadEntireFile</a></div><div class="ttdeci">static HRESULT ReadEntireFile(_In_z_ wchar_t const *fileName, _Inout_ std::unique_ptr&lt; uint8_t[]&gt; &amp;data, _Out_ size_t *dataSize)</div><div class="ttdef"><b>Definition</b> <a href="_binary_reader_8cpp_source.html#l00046">BinaryReader.cpp:46</a></div></div>
 <div class="ttc" id="aclass_direct_x_1_1_binary_reader_html_a92ccf7b10f009d9202fafbc5d27a3740"><div class="ttname"><a href="class_direct_x_1_1_binary_reader.html#a92ccf7b10f009d9202fafbc5d27a3740">DirectX::BinaryReader::BinaryReader</a></div><div class="ttdeci">BinaryReader(BinaryReader &amp;&amp;) noexcept</div></div>
-<div class="ttc" id="aclass_direct_x_1_1_binary_reader_html_aab47dc568872c0544e6a9301dc872b15"><div class="ttname"><a href="class_direct_x_1_1_binary_reader.html#aab47dc568872c0544e6a9301dc872b15">DirectX::BinaryReader::ReadArray</a></div><div class="ttdeci">T const * ReadArray(size_t elementCount)</div><div class="ttdef"><b>Definition</b> BinaryReader.h:45</div></div>
-<div class="ttc" id="aclass_direct_x_1_1_binary_reader_html_aacfbfec38a9788dde66977e317f780ef"><div class="ttname"><a href="class_direct_x_1_1_binary_reader.html#aacfbfec38a9788dde66977e317f780ef">DirectX::BinaryReader::BinaryReader</a></div><div class="ttdeci">BinaryReader(_In_z_ wchar_t const *fileName) noexcept(false)</div><div class="ttdef"><b>Definition</b> BinaryReader.cpp:19</div></div>
-<div class="ttc" id="aclass_direct_x_1_1_binary_reader_html_ac95172fbee3c8d2f1686b155874912bb"><div class="ttname"><a href="class_direct_x_1_1_binary_reader.html#ac95172fbee3c8d2f1686b155874912bb">DirectX::BinaryReader::Read</a></div><div class="ttdeci">T const &amp; Read()</div><div class="ttdef"><b>Definition</b> BinaryReader.h:38</div></div>
-<div class="ttc" id="anamespace_direct_x_html"><div class="ttname"><a href="namespace_direct_x.html">DirectX</a></div><div class="ttdef"><b>Definition</b> SoundCommon.h:50</div></div>
+<div class="ttc" id="aclass_direct_x_1_1_binary_reader_html_aab47dc568872c0544e6a9301dc872b15"><div class="ttname"><a href="class_direct_x_1_1_binary_reader.html#aab47dc568872c0544e6a9301dc872b15">DirectX::BinaryReader::ReadArray</a></div><div class="ttdeci">T const * ReadArray(size_t elementCount)</div><div class="ttdef"><b>Definition</b> <a href="#l00045">BinaryReader.h:45</a></div></div>
+<div class="ttc" id="aclass_direct_x_1_1_binary_reader_html_aacfbfec38a9788dde66977e317f780ef"><div class="ttname"><a href="class_direct_x_1_1_binary_reader.html#aacfbfec38a9788dde66977e317f780ef">DirectX::BinaryReader::BinaryReader</a></div><div class="ttdeci">BinaryReader(_In_z_ wchar_t const *fileName) noexcept(false)</div><div class="ttdef"><b>Definition</b> <a href="_binary_reader_8cpp_source.html#l00019">BinaryReader.cpp:19</a></div></div>
+<div class="ttc" id="aclass_direct_x_1_1_binary_reader_html_ac95172fbee3c8d2f1686b155874912bb"><div class="ttname"><a href="class_direct_x_1_1_binary_reader.html#ac95172fbee3c8d2f1686b155874912bb">DirectX::BinaryReader::Read</a></div><div class="ttdeci">T const &amp; Read()</div><div class="ttdef"><b>Definition</b> <a href="#l00038">BinaryReader.h:38</a></div></div>
+<div class="ttc" id="anamespace_direct_x_html"><div class="ttname"><a href="namespace_direct_x.html">DirectX</a></div><div class="ttdef"><b>Definition</b> <a href="_sound_common_8h_source.html#l00049">SoundCommon.h:50</a></div></div>
 </div><!-- fragment --></div><!-- contents -->
-<!-- start footer part -->
-<hr class="footer"/><address class="footer"><small>
-Generated by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.18.0
-</small></address>
 </div><!-- doc-content -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="dir_5a1ebc351386c6a8a02c6bc6c09c13d1.html">GraficasComputacionales3D</a></li><li class="navelem"><a href="dir_34239c5273054c4a43711ed6f5e71911.html">ThirdParties</a></li><li class="navelem"><a href="dir_3ce12abf98c1169433d2fd95295b81f2.html">DirectXTK</a></li><li class="navelem"><a href="dir_13751bc8bae2f6876d40231a73a95b49.html">Src</a></li><li class="navelem"><a href="_binary_reader_8h.html">BinaryReader.h</a></li>
+    <li class="footer">Generated by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.18.0 </li>
+  </ul>
+</div>
 </body>
 </html>

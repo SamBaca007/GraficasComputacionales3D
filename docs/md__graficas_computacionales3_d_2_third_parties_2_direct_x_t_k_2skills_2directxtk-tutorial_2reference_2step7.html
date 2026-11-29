@@ -7,8 +7,12 @@
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
 <title>GraficasComputacionales3D: Step 7: 3D Shapes</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="dynsections.js"></script>
 <script type="text/javascript" src="codefolding.js"></script>
 <script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
 <script type="text/javascript" src="cookie.js"></script>
 <link href="search/search.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="search/searchdata.js"></script>
@@ -40,7 +44,7 @@ document.addEventListener('DOMContentLoaded', codefold.init);
 <script type="application/json" id="doxygen-config">
 {
   "relPath": "",
-  "generateTreeView": false,
+  "generateTreeView": true,
   "searchEngine": true,
   "serverBasedSearch": false,
   "disableIndex": false,
@@ -71,6 +75,21 @@ document.addEventListener('DOMContentLoaded', codefold.init);
     </li>
   </ul>
 </div><!-- main-nav -->
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded',() => { initNavTree('md__graficas_computacionales3_d_2_third_parties_2_direct_x_t_k_2skills_2directxtk-tutorial_2reference_2step7.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
 <!-- window showing the filter options -->
 <div id="MSearchSelectWindow">
 </div>
@@ -89,8 +108,6 @@ document.addEventListener('DOMContentLoaded', codefold.init);
 </div>
 </div>
 
-</div><!-- top -->
-<div id="doc-content">
 <div><div class="header">
   <div class="headertitle"><div class="title">Step 7: 3D Shapes </div></div>
 </div><!--header-->
@@ -99,7 +116,7 @@ document.addEventListener('DOMContentLoaded', codefold.init);
 <p>This step introduces rendering 3D geometry using <span class="tt">GeometricPrimitive</span>. We create and render the classic Utah teapot with default lighting and a simple rotation animation. See the wiki page: <a href="https://github.com/microsoft/DirectXTK/wiki/3D-shapes">3D shapes</a>.</p>
 <h1 class="doxsection"><a class="anchor" id="autotoc_md217"></a>
 Background</h1>
-<p>In the previous step, we used <span class="tt">PrimitiveBatch</span> to draw geometry with manually specified vertices. <span class="tt">GeometricPrimitive</span> takes a different approach — it procedurally generates common 3D shapes (sphere, cube, torus, teapot, etc.) and stores them in efficient <b>static</b> vertex and index buffers on the GPU.</p>
+<p>In the previous step, we used <span class="tt">PrimitiveBatch</span> to draw geometry with manually specified vertices. <span class="tt">GeometricPrimitive</span> takes a different approach â€” it procedurally generates common 3D shapes (sphere, cube, torus, teapot, etc.) and stores them in efficient <b>static</b> vertex and index buffers on the GPU.</p>
 <p>Key differences from <span class="tt">PrimitiveBatch</span>:</p>
 <table class="markdownTable">
 <tr class="markdownTableHead">
@@ -116,7 +133,7 @@ Background</h1>
 <h1 class="doxsection"><a class="anchor" id="autotoc_md218"></a>
 Code Changes</h1>
 <h2 class="doxsection"><a class="anchor" id="autotoc_md219"></a>
-Game.cpp — Render (comment out previous step)</h2>
+Game.cpp â€” Render (comment out previous step)</h2>
 <p>Comment out or remove the triangle rendering code from Step 6:</p>
 <div class="fragment"><div class="line"><span class="comment">// context-&gt;OMSetBlendState(m_states-&gt;Opaque(), nullptr, 0xFFFFFFFF);</span></div>
 <div class="line"><span class="comment">// context-&gt;OMSetDepthStencilState(m_states-&gt;DepthNone(), 0);</span></div>
@@ -139,17 +156,17 @@ Game.h</h2>
 <div class="line"><a class="code hl_struct" href="struct_direct_x_1_1_simple_math_1_1_matrix.html">DirectX::SimpleMath::Matrix</a> m_proj;</div>
 <div class="line"> </div>
 <div class="line">std::unique_ptr&lt;DirectX::GeometricPrimitive&gt; m_shape;</div>
-<div class="ttc" id="astruct_direct_x_1_1_simple_math_1_1_matrix_html"><div class="ttname"><a href="struct_direct_x_1_1_simple_math_1_1_matrix.html">DirectX::SimpleMath::Matrix</a></div><div class="ttdef"><b>Definition</b> SimpleMath.h:490</div></div>
+<div class="ttc" id="astruct_direct_x_1_1_simple_math_1_1_matrix_html"><div class="ttname"><a href="struct_direct_x_1_1_simple_math_1_1_matrix.html">DirectX::SimpleMath::Matrix</a></div><div class="ttdef"><b>Definition</b> <a href="_simple_math_8h_source.html#l00489">SimpleMath.h:490</a></div></div>
 </div><!-- fragment --><h2 class="doxsection"><a class="anchor" id="autotoc_md222"></a>
-Game.cpp — CreateDeviceDependentResources</h2>
+Game.cpp â€” CreateDeviceDependentResources</h2>
 <p>In <span class="tt">CreateDeviceDependentResources</span>, create the teapot shape:</p>
 <div class="fragment"><div class="line"><span class="keyword">auto</span> context = m_deviceResources-&gt;GetD3DDeviceContext();</div>
 <div class="line">m_shape = DirectX::GeometricPrimitive::CreateTeapot(context);</div>
 <div class="line"> </div>
 <div class="line">m_world = <a class="code hl_variable" href="struct_direct_x_1_1_simple_math_1_1_matrix.html#a424bb2e6d0f2c1933681919dc7c3bf75">DirectX::SimpleMath::Matrix::Identity</a>;</div>
-<div class="ttc" id="astruct_direct_x_1_1_simple_math_1_1_matrix_html_a424bb2e6d0f2c1933681919dc7c3bf75"><div class="ttname"><a href="struct_direct_x_1_1_simple_math_1_1_matrix.html#a424bb2e6d0f2c1933681919dc7c3bf75">DirectX::SimpleMath::Matrix::Identity</a></div><div class="ttdeci">static const Matrix Identity</div><div class="ttdef"><b>Definition</b> SimpleMath.h:638</div></div>
+<div class="ttc" id="astruct_direct_x_1_1_simple_math_1_1_matrix_html_a424bb2e6d0f2c1933681919dc7c3bf75"><div class="ttname"><a href="struct_direct_x_1_1_simple_math_1_1_matrix.html#a424bb2e6d0f2c1933681919dc7c3bf75">DirectX::SimpleMath::Matrix::Identity</a></div><div class="ttdeci">static const Matrix Identity</div><div class="ttdef"><b>Definition</b> <a href="_simple_math_8h_source.html#l00638">SimpleMath.h:638</a></div></div>
 </div><!-- fragment --><h2 class="doxsection"><a class="anchor" id="autotoc_md223"></a>
-Game.cpp — CreateWindowSizeDependentResources</h2>
+Game.cpp â€” CreateWindowSizeDependentResources</h2>
 <p>In <span class="tt">CreateWindowSizeDependentResources</span>, set up a 3D camera with a perspective projection:</p>
 <div class="fragment"><div class="line"><span class="keyword">auto</span> size = m_deviceResources-&gt;GetOutputSize();</div>
 <div class="line"> </div>
@@ -162,27 +179,27 @@ Game.cpp — CreateWindowSizeDependentResources</h2>
 <div class="line">    DirectX::XM_PI / 4.f,</div>
 <div class="line">    <span class="keywordtype">float</span>(size.right) / <span class="keywordtype">float</span>(size.bottom),</div>
 <div class="line">    0.1f, 10.f);</div>
-<div class="ttc" id="astruct_direct_x_1_1_simple_math_1_1_matrix_html_aa08624de066c70a938c73485c2dbcf2f"><div class="ttname"><a href="struct_direct_x_1_1_simple_math_1_1_matrix.html#aa08624de066c70a938c73485c2dbcf2f">DirectX::SimpleMath::Matrix::CreatePerspectiveFieldOfView</a></div><div class="ttdeci">static Matrix CreatePerspectiveFieldOfView(float fov, float aspectRatio, float nearPlane, float farPlane) noexcept</div><div class="ttdef"><b>Definition</b> SimpleMath.h:2194</div></div>
-<div class="ttc" id="astruct_direct_x_1_1_simple_math_1_1_matrix_html_ae2c1ecc8c124e8dba96a881458d522ec"><div class="ttname"><a href="struct_direct_x_1_1_simple_math_1_1_matrix.html#ae2c1ecc8c124e8dba96a881458d522ec">DirectX::SimpleMath::Matrix::CreateLookAt</a></div><div class="ttdeci">static Matrix CreateLookAt(const Vector3 &amp;position, const Vector3 &amp;target, const Vector3 &amp;up) noexcept</div><div class="ttdef"><b>Definition</b> SimpleMath.h:2234</div></div>
-<div class="ttc" id="astruct_direct_x_1_1_simple_math_1_1_vector3_html"><div class="ttname"><a href="struct_direct_x_1_1_simple_math_1_1_vector3.html">DirectX::SimpleMath::Vector3</a></div><div class="ttdef"><b>Definition</b> SimpleMath.h:254</div></div>
-<div class="ttc" id="astruct_direct_x_1_1_simple_math_1_1_vector3_html_a41be586e228f3f19c6b717c8b328d30d"><div class="ttname"><a href="struct_direct_x_1_1_simple_math_1_1_vector3.html#a41be586e228f3f19c6b717c8b328d30d">DirectX::SimpleMath::Vector3::UnitY</a></div><div class="ttdeci">static const Vector3 UnitY</div><div class="ttdef"><b>Definition</b> SimpleMath.h:352</div></div>
-<div class="ttc" id="astruct_direct_x_1_1_simple_math_1_1_vector3_html_ae44c5f211d2b7f43cfc6a32fe640c835"><div class="ttname"><a href="struct_direct_x_1_1_simple_math_1_1_vector3.html#ae44c5f211d2b7f43cfc6a32fe640c835">DirectX::SimpleMath::Vector3::Zero</a></div><div class="ttdeci">static const Vector3 Zero</div><div class="ttdef"><b>Definition</b> SimpleMath.h:349</div></div>
+<div class="ttc" id="astruct_direct_x_1_1_simple_math_1_1_matrix_html_aa08624de066c70a938c73485c2dbcf2f"><div class="ttname"><a href="struct_direct_x_1_1_simple_math_1_1_matrix.html#aa08624de066c70a938c73485c2dbcf2f">DirectX::SimpleMath::Matrix::CreatePerspectiveFieldOfView</a></div><div class="ttdeci">static Matrix CreatePerspectiveFieldOfView(float fov, float aspectRatio, float nearPlane, float farPlane) noexcept</div><div class="ttdef"><b>Definition</b> <a href="_simple_math_8h_source.html#l02194">SimpleMath.h:2194</a></div></div>
+<div class="ttc" id="astruct_direct_x_1_1_simple_math_1_1_matrix_html_ae2c1ecc8c124e8dba96a881458d522ec"><div class="ttname"><a href="struct_direct_x_1_1_simple_math_1_1_matrix.html#ae2c1ecc8c124e8dba96a881458d522ec">DirectX::SimpleMath::Matrix::CreateLookAt</a></div><div class="ttdeci">static Matrix CreateLookAt(const Vector3 &amp;position, const Vector3 &amp;target, const Vector3 &amp;up) noexcept</div><div class="ttdef"><b>Definition</b> <a href="_simple_math_8h_source.html#l02234">SimpleMath.h:2234</a></div></div>
+<div class="ttc" id="astruct_direct_x_1_1_simple_math_1_1_vector3_html"><div class="ttname"><a href="struct_direct_x_1_1_simple_math_1_1_vector3.html">DirectX::SimpleMath::Vector3</a></div><div class="ttdef"><b>Definition</b> <a href="_simple_math_8h_source.html#l00253">SimpleMath.h:254</a></div></div>
+<div class="ttc" id="astruct_direct_x_1_1_simple_math_1_1_vector3_html_a41be586e228f3f19c6b717c8b328d30d"><div class="ttname"><a href="struct_direct_x_1_1_simple_math_1_1_vector3.html#a41be586e228f3f19c6b717c8b328d30d">DirectX::SimpleMath::Vector3::UnitY</a></div><div class="ttdeci">static const Vector3 UnitY</div><div class="ttdef"><b>Definition</b> <a href="_simple_math_8h_source.html#l00352">SimpleMath.h:352</a></div></div>
+<div class="ttc" id="astruct_direct_x_1_1_simple_math_1_1_vector3_html_ae44c5f211d2b7f43cfc6a32fe640c835"><div class="ttname"><a href="struct_direct_x_1_1_simple_math_1_1_vector3.html#ae44c5f211d2b7f43cfc6a32fe640c835">DirectX::SimpleMath::Vector3::Zero</a></div><div class="ttdeci">static const Vector3 Zero</div><div class="ttdef"><b>Definition</b> <a href="_simple_math_8h_source.html#l00349">SimpleMath.h:349</a></div></div>
 </div><!-- fragment --><h2 class="doxsection"><a class="anchor" id="autotoc_md224"></a>
-Game.cpp — Update</h2>
+Game.cpp â€” Update</h2>
 <p>In <span class="tt">Update</span>, rotate the teapot over time:</p>
 <div class="fragment"><div class="line"><span class="keyword">auto</span> time = <span class="keyword">static_cast&lt;</span><span class="keywordtype">float</span><span class="keyword">&gt;</span>(timer.GetTotalSeconds());</div>
 <div class="line"> </div>
 <div class="line">m_world = <a class="code hl_function" href="struct_direct_x_1_1_simple_math_1_1_matrix.html#ad146d109f2522a44f6d282e221874516">DirectX::SimpleMath::Matrix::CreateRotationZ</a>(cosf(time) * 2.f);</div>
-<div class="ttc" id="astruct_direct_x_1_1_simple_math_1_1_matrix_html_ad146d109f2522a44f6d282e221874516"><div class="ttname"><a href="struct_direct_x_1_1_simple_math_1_1_matrix.html#ad146d109f2522a44f6d282e221874516">DirectX::SimpleMath::Matrix::CreateRotationZ</a></div><div class="ttdeci">static Matrix CreateRotationZ(float radians) noexcept</div><div class="ttdef"><b>Definition</b> SimpleMath.h:2177</div></div>
+<div class="ttc" id="astruct_direct_x_1_1_simple_math_1_1_matrix_html_ad146d109f2522a44f6d282e221874516"><div class="ttname"><a href="struct_direct_x_1_1_simple_math_1_1_matrix.html#ad146d109f2522a44f6d282e221874516">DirectX::SimpleMath::Matrix::CreateRotationZ</a></div><div class="ttdeci">static Matrix CreateRotationZ(float radians) noexcept</div><div class="ttdef"><b>Definition</b> <a href="_simple_math_8h_source.html#l02177">SimpleMath.h:2177</a></div></div>
 </div><!-- fragment --><h2 class="doxsection"><a class="anchor" id="autotoc_md225"></a>
-Game.cpp — Render</h2>
+Game.cpp â€” Render</h2>
 <p>In the <span class="tt">Render</span> method, after clearing the render target and before <span class="tt">Present</span>, draw the teapot:</p>
 <div class="fragment"><div class="line">m_shape-&gt;Draw(m_world, m_view, m_proj);</div>
 </div><!-- fragment --><blockquote class="doxtable">
-<p>That's it! <span class="tt">GeometricPrimitive::Draw</span> handles setting up a default <span class="tt">BasicEffect</span> with lighting, the input layout, render states, and issuing the indexed draw call — all in one line. </p>
+<p>That's it! <span class="tt">GeometricPrimitive::Draw</span> handles setting up a default <span class="tt">BasicEffect</span> with lighting, the input layout, render states, and issuing the indexed draw call â€” all in one line. </p>
 </blockquote>
 <h2 class="doxsection"><a class="anchor" id="autotoc_md226"></a>
-Game.cpp — OnDeviceLost</h2>
+Game.cpp â€” OnDeviceLost</h2>
 <p>In <span class="tt">OnDeviceLost</span>, release the shape:</p>
 <div class="fragment"><div class="line">m_shape.reset();</div>
 </div><!-- fragment --><h1 class="doxsection"><a class="anchor" id="autotoc_md227"></a>
@@ -242,18 +259,18 @@ Technical Notes</h1>
 GeometricPrimitive</h2>
 <p><span class="tt">GeometricPrimitive</span> procedurally generates indexed triangle meshes and stores them in GPU buffers:</p>
 <ul>
-<li><b><span class="tt">ID3D11Buffer</span></b> (static vertex buffer) — Created with <span class="tt">D3D11_USAGE_IMMUTABLE</span> containing <span class="tt">VertexPositionNormalTexture</span> data (position, normal, and texture coordinates). Because it's immutable, it resides entirely in fast GPU memory.</li>
-<li><b><span class="tt">ID3D11Buffer</span></b> (static index buffer) — Created with <span class="tt">D3D11_USAGE_IMMUTABLE</span> containing <span class="tt">uint16_t</span> indices. Indexed rendering reduces vertex count by sharing vertices between adjacent triangles.</li>
-<li><b>Internal <span class="tt">BasicEffect</span></b> — When using the simple <span class="tt">Draw(world, view, proj)</span> overload, <span class="tt">GeometricPrimitive</span> creates and manages its own <span class="tt">BasicEffect</span> with default lighting enabled. It also creates its own <span class="tt">ID3D11InputLayout</span> matching <span class="tt">VertexPositionNormalTexture</span>.</li>
+<li><b><span class="tt">ID3D11Buffer</span></b> (static vertex buffer) â€” Created with <span class="tt">D3D11_USAGE_IMMUTABLE</span> containing <span class="tt">VertexPositionNormalTexture</span> data (position, normal, and texture coordinates). Because it's immutable, it resides entirely in fast GPU memory.</li>
+<li><b><span class="tt">ID3D11Buffer</span></b> (static index buffer) â€” Created with <span class="tt">D3D11_USAGE_IMMUTABLE</span> containing <span class="tt">uint16_t</span> indices. Indexed rendering reduces vertex count by sharing vertices between adjacent triangles.</li>
+<li><b>Internal <span class="tt">BasicEffect</span></b> â€” When using the simple <span class="tt">Draw(world, view, proj)</span> overload, <span class="tt">GeometricPrimitive</span> creates and manages its own <span class="tt">BasicEffect</span> with default lighting enabled. It also creates its own <span class="tt">ID3D11InputLayout</span> matching <span class="tt">VertexPositionNormalTexture</span>.</li>
 </ul>
 <h2 class="doxsection"><a class="anchor" id="autotoc_md233"></a>
 The 3D Camera</h2>
 <p>This step introduces a proper 3D camera setup:</p>
 <ul>
-<li><b>View matrix</b> (<span class="tt">CreateLookAt</span>) — Defines where the camera is (eye position), what it's looking at (focus point), and which direction is "up". This transforms world-space coordinates into camera-space (view-space).</li>
-<li><b>Projection matrix</b> (<span class="tt">CreatePerspectiveFieldOfView</span>) — Defines the camera's field of view, aspect ratio, and near/far clipping planes. This transforms view-space into clip-space, applying perspective foreshortening so distant objects appear smaller.</li>
+<li><b>View matrix</b> (<span class="tt">CreateLookAt</span>) â€” Defines where the camera is (eye position), what it's looking at (focus point), and which direction is "up". This transforms world-space coordinates into camera-space (view-space).</li>
+<li><b>Projection matrix</b> (<span class="tt">CreatePerspectiveFieldOfView</span>) â€” Defines the camera's field of view, aspect ratio, and near/far clipping planes. This transforms view-space into clip-space, applying perspective foreshortening so distant objects appear smaller.</li>
 </ul>
-<p>Together, these matrices transform the teapot's local vertex positions through: <b>World → View → Projection → Clip Space</b> → (GPU viewport transform) → <b>Screen pixels</b>.</p>
+<p>Together, these matrices transform the teapot's local vertex positions through: <b>World â†’ View â†’ Projection â†’ Clip Space</b> â†’ (GPU viewport transform) â†’ <b>Screen pixels</b>.</p>
 <h2 class="doxsection"><a class="anchor" id="autotoc_md234"></a>
 Static vs. Dynamic Buffers</h2>
 <p>In Step 6, <span class="tt">PrimitiveBatch</span> used <span class="tt">D3D11_USAGE_DYNAMIC</span> buffers that the CPU writes to every frame. In this step, <span class="tt">GeometricPrimitive</span> uses <span class="tt">D3D11_USAGE_IMMUTABLE</span> buffers:</p>
@@ -261,16 +278,26 @@ Static vs. Dynamic Buffers</h2>
 <li><b>Dynamic</b>: CPU writes vertex data each frame via <span class="tt">Map</span>/<span class="tt">Unmap</span>. Good for geometry that changes per-frame (debug lines, UI).</li>
 <li><b>Immutable</b>: Created once with initial data, never modified. The GPU can optimize storage and access patterns. Much faster for fixed geometry.</li>
 </ul>
-<p>The transformation (rotation) is applied via the world matrix in the constant buffer — the vertex data itself never changes.</p>
+<p>The transformation (rotation) is applied via the world matrix in the constant buffer â€” the vertex data itself never changes.</p>
 <h2 class="doxsection"><a class="anchor" id="autotoc_md235"></a>
 The Utah Teapot</h2>
-<p>The <a href="https://en.wikipedia.org/wiki/Utah_teapot">Utah teapot</a> is a classic test model in computer graphics, originally created by Martin Newell in 1975. <a class="el" href="namespace_direct_x.html">DirectX</a> Tool Kit generates it from Bézier patch data, tessellated to the specified level (default: 8). </p>
+<p>The <a href="https://en.wikipedia.org/wiki/Utah_teapot">Utah teapot</a> is a classic test model in computer graphics, originally created by Martin Newell in 1975. <a class="el" href="namespace_direct_x.html">DirectX</a> Tool Kit generates it from BÃ©zier patch data, tessellated to the specified level (default: 8). </p>
 </div></div><!-- contents -->
 </div><!-- PageDoc -->
-<!-- start footer part -->
-<hr class="footer"/><address class="footer"><small>
-Generated by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.18.0
-</small></address>
 </div><!-- doc-content -->
+<div id="page-nav" class="page-nav-panel">
+<div id="page-nav-resize-handle"></div>
+<div id="page-nav-tree">
+<div id="page-nav-contents">
+</div><!-- page-nav-contents -->
+</div><!-- page-nav-tree -->
+</div><!-- page-nav -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="footer">Generated by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.18.0 </li>
+  </ul>
+</div>
 </body>
 </html>

@@ -7,8 +7,12 @@
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
 <title>GraficasComputacionales3D: GraficasComputacionales3D/Engine/include/Rendering/SwapChain.h Source File</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="dynsections.js"></script>
 <script type="text/javascript" src="codefolding.js"></script>
 <script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
 <script type="text/javascript" src="cookie.js"></script>
 <link href="search/search.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="search/searchdata.js"></script>
@@ -40,7 +44,7 @@ document.addEventListener('DOMContentLoaded', codefold.init);
 <script type="application/json" id="doxygen-config">
 {
   "relPath": "",
-  "generateTreeView": false,
+  "generateTreeView": true,
   "searchEngine": true,
   "serverBasedSearch": false,
   "disableIndex": false,
@@ -71,6 +75,21 @@ document.addEventListener('DOMContentLoaded', codefold.init);
     </li>
   </ul>
 </div><!-- main-nav -->
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded',() => { initNavTree('_swap_chain_8h_source.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
 <!-- window showing the filter options -->
 <div id="MSearchSelectWindow">
 </div>
@@ -89,12 +108,6 @@ document.addEventListener('DOMContentLoaded', codefold.init);
 </div>
 </div>
 
-<div id="nav-path" class="navpath">
-  <ul>
-<li class="navelem"><a href="dir_5a1ebc351386c6a8a02c6bc6c09c13d1.html">GraficasComputacionales3D</a></li><li class="navelem"><a href="dir_13e439800e3d07f2a744ad0aa3a61855.html">Engine</a></li><li class="navelem"><a href="dir_c4c82202326019cc58e5a31da99d6516.html">include</a></li><li class="navelem"><a href="dir_b31b5a18a2e36e9ceb1d302a02691d3a.html">Rendering</a></li>  </ul>
-</div>
-</div><!-- top -->
-<div id="doc-content">
 <div class="header">
   <div class="headertitle"><div class="title">SwapChain.h</div></div>
 </div><!--header-->
@@ -127,11 +140,11 @@ document.addEventListener('DOMContentLoaded', codefold.init);
 <div class="line"><a id="l00045" name="l00045"></a><span class="lineno">   45</span>  }</div>
 </div>
 <div class="line"><a id="l00046" name="l00046"></a><span class="lineno">   46</span> </div>
-<div class="line"><a id="l00047" name="l00047"></a><span class="lineno">   47</span>  <span class="comment">// Se elimina la copia y asignación para prevenir liberación múltiple del puntero COM.</span></div>
+<div class="line"><a id="l00047" name="l00047"></a><span class="lineno">   47</span>  <span class="comment">// Se elimina la copia y asignaciÃ³n para prevenir liberaciÃ³n mÃºltiple del puntero COM.</span></div>
 <div class="line"><a id="l00048" name="l00048"></a><span class="lineno"><a class="line" href="class_swap_chain.html#a3c797ac12969579443e45e8e660d9968">   48</a></span>  <a class="code hl_function" href="class_swap_chain.html#a3c797ac12969579443e45e8e660d9968">SwapChain</a>(<span class="keyword">const</span> <a class="code hl_function" href="class_swap_chain.html#ab3ae764944fda20c21c20f2a9f8b0a2d">SwapChain</a>&amp;) = <span class="keyword">delete</span>;</div>
 <div class="line"><a id="l00049" name="l00049"></a><span class="lineno"><a class="line" href="class_swap_chain.html#a75dfc70ef2d28722feea1e96a85e47d3">   49</a></span>  <a class="code hl_function" href="class_swap_chain.html#ab3ae764944fda20c21c20f2a9f8b0a2d">SwapChain</a>&amp; <a class="code hl_function" href="class_texture2_d.html#a8ead868d2091effe12af24648571789d">operator = </a>(<span class="keyword">const</span> <a class="code hl_function" href="class_swap_chain.html#ab3ae764944fda20c21c20f2a9f8b0a2d">SwapChain</a>&amp;) = <span class="keyword">delete</span>;</div>
 <div class="line"><a id="l00050" name="l00050"></a><span class="lineno">   50</span> </div>
-<div class="line"><a id="l00051" name="l00051"></a><span class="lineno">   51</span>  <span class="comment">// Se elimina el movimiento por el diseño actual de la clase.</span></div>
+<div class="line"><a id="l00051" name="l00051"></a><span class="lineno">   51</span>  <span class="comment">// Se elimina el movimiento por el diseÃ±o actual de la clase.</span></div>
 <div class="line"><a id="l00052" name="l00052"></a><span class="lineno"><a class="line" href="class_swap_chain.html#a541010bb7fee8ff6b8ba3ebbb8cf9f5c">   52</a></span>  <a class="code hl_function" href="class_swap_chain.html#a541010bb7fee8ff6b8ba3ebbb8cf9f5c">SwapChain</a>(<a class="code hl_function" href="class_swap_chain.html#ab3ae764944fda20c21c20f2a9f8b0a2d">SwapChain</a>&amp;&amp;) = <span class="keyword">delete</span>;</div>
 <div class="line"><a id="l00053" name="l00053"></a><span class="lineno"><a class="line" href="class_swap_chain.html#ab3321672a55d1fd25fe2d5b26dc26e1e">   53</a></span>  <a class="code hl_function" href="class_swap_chain.html#ab3ae764944fda20c21c20f2a9f8b0a2d">SwapChain</a>&amp; <a class="code hl_function" href="class_texture2_d.html#a8ead868d2091effe12af24648571789d">operator = </a>(<a class="code hl_function" href="class_swap_chain.html#ab3ae764944fda20c21c20f2a9f8b0a2d">SwapChain</a>&amp;&amp;) = <span class="keyword">delete</span>;</div>
 <div class="line"><a id="l00054" name="l00054"></a><span class="lineno">   54</span></div>
@@ -158,25 +171,29 @@ document.addEventListener('DOMContentLoaded', codefold.init);
 <div class="line"><a id="l00113" name="l00113"></a><span class="lineno">  113</span>};</div>
 </div>
 <div class="ttc" id="a_prerequisites_8h_html"><div class="ttname"><a href="_prerequisites_8h.html">Prerequisites.h</a></div><div class="ttdoc">Archivo de cabecera principal con las dependencias y la API base del motor.</div></div>
-<div class="ttc" id="aclass_buffer_html"><div class="ttname"><a href="class_buffer.html">Buffer</a></div><div class="ttdoc">Clase que representa y administra un Buffer de Direct3D 11.</div><div class="ttdef"><b>Definition</b> Buffer.h:15</div></div>
-<div class="ttc" id="aclass_device_html"><div class="ttname"><a href="class_device.html">Device</a></div><div class="ttdoc">Clase que encapsula el dispositivo de Direct3D 11 (ID3D11Device).</div><div class="ttdef"><b>Definition</b> Device.h:12</div></div>
+<div class="ttc" id="aclass_buffer_html"><div class="ttname"><a href="class_buffer.html">Buffer</a></div><div class="ttdoc">Clase que representa y administra un Buffer de Direct3D 11.</div><div class="ttdef"><b>Definition</b> <a href="_buffer_8h_source.html#l00014">Buffer.h:15</a></div></div>
+<div class="ttc" id="aclass_device_html"><div class="ttname"><a href="class_device.html">Device</a></div><div class="ttdoc">Clase que encapsula el dispositivo de Direct3D 11 (ID3D11Device).</div><div class="ttdef"><b>Definition</b> <a href="_device_8h_source.html#l00011">Device.h:12</a></div></div>
 <div class="ttc" id="aclass_swap_chain_html_a3c797ac12969579443e45e8e660d9968"><div class="ttname"><a href="class_swap_chain.html#a3c797ac12969579443e45e8e660d9968">SwapChain::SwapChain</a></div><div class="ttdeci">SwapChain(const SwapChain &amp;)=delete</div></div>
-<div class="ttc" id="aclass_swap_chain_html_a3df5e9a86f2b0d1f9e126c0211eb400d"><div class="ttname"><a href="class_swap_chain.html#a3df5e9a86f2b0d1f9e126c0211eb400d">SwapChain::Present</a></div><div class="ttdeci">HRESULT Present(unsigned int SyncInterval, unsigned int Flags)</div><div class="ttdoc">Presenta la imagen renderizada en la pantalla intercambiando los buffers.</div><div class="ttdef"><b>Definition</b> SwapChain.cpp:142</div></div>
-<div class="ttc" id="aclass_swap_chain_html_a492d4bf86eae9e273068dee33056eed1"><div class="ttname"><a href="class_swap_chain.html#a492d4bf86eae9e273068dee33056eed1">SwapChain::destroy</a></div><div class="ttdeci">void destroy()</div><div class="ttdoc">Libera de manera segura la memoria del recurso COM del SwapChain.</div><div class="ttdef"><b>Definition</b> SwapChain.cpp:16</div></div>
-<div class="ttc" id="aclass_swap_chain_html_a49721c98bdacaaf1764fbe3e0d4e2dc2"><div class="ttname"><a href="class_swap_chain.html#a49721c98bdacaaf1764fbe3e0d4e2dc2">SwapChain::getSwapChainAdress</a></div><div class="ttdeci">IDXGISwapChain ** getSwapChainAdress() noexcept</div><div class="ttdoc">Obtiene la dirección de memoria del puntero del SwapChain.</div><div class="ttdef"><b>Definition</b> SwapChain.h:43</div></div>
+<div class="ttc" id="aclass_swap_chain_html_a3df5e9a86f2b0d1f9e126c0211eb400d"><div class="ttname"><a href="class_swap_chain.html#a3df5e9a86f2b0d1f9e126c0211eb400d">SwapChain::Present</a></div><div class="ttdeci">HRESULT Present(unsigned int SyncInterval, unsigned int Flags)</div><div class="ttdoc">Presenta la imagen renderizada en la pantalla intercambiando los buffers.</div><div class="ttdef"><b>Definition</b> <a href="_swap_chain_8cpp_source.html#l00142">SwapChain.cpp:142</a></div></div>
+<div class="ttc" id="aclass_swap_chain_html_a492d4bf86eae9e273068dee33056eed1"><div class="ttname"><a href="class_swap_chain.html#a492d4bf86eae9e273068dee33056eed1">SwapChain::destroy</a></div><div class="ttdeci">void destroy()</div><div class="ttdoc">Libera de manera segura la memoria del recurso COM del SwapChain.</div><div class="ttdef"><b>Definition</b> <a href="_swap_chain_8cpp_source.html#l00016">SwapChain.cpp:16</a></div></div>
+<div class="ttc" id="aclass_swap_chain_html_a49721c98bdacaaf1764fbe3e0d4e2dc2"><div class="ttname"><a href="class_swap_chain.html#a49721c98bdacaaf1764fbe3e0d4e2dc2">SwapChain::getSwapChainAdress</a></div><div class="ttdeci">IDXGISwapChain ** getSwapChainAdress() noexcept</div><div class="ttdoc">Obtiene la direcciÃ³n de memoria del puntero del SwapChain.</div><div class="ttdef"><b>Definition</b> <a href="#l00043">SwapChain.h:43</a></div></div>
 <div class="ttc" id="aclass_swap_chain_html_a541010bb7fee8ff6b8ba3ebbb8cf9f5c"><div class="ttname"><a href="class_swap_chain.html#a541010bb7fee8ff6b8ba3ebbb8cf9f5c">SwapChain::SwapChain</a></div><div class="ttdeci">SwapChain(SwapChain &amp;&amp;)=delete</div></div>
-<div class="ttc" id="aclass_swap_chain_html_a5c6aa26a95d96e3998af61416d80c926"><div class="ttname"><a href="class_swap_chain.html#a5c6aa26a95d96e3998af61416d80c926">SwapChain::init</a></div><div class="ttdeci">HRESULT init(Device device, HWND windowHandle, unsigned int width, unsigned int height)</div><div class="ttdoc">Inicializa el SwapChain configurando sus descriptores y vinculándolo a la ventana.</div><div class="ttdef"><b>Definition</b> SwapChain.cpp:34</div></div>
+<div class="ttc" id="aclass_swap_chain_html_a5c6aa26a95d96e3998af61416d80c926"><div class="ttname"><a href="class_swap_chain.html#a5c6aa26a95d96e3998af61416d80c926">SwapChain::init</a></div><div class="ttdeci">HRESULT init(Device device, HWND windowHandle, unsigned int width, unsigned int height)</div><div class="ttdoc">Inicializa el SwapChain configurando sus descriptores y vinculÃ¡ndolo a la ventana.</div><div class="ttdef"><b>Definition</b> <a href="_swap_chain_8cpp_source.html#l00034">SwapChain.cpp:34</a></div></div>
 <div class="ttc" id="aclass_swap_chain_html_ab3ae764944fda20c21c20f2a9f8b0a2d"><div class="ttname"><a href="class_swap_chain.html#ab3ae764944fda20c21c20f2a9f8b0a2d">SwapChain::SwapChain</a></div><div class="ttdeci">SwapChain()=default</div><div class="ttdoc">Constructor por defecto.</div></div>
-<div class="ttc" id="aclass_swap_chain_html_acf76c2a5728d45080c5362d39da2c1b8"><div class="ttname"><a href="class_swap_chain.html#acf76c2a5728d45080c5362d39da2c1b8">SwapChain::getSwapChain</a></div><div class="ttdeci">IDXGISwapChain * getSwapChain() const noexcept</div><div class="ttdoc">Obtiene el puntero directo al recurso IDXGISwapChain nativo.</div><div class="ttdef"><b>Definition</b> SwapChain.h:32</div></div>
-<div class="ttc" id="aclass_swap_chain_html_ae652f00c5f60c83bb3c1f15391105319"><div class="ttname"><a href="class_swap_chain.html#ae652f00c5f60c83bb3c1f15391105319">SwapChain::GetBuffer</a></div><div class="ttdeci">HRESULT GetBuffer(unsigned int Buffer, REFIID riid, void **ppSurface)</div><div class="ttdoc">Accede a uno de los buffers del SwapChain (generalmente el Back Buffer).</div><div class="ttdef"><b>Definition</b> SwapChain.cpp:107</div></div>
-<div class="ttc" id="aclass_swap_chain_html_ae719b57591fbf69f3e9447e2d7346243"><div class="ttname"><a href="class_swap_chain.html#ae719b57591fbf69f3e9447e2d7346243">SwapChain::ResizeBuffers</a></div><div class="ttdeci">HRESULT ResizeBuffers(unsigned int width, unsigned int height)</div><div class="ttdoc">Redimensiona los buffers del SwapChain, útil cuando la ventana cambia de tamaño.</div><div class="ttdef"><b>Definition</b> SwapChain.cpp:166</div></div>
-<div class="ttc" id="aclass_texture2_d_html"><div class="ttname"><a href="class_texture2_d.html">Texture2D</a></div><div class="ttdoc">Clase que encapsula una textura 2D en Direct3D 11.</div><div class="ttdef"><b>Definition</b> Texture2D.h:16</div></div>
+<div class="ttc" id="aclass_swap_chain_html_acf76c2a5728d45080c5362d39da2c1b8"><div class="ttname"><a href="class_swap_chain.html#acf76c2a5728d45080c5362d39da2c1b8">SwapChain::getSwapChain</a></div><div class="ttdeci">IDXGISwapChain * getSwapChain() const noexcept</div><div class="ttdoc">Obtiene el puntero directo al recurso IDXGISwapChain nativo.</div><div class="ttdef"><b>Definition</b> <a href="#l00032">SwapChain.h:32</a></div></div>
+<div class="ttc" id="aclass_swap_chain_html_ae652f00c5f60c83bb3c1f15391105319"><div class="ttname"><a href="class_swap_chain.html#ae652f00c5f60c83bb3c1f15391105319">SwapChain::GetBuffer</a></div><div class="ttdeci">HRESULT GetBuffer(unsigned int Buffer, REFIID riid, void **ppSurface)</div><div class="ttdoc">Accede a uno de los buffers del SwapChain (generalmente el Back Buffer).</div><div class="ttdef"><b>Definition</b> <a href="_swap_chain_8cpp_source.html#l00107">SwapChain.cpp:107</a></div></div>
+<div class="ttc" id="aclass_swap_chain_html_ae719b57591fbf69f3e9447e2d7346243"><div class="ttname"><a href="class_swap_chain.html#ae719b57591fbf69f3e9447e2d7346243">SwapChain::ResizeBuffers</a></div><div class="ttdeci">HRESULT ResizeBuffers(unsigned int width, unsigned int height)</div><div class="ttdoc">Redimensiona los buffers del SwapChain, Ãºtil cuando la ventana cambia de tamaÃ±o.</div><div class="ttdef"><b>Definition</b> <a href="_swap_chain_8cpp_source.html#l00166">SwapChain.cpp:166</a></div></div>
+<div class="ttc" id="aclass_texture2_d_html"><div class="ttname"><a href="class_texture2_d.html">Texture2D</a></div><div class="ttdoc">Clase que encapsula una textura 2D en Direct3D 11.</div><div class="ttdef"><b>Definition</b> <a href="_texture2_d_8h_source.html#l00015">Texture2D.h:16</a></div></div>
 <div class="ttc" id="aclass_texture2_d_html_a8ead868d2091effe12af24648571789d"><div class="ttname"><a href="class_texture2_d.html#a8ead868d2091effe12af24648571789d">Texture2D::operator=</a></div><div class="ttdeci">Texture2D &amp; operator=(const Texture2D &amp;)=delete</div></div>
 </div><!-- fragment --></div><!-- contents -->
-<!-- start footer part -->
-<hr class="footer"/><address class="footer"><small>
-Generated by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.18.0
-</small></address>
 </div><!-- doc-content -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="dir_5a1ebc351386c6a8a02c6bc6c09c13d1.html">GraficasComputacionales3D</a></li><li class="navelem"><a href="dir_13e439800e3d07f2a744ad0aa3a61855.html">Engine</a></li><li class="navelem"><a href="dir_c4c82202326019cc58e5a31da99d6516.html">include</a></li><li class="navelem"><a href="dir_b31b5a18a2e36e9ceb1d302a02691d3a.html">Rendering</a></li><li class="navelem"><a href="_swap_chain_8h.html">SwapChain.h</a></li>
+    <li class="footer">Generated by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.18.0 </li>
+  </ul>
+</div>
 </body>
 </html>

@@ -7,8 +7,12 @@
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
 <title>GraficasComputacionales3D: Class Members</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="dynsections.js"></script>
 <script type="text/javascript" src="codefolding.js"></script>
 <script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
 <script type="text/javascript" src="cookie.js"></script>
 <link href="search/search.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="search/searchdata.js"></script>
@@ -40,7 +44,7 @@ document.addEventListener('DOMContentLoaded', codefold.init);
 <script type="application/json" id="doxygen-config">
 {
   "relPath": "",
-  "generateTreeView": false,
+  "generateTreeView": true,
   "searchEngine": true,
   "serverBasedSearch": false,
   "disableIndex": false,
@@ -72,6 +76,19 @@ document.addEventListener('DOMContentLoaded', codefold.init);
   </ul>
 </div><!-- main-nav -->
 </div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded',() => { initNavTree('functions_u.html','',''); });
+</script>
+<div id="container">
 <div id="doc-content">
 <!-- window showing the filter options -->
 <div id="MSearchSelectWindow">
@@ -111,7 +128,7 @@ document.addEventListener('DOMContentLoaded', codefold.init);
 <li>Up&#160;:&#160;<a class="el" href="struct_direct_x_1_1_keyboard_1_1_state.html#a79f5f1e7eb331f4e6d0efbd3747bf9d4">DirectX::Keyboard::State</a>, <a class="el" href="class_direct_x_1_1_keyboard.html#a21dd19235a46fda68f9590e9640b5b7bab9c600e1a28d2d533d610d4f3057286a">DirectX::Keyboard</a>, <a class="el" href="struct_direct_x_1_1_simple_math_1_1_matrix.html#a3e5a1c7c87c23a46086207e203c265fc">DirectX::SimpleMath::Matrix</a>, <a class="el" href="struct_direct_x_1_1_simple_math_1_1_vector3.html#a32830f3ed0a138c565c3ef7b8ffc4aae">DirectX::SimpleMath::Vector3</a></li>
 <li>up&#160;:&#160;<a class="el" href="struct_direct_x_1_1_game_pad_1_1_d_pad.html#a6fa94b6ab4cf78a5c2662b7a9b932847">DirectX::GamePad::DPad</a></li>
 <li>Update()&#160;:&#160;<a class="el" href="struct_direct_x_1_1_audio_emitter.html#a266dcf737640ba5fc028bb85709eae10">DirectX::AudioEmitter</a>, <a class="el" href="class_audio_engine_1_1_impl.html#a196d8aa66b131dc37f579b40b616fb8f">DirectX::AudioEngine::Impl</a>, <a class="el" href="class_direct_x_1_1_audio_engine.html#a17c9dc191e73455db49807f4117e4c14">DirectX::AudioEngine</a>, <a class="el" href="struct_direct_x_1_1_audio_listener.html#a344af7420cc637e0a177ecfae310324d">DirectX::AudioListener</a>, <a class="el" href="class_direct_x_1_1_game_pad_1_1_button_state_tracker.html#a678a21f5af3777960d0a3844cb761adc">DirectX::GamePad::ButtonStateTracker</a>, <a class="el" href="class_direct_x_1_1_keyboard_1_1_keyboard_state_tracker.html#a8c76c50b8ea36c2b69052abff60b270b">DirectX::Keyboard::KeyboardStateTracker</a>, <a class="el" href="class_direct_x_1_1_mouse_1_1_button_state_tracker.html#ae42c5d730ae628e58e2cd24b087ce082">DirectX::Mouse::ButtonStateTracker</a></li>
-<li>update()&#160;:&#160;<a class="el" href="class_buffer.html#a246363f9412b48c01dd7a75d08c793ca">Buffer</a>, <a class="el" href="class_texture2_d.html#af69a03843afd0096068162e5ed99fd49">Texture2D</a></li>
+<li>update()&#160;:&#160;<a class="el" href="class_buffer.html#a246363f9412b48c01dd7a75d08c793ca">Buffer</a>, <a class="el" href="class_depth_stencil_view.html#aab6d96a774c5e88e7736e00cdc2f0929">DepthStencilView</a>, <a class="el" href="class_input_layout.html#ab88140b2eea4e96e9b5099f8ca15c29f">InputLayout</a>, <a class="el" href="class_rasterizer_state.html#aa0aaa159f1630af9c48c16c68f4539fa">RasterizerState</a>, <a class="el" href="class_render_target_view.html#a66cfea699bdc7ac4b4c3560e036f3263">RenderTargetView</a>, <a class="el" href="class_shader_program.html#a4eeb60684a692cb96ef155d5e11f4401">ShaderProgram</a>, <a class="el" href="class_texture2_d.html#af69a03843afd0096068162e5ed99fd49">Texture2D</a></li>
 <li>UpdateEffects()&#160;:&#160;<a class="el" href="class_direct_x_1_1_d_x11_1_1_model.html#a17d3091f89b9ef63268ab0a55732395b">DirectX::DX11::Model</a></li>
 <li>UpdatePrepared()&#160;:&#160;<a class="el" href="class_wave_bank_reader_1_1_impl.html#a8346f9a62338fd734672d89dc9cc6007">DirectX::WaveBankReader::Impl</a></li>
 <li>UpdateSubresource()&#160;:&#160;<a class="el" href="class_device_context.html#aaf442b96d4250a16b6b96c34147c22b1">DeviceContext</a></li>
@@ -120,10 +137,13 @@ document.addEventListener('DOMContentLoaded', codefold.init);
 <li>UVTransform&#160;:&#160;<a class="el" href="struct_v_s_d3_d_starter_1_1_material.html#a25d3c8a734ac3870bdc2f50cf11c2bf4">VSD3DStarter::Material</a></li>
 </ul>
 </div><!-- contents -->
-<!-- start footer part -->
-<hr class="footer"/><address class="footer"><small>
-Generated by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.18.0
-</small></address>
 </div><!-- doc-content -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="footer">Generated by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.18.0 </li>
+  </ul>
+</div>
 </body>
 </html>
