@@ -54,6 +54,12 @@
     <ClCompile Include="source\Rendering\RasterizerState.cpp">
       <Filter>Archivos de origen\Rendering</Filter>
     </ClCompile>
+    <ClCompile Include="source\Rendering\InputLayout.cpp">
+      <Filter>Archivos de origen\Rendering</Filter>
+    </ClCompile>
+    <ClCompile Include="source\Rendering\ShaderProgram.cpp">
+      <Filter>Archivos de origen\Rendering</Filter>
+    </ClCompile>
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="include\Engine\Api.h">

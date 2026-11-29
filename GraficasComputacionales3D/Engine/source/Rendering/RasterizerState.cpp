@@ -1,7 +1,15 @@
+/**
+ * @file RasterizerState.cpp
+ * @brief Implementación de los métodos de la clase RasterizerState.
+ */
+
 #include "Rendering/RasterizerState.h"
 #include "Rendering/Device.h"
 #include "Rendering/DeviceContext.h"
 
+ /**
+  * @brief Crea un ID3D11RasterizerState con la configuración estándar por defecto.
+  */
 HRESULT
 RasterizerState::init(Device& device) {
   if (!device.getDevice()) {
@@ -29,6 +37,9 @@ RasterizerState::init(Device& device) {
   return hr;
 }
 
+/**
+ * @brief Crea un ID3D11RasterizerState usando los parámetros de relleno, descarte y recorte especificados.
+ */
 HRESULT
 RasterizerState::init(Device& device, D3D11_FILL_MODE fill, D3D11_CULL_MODE cull,
   bool frontCCW, bool depthClip) {
@@ -51,11 +62,16 @@ RasterizerState::init(Device& device, D3D11_FILL_MODE fill, D3D11_CULL_MODE cull
   return hr;
 }
 
+/**
+ * @brief Actualización por cuadro (sin implementación actual).
+ */
 void
 RasterizerState::update() {
-  // Vacío por ahora
 }
 
+/**
+ * @brief Enlaza el estado de rasterizado al contexto de dispositivo actual.
+ */
 void
 RasterizerState::render(DeviceContext& deviceContext) {
   if (!m_RasterizerState) {
@@ -65,6 +81,9 @@ RasterizerState::render(DeviceContext& deviceContext) {
   deviceContext.RSSetState(m_RasterizerState);
 }
 
+/**
+ * @brief Libera de forma segura el puntero COM del RasterizerState.
+ */
 void
 RasterizerState::destroy() {
   SafeRelease(m_RasterizerState);

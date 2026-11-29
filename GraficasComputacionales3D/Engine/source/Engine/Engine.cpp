@@ -12,13 +12,14 @@
 #include <Rendering/RenderTargetView.h>
 #include <Rendering/DepthStencilView.h>
 #include <Rendering/RasterizerState.h>
+#include <Rendering/ShaderProgram.h>
 
  /**
   * @struct Engine::Implementation
   * @brief Estructura privada de implementación que encapsula todos los recursos e interfaces de Direct3D 11.
   */
 struct
-Engine::Implementation {
+  Engine::Implementation {
   /**
    * @struct TransformBuffer
    * @brief Estructura alineada a 16 bytes para pasar matrices de transformación al CBuffer de la GPU.
@@ -33,143 +34,44 @@ Engine::Implementation {
   std::uint32_t width = 0;  /**< Ancho del área cliente. */
   std::uint32_t height = 0; /**< Alto del área cliente. */
 
-  Device device; /**< Dispositivo DirectX 11 para crear recursos. */
-  // ID3D11Device* device = nullptr;                  
-
-  DeviceContext context; /**< Contexto de comandos de dibujado en la GPU. */
-  // ID3D11DeviceContext* context = nullptr;             
-
-  SwapChain swapChain; /**< Cadena de intercambio para el doble búfer. */
-  // IDXGISwapChain* swapChain = nullptr;                
-
-  RenderTargetView renderTarget;
-  // ID3D11RenderTargetView* renderTarget = nullptr;     /**< Vista del búfer de color principal. */
-
-  Texture2D depthStencilBuffer; /**< Textura para el búfer de profundidad. */
-  // ID3D11Texture2D* depthStencilBuffer = nullptr;      
-
-  DepthStencilView depthStencilView;
-  // ID3D11DepthStencilView* depthStencilView = nullptr;  /**< Vista del búfer de profundidad y stencil. */
-
-  Buffer vertexBuffer; /**< Búfer de vértices del cubo en VRAM. */
-  // ID3D11Buffer* vertexBuffer = nullptr;    
-
-  Buffer indexBuffer; /**< Búfer de índices del cubo en VRAM. */
-  // ID3D11Buffer* indexBuffer = nullptr;     
-
+  Device device;                      /**< Dispositivo DirectX 11 para crear recursos. */
+  DeviceContext context;              /**< Contexto de comandos de dibujado en la GPU. */
+  SwapChain swapChain;                /**< Cadena de intercambio para el doble búfer. */
+  RenderTargetView renderTarget;      /**< Vista del búfer de color principal. */
+  Texture2D depthStencilBuffer;       /**< Textura para el búfer de profundidad. */
+  DepthStencilView depthStencilView;  /**< Vista del búfer de profundidad y stencil. */
+  Buffer vertexBuffer;                /**< Búfer de vértices del cubo en VRAM. */
+  Buffer indexBuffer;                 /**< Búfer de índices del cubo en VRAM. */
   ID3D11Buffer* transformBuffer = nullptr; /**< Búfer constante de transformaciones (WVP). */
-
-  RasterizerState rasterizerState;
-  // ID3D11RasterizerState* rasterizerState = nullptr; /**< Configuración del modo de rasterizado. */
+  RasterizerState rasterizerState;    /**< Configuración del modo de rasterizado. */
+  ShaderProgram shaderProgram;        /**< Programa de shaders (Vertex, Pixel e InputLayout). */
 
   std::chrono::steady_clock::time_point startTime{}; /**< Marca de tiempo inicial para calcular la rotación en animación. */
-
-  ID3D11VertexShader* vertexShader = nullptr; /**< Shader de vértices compilado. */
-  ID3D11PixelShader* pixelShader = nullptr;   /**< Shader de píxeles compilado. */
-  ID3D11InputLayout* inputLayout = nullptr;   /**< Formato de los datos de entrada de los vértices. */
-
-  /**
-   * @brief Compila un archivo HLSL a código de máquina interpretable por la GPU.
-   *
-   * @param filename Ruta al archivo del shader.
-   * @param entryPoint Nombre de la función principal dentro del shader.
-   * @param shaderModel Versión del perfil del shader (ej. "vs_5_0", "ps_5_0").
-   * @param shaderBlob Puntero que recibirá el bloque de código compilado en memoria.
-   * @return true si la compilación fue exitosa, false en caso de error.
-   */
-  static bool
-  CompileShader(const wchar_t* filename, const char* entryPoint,
-                const char* shaderModel, ID3DBlob** shaderBlob) noexcept {
-    if (!filename || !entryPoint || !shaderModel || !shaderBlob) {
-      return false;
-    }
-
-    *shaderBlob = nullptr;
-
-    UINT compileFlags = D3DCOMPILE_ENABLE_STRICTNESS;
-
-#ifdef _DEBUG
-    compileFlags |= D3DCOMPILE_DEBUG;
-    compileFlags |= D3DCOMPILE_SKIP_OPTIMIZATION;
-#else
-    compileFlags |= D3DCOMPILE_OPTIMIZATION_LEVEL3;
-#endif
-
-    ID3DBlob*
-      errors = nullptr;
-
-    const HRESULT
-      result = D3DCompileFromFile(
-        filename,
-        nullptr,
-        D3D_COMPILE_STANDARD_FILE_INCLUDE,
-        entryPoint,
-        shaderModel,
-        compileFlags,
-        0,
-        shaderBlob,
-        &errors
-      );
-
-    if (errors) {
-      OutputDebugStringA(
-        static_cast<const char*>(
-          errors->GetBufferPointer()
-          )
-      );
-
-      SafeRelease(errors);
-    }
-
-    if (FAILED(result)) {
-      SafeRelease(*shaderBlob);
-      return false;
-    }
-
-    return true;
-  }
 
   /**
    * @brief Libera ordenadamente todos los recursos de Direct3D 11 creados en memoria/GPU.
    */
   void
-  ReleaseResources() noexcept {
-    // if (context) {
-      // context->ClearState();
-      // context->Flush();
-    // }
-
+    ReleaseResources() noexcept {
     rasterizerState.destroy();
-    // SafeRelease(rasterizerState);
     SafeRelease(transformBuffer);
     indexBuffer.destroy();
-    // SafeRelease(indexBuffer);
     vertexBuffer.destroy();
-    // SafeRelease(vertexBuffer);
 
-    SafeRelease(inputLayout);
-    SafeRelease(pixelShader);
-    SafeRelease(vertexShader);
+    shaderProgram.destroy();
 
     depthStencilView.destroy();
-    // SafeRelease(depthStencilView);
     depthStencilBuffer.destroy();
-    // SafeRelease(depthStencilBuffer);
     renderTarget.destroy();
-    // SafeRelease(renderTarget);
 
     swapChain.destroy();
-    // SafeRelease(swapChain);
     context.destroy();
-    // SafeRelease(context);
     device.destroy();
-    // SafeRelease(device);
 
     window = nullptr;
     width = 0;
     height = 0;
   }
-
 };
 
 /**
@@ -243,37 +145,21 @@ Engine::Initialize(void* nativeWindow, std::uint32_t width, std::uint32_t height
   D3D_FEATURE_LEVEL
     selectedFeatureLevel{};
 
-  HRESULT result = D3D11CreateDeviceAndSwapChain(
-    nullptr,
-    D3D_DRIVER_TYPE_HARDWARE,
-    nullptr,
-    0,
-    featureLevels,
-    ARRAYSIZE(featureLevels),
-    D3D11_SDK_VERSION,
-    &swapChainDescription,
-    engine.swapChain.getSwapChainAdress(),
-    engine.device.getDeviceAdress(),
-    &selectedFeatureLevel,
-    engine.context.getDeviceContextAdress()
-  );
+  HRESULT result = D3D11CreateDeviceAndSwapChain(nullptr, D3D_DRIVER_TYPE_HARDWARE, nullptr,
+    0, featureLevels, ARRAYSIZE(featureLevels), D3D11_SDK_VERSION, &swapChainDescription,
+    engine.swapChain.getSwapChainAdress(), engine.device.getDeviceAdress(),
+    &selectedFeatureLevel, engine.context.getDeviceContextAdress());
 
   // Si falla la GPU física, utiliza el rasterizador por software de Windows (WARP).
   if (FAILED(result)) {
     engine.swapChain.destroy();
-    // SafeRelease(engine.swapChain);
     engine.context.destroy();
-    // SafeRelease(engine.context);
     engine.device.destroy();
-    // SafeRelease(engine.device);
 
     result = D3D11CreateDeviceAndSwapChain(nullptr, D3D_DRIVER_TYPE_WARP, nullptr, 0,
-                                           featureLevels, ARRAYSIZE(featureLevels),
-                                           D3D11_SDK_VERSION, &swapChainDescription,
-                                           engine.swapChain.getSwapChainAdress(),
-                                           engine.device.getDeviceAdress(),
-                                           &selectedFeatureLevel,
-                                           engine.context.getDeviceContextAdress());
+      featureLevels, ARRAYSIZE(featureLevels), D3D11_SDK_VERSION, &swapChainDescription,
+      engine.swapChain.getSwapChainAdress(), engine.device.getDeviceAdress(),
+      &selectedFeatureLevel, engine.context.getDeviceContextAdress());
   }
 
   if (FAILED(result)) {
@@ -301,8 +187,8 @@ Engine::Initialize(void* nativeWindow, std::uint32_t width, std::uint32_t height
   }
 
   result = engine.depthStencilBuffer.init(engine.device, engine.width, engine.height,
-                                          DXGI_FORMAT_D24_UNORM_S8_UINT,
-                                          D3D11_BIND_DEPTH_STENCIL);
+    DXGI_FORMAT_D24_UNORM_S8_UINT,
+    D3D11_BIND_DEPTH_STENCIL);
 
   if (FAILED(result)) {
     engine.ReleaseResources();
@@ -317,83 +203,26 @@ Engine::Initialize(void* nativeWindow, std::uint32_t width, std::uint32_t height
     return false;
   }
 
-  D3D11_VIEWPORT
-  viewport{};
-
+  D3D11_VIEWPORT viewport{};
   viewport.TopLeftX = 0.0f;
   viewport.TopLeftY = 0.0f;
-
-  viewport.Width =
-    static_cast<float>(engine.width);
-
-  viewport.Height =
-    static_cast<float>(engine.height);
-
+  viewport.Width = static_cast<float>(engine.width);
+  viewport.Height = static_cast<float>(engine.height);
   viewport.MinDepth = 0.0f;
   viewport.MaxDepth = 1.0f;
 
-  engine.context.RSSetViewports(
-    1,
-    &viewport
-  );
+  engine.context.RSSetViewports(1, &viewport);
 
-  ID3DBlob*
-  vertexShaderBlob = nullptr;
-  ID3DBlob*
-  pixelShaderBlob = nullptr;
-
-  if (!Implementation::CompileShader(L"shaders\\Cube.hlsl", "VSMain", "vs_5_0",
-                                     &vertexShaderBlob)) {
-    engine.ReleaseResources();
-    return false;
-  }
-
-  if (!Implementation::CompileShader(L"shaders\\Cube.hlsl", "PSMain", "ps_5_0",
-                                     &pixelShaderBlob)) {
-    SafeRelease(vertexShaderBlob);
-    engine.ReleaseResources();
-    return false;
-  }
-
-  result = engine.device.CreateVertexShader(vertexShaderBlob->GetBufferPointer(),
-                                            vertexShaderBlob->GetBufferSize(),
-                                            nullptr, &engine.vertexShader);
-
-  if (FAILED(result)) {
-    SafeRelease(pixelShaderBlob);
-    SafeRelease(vertexShaderBlob);
-    engine.ReleaseResources();
-    return false;
-  }
-
-  result = engine.device.CreatePixelShader(pixelShaderBlob->GetBufferPointer(),
-                                           pixelShaderBlob->GetBufferSize(),
-                                           nullptr, &engine.pixelShader);
-
-  if (FAILED(result)) {
-    SafeRelease(pixelShaderBlob);
-    SafeRelease(vertexShaderBlob);
-    engine.ReleaseResources();
-    return false;
-  }
-
-  constexpr D3D11_INPUT_ELEMENT_DESC
-  inputElements[]{
-    {"POSITION", 0, DXGI_FORMAT_R32G32B32_FLOAT, 0,
-    static_cast<UINT>(offsetof(Vertex, position)),
-    D3D11_INPUT_PER_VERTEX_DATA, 0},
-  {"COLOR", 0, DXGI_FORMAT_R32G32B32A32_FLOAT, 0,
-  static_cast<UINT>(offsetof(Vertex, color)),
-  D3D11_INPUT_PER_VERTEX_DATA, 0}
+  std::vector<D3D11_INPUT_ELEMENT_DESC> layout = {
+    { "POSITION", 0, DXGI_FORMAT_R32G32B32_FLOAT, 0,
+      static_cast<UINT>(offsetof(Vertex, position)),
+      D3D11_INPUT_PER_VERTEX_DATA, 0 },
+    { "COLOR", 0, DXGI_FORMAT_R32G32B32A32_FLOAT, 0,
+      static_cast<UINT>(offsetof(Vertex, color)),
+      D3D11_INPUT_PER_VERTEX_DATA, 0 }
   };
 
-  result = engine.device.CreateInputLayout(inputElements, ARRAYSIZE(inputElements),
-                                           vertexShaderBlob->GetBufferPointer(),
-                                           vertexShaderBlob->GetBufferSize(),
-                                           &engine.inputLayout);
-
-  SafeRelease(pixelShaderBlob);
-  SafeRelease(vertexShaderBlob);
+  result = engine.shaderProgram.init(engine.device, "shaders\\Cube.hlsl", layout);
 
   if (FAILED(result)) {
     engine.ReleaseResources();
@@ -440,14 +269,9 @@ Engine::Initialize(void* nativeWindow, std::uint32_t width, std::uint32_t height
   };
 
   D3D11_BUFFER_DESC vertexBufferDescription{};
-
-  vertexBufferDescription.ByteWidth =
-    static_cast<UINT>(sizeof(vertices));
-
+  vertexBufferDescription.ByteWidth = static_cast<UINT>(sizeof(vertices));
   vertexBufferDescription.Usage = D3D11_USAGE_IMMUTABLE;
-
   vertexBufferDescription.BindFlags = D3D11_BIND_VERTEX_BUFFER;
-
   vertexBufferDescription.CPUAccessFlags = 0;
   vertexBufferDescription.MiscFlags = 0;
   vertexBufferDescription.StructureByteStride = 0;
@@ -467,7 +291,7 @@ Engine::Initialize(void* nativeWindow, std::uint32_t width, std::uint32_t height
   }
 
   constexpr
-  std::uint16_t indices[]{
+    std::uint16_t indices[]{
     // Frente
     0, 1, 2,
     0, 2, 3,
@@ -494,11 +318,8 @@ Engine::Initialize(void* nativeWindow, std::uint32_t width, std::uint32_t height
   };
 
   D3D11_BUFFER_DESC indexBufferDescription{};
-
   indexBufferDescription.ByteWidth = static_cast<UINT>(sizeof(indices));
-
   indexBufferDescription.Usage = D3D11_USAGE_IMMUTABLE;
-
   indexBufferDescription.BindFlags = D3D11_BIND_INDEX_BUFFER;
 
   D3D11_SUBRESOURCE_DATA indexData{};
@@ -512,11 +333,8 @@ Engine::Initialize(void* nativeWindow, std::uint32_t width, std::uint32_t height
   }
 
   D3D11_BUFFER_DESC transformBufferDescription{};
-
   transformBufferDescription.ByteWidth = sizeof(Implementation::TransformBuffer);
-
   transformBufferDescription.Usage = D3D11_USAGE_DEFAULT;
-
   transformBufferDescription.BindFlags = D3D11_BIND_CONSTANT_BUFFER;
 
   result = engine.device.CreateBuffer(&transformBufferDescription, nullptr,
@@ -526,14 +344,6 @@ Engine::Initialize(void* nativeWindow, std::uint32_t width, std::uint32_t height
     engine.ReleaseResources();
     return false;
   }
-
-  D3D11_RASTERIZER_DESC rasterizerDescription{};
-
-  rasterizerDescription.FillMode = D3D11_FILL_SOLID;
-
-  rasterizerDescription.CullMode = D3D11_CULL_NONE;
-
-  rasterizerDescription.DepthClipEnable = TRUE;
 
   result = engine.rasterizerState.init(engine.device, D3D11_FILL_SOLID, D3D11_CULL_NONE,
     false, true);
@@ -568,18 +378,18 @@ Engine::Render() noexcept {
     !engine.depthStencilView.getDepthStencilView() ||
     !engine.vertexBuffer.getBuffer() ||
     !engine.transformBuffer ||
-    !engine.inputLayout ||
-    !engine.vertexShader ||
-    !engine.pixelShader) {
+    !engine.shaderProgram.m_VertexShader ||
+    !engine.shaderProgram.m_PixelShader ||
+    !engine.shaderProgram.m_InputLayout.getInputLayout()) {
     return;
   }
 
   constexpr float
-  clearColor[]{
-      0.03f,
-      0.04f,
-      0.08f,
-      1.0f
+    clearColor[]{
+        0.03f,
+        0.04f,
+        0.08f,
+        1.0f
   };
 
   ID3D11RenderTargetView* rtv = engine.renderTarget.getRenderTargetView();
@@ -591,7 +401,7 @@ Engine::Render() noexcept {
     D3D11_CLEAR_DEPTH | D3D11_CLEAR_STENCIL, 1.0f, 0);
 
   const auto
-  currentTime = std::chrono::steady_clock::now();
+    currentTime = std::chrono::steady_clock::now();
 
   const float elapsedSeconds = std::chrono::duration<float>
     (currentTime - engine.startTime).count();
@@ -599,58 +409,50 @@ Engine::Render() noexcept {
   using namespace DirectX;
 
   const XMMATRIX
-  world = XMMatrixRotationX(elapsedSeconds * 0.4f) *
-  XMMatrixRotationY(elapsedSeconds * 0.8f);
+    world = XMMatrixRotationX(elapsedSeconds * 0.4f) *
+    XMMatrixRotationY(elapsedSeconds * 0.8f);
 
   const XMVECTOR
-  cameraPosition = XMVectorSet(0.0f, 1.5f, -5.0f, 1.0f);
+    cameraPosition = XMVectorSet(0.0f, 1.5f, -5.0f, 1.0f);
 
   const XMVECTOR
-  cameraTarget = XMVectorSet(0.0f, 0.0f, 0.0f, 1.0f);
+    cameraTarget = XMVectorSet(0.0f, 0.0f, 0.0f, 1.0f);
 
   const XMVECTOR
-  cameraUp = XMVectorSet(0.0f, 1.0f, 0.0f, 0.0f);
+    cameraUp = XMVectorSet(0.0f, 1.0f, 0.0f, 0.0f);
 
   const XMMATRIX
-  view = XMMatrixLookAtLH(cameraPosition, cameraTarget, cameraUp);
+    view = XMMatrixLookAtLH(cameraPosition, cameraTarget, cameraUp);
 
   const float
-  aspectRatio = static_cast<float>(engine.width) /
-  static_cast<float>(engine.height);
+    aspectRatio = static_cast<float>(engine.width) /
+    static_cast<float>(engine.height);
 
   const XMMATRIX
-  projection = XMMatrixPerspectiveFovLH(XM_PIDIV4, aspectRatio, 0.1f, 100.0f);
+    projection = XMMatrixPerspectiveFovLH(XM_PIDIV4, aspectRatio, 0.1f, 100.0f);
 
   Implementation::TransformBuffer transform{};
 
   XMStoreFloat4x4(&transform.worldViewProjection,
-  XMMatrixTranspose(world * view * projection));
+    XMMatrixTranspose(world * view * projection));
 
   engine.context.UpdateSubresource(engine.transformBuffer, 0, nullptr, &transform, 0, 0);
 
-  constexpr UINT
-  stride = sizeof(Vertex);
+  constexpr UINT stride = sizeof(Vertex);
+  constexpr UINT offset = 0;
 
-  constexpr UINT
-  offset = 0;
-
-  // Extraemos el puntero nativo y lo pasamos como arreglo de 1 elemento
   ID3D11Buffer* vbs[] = { engine.vertexBuffer.getBuffer() };
   engine.context.IASetVertexBuffers(0, 1, vbs, &stride, &offset);
 
   engine.context.IASetIndexBuffer(engine.indexBuffer.getBuffer(), DXGI_FORMAT_R16_UINT, 0);
 
-  engine.context.IASetInputLayout(engine.inputLayout);
-
   engine.context.IASetPrimitiveTopology(D3D10_PRIMITIVE_TOPOLOGY_TRIANGLELIST);
 
   engine.rasterizerState.render(engine.context);
 
-  engine.context.VSSetShader(engine.vertexShader, nullptr, 0);
+  engine.shaderProgram.render(engine.context);
 
   engine.context.VSSetConstantBuffers(0, 1, &engine.transformBuffer);
-
-  engine.context.PSSetShader(engine.pixelShader, nullptr, 0);
 
   engine.context.DrawIndexed(36, 0, 0);
 

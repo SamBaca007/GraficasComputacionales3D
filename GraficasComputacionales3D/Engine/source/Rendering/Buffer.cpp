@@ -174,7 +174,7 @@ Buffer::render(DeviceContext& deviceContext,
     deviceContext.getDeviceContext()->IASetIndexBuffer(m_buffer, format, m_offset);
     break;
   default:
-    ERROR("Buffer", "render", "Unsupportes BindFlag"); // Nota: Tienes un pequeño typo en el error original ("Unsupportes"). Lo dejé igual para respetar tu código base.
+    ERROR("Buffer", "render", "Unsupported BindFlag"); 
     break;
   }
 }

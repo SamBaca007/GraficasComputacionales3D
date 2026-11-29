@@ -233,7 +233,9 @@
     <ClCompile Include="source\Rendering\DepthStencilView.cpp" />
     <ClCompile Include="source\Rendering\Device.cpp" />
     <ClCompile Include="source\Rendering\DeviceContext.cpp" />
+    <ClCompile Include="source\Rendering\InputLayout.cpp" />
     <ClCompile Include="source\Rendering\RasterizerState.cpp" />
+    <ClCompile Include="source\Rendering\ShaderProgram.cpp" />
     <ClCompile Include="source\Rendering\SwapChain.cpp" />
     <ClCompile Include="source\Rendering\Texture2D.cpp" />
   </ItemGroup>
