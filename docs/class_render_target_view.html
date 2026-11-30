@@ -134,8 +134,8 @@ Public Member Functions</h2></td></tr>
 <tr class="memdesc:a66cfea699bdc7ac4b4c3560e036f3263"><td class="mdescLeft">&#160;</td><td class="mdescRight">Actualiza el estado interno del <a class="el" href="class_render_target_view.html" title="Encapsula un recurso ID3D11RenderTargetView para enlazar y limpiar búferes de color en la GPU.">RenderTargetView</a> (reservado para uso futuro).  <br /></td></tr>
 <tr class="memitem:ad9ac3fccde4a7428aa872359a73cd78b" id="r_ad9ac3fccde4a7428aa872359a73cd78b"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#ad9ac3fccde4a7428aa872359a73cd78b">render</a> (<a class="el" href="class_device_context.html">DeviceContext</a> &amp;deviceContext, <a class="el" href="class_depth_stencil_view.html">DepthStencilView</a> &amp;depthStencilView, unsigned int numViews, const float ClearColor[4])</td></tr>
 <tr class="memdesc:ad9ac3fccde4a7428aa872359a73cd78b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Limpia el destino de renderizado con un color dado y lo enlaza junto con el <a class="el" href="class_depth_stencil_view.html" title="Encapsula un recurso ID3D11DepthStencilView para controlar las pruebas de profundidad y stencil en la...">DepthStencilView</a>.  <br /></td></tr>
-<tr class="memitem:a5e053b963c38f91d83e8db70bd1dab55" id="r_a5e053b963c38f91d83e8db70bd1dab55"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a5e053b963c38f91d83e8db70bd1dab55">render</a> (<a class="el" href="class_device_context.html">DeviceContext</a> &amp;deviceContext, unsigned int numViews)</td></tr>
-<tr class="memdesc:a5e053b963c38f91d83e8db70bd1dab55"><td class="mdescLeft">&#160;</td><td class="mdescRight">Enlaza la vista de renderizado a la etapa Output-Merger sin un <a class="el" href="class_depth_stencil_view.html" title="Encapsula un recurso ID3D11DepthStencilView para controlar las pruebas de profundidad y stencil en la...">DepthStencilView</a>.  <br /></td></tr>
+<tr class="memitem:a9315dfd6ebb326b9e9e50a8345669f86" id="r_a9315dfd6ebb326b9e9e50a8345669f86"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a9315dfd6ebb326b9e9e50a8345669f86">render</a> (<a class="el" href="class_device_context.html">DeviceContext</a> &amp;deviceContext, int numViews)</td></tr>
+<tr class="memdesc:a9315dfd6ebb326b9e9e50a8345669f86"><td class="mdescLeft">&#160;</td><td class="mdescRight">Enlaza la vista de renderizado a la etapa Output-Merger sin un <a class="el" href="class_depth_stencil_view.html" title="Encapsula un recurso ID3D11DepthStencilView para controlar las pruebas de profundidad y stencil en la...">DepthStencilView</a>.  <br /></td></tr>
 <tr class="memitem:a0fe752cbf45bf52913494fc734aa2c69" id="r_a0fe752cbf45bf52913494fc734aa2c69"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a0fe752cbf45bf52913494fc734aa2c69">destroy</a> ()</td></tr>
 <tr class="memdesc:a0fe752cbf45bf52913494fc734aa2c69"><td class="mdescLeft">&#160;</td><td class="mdescRight">Libera el recurso ID3D11RenderTargetView en memoria de la GPU.  <br /></td></tr>
 <tr class="memitem:ad633d9c26f6ac4b44918dd4a3a69c8f8" id="r_ad633d9c26f6ac4b44918dd4a3a69c8f8"><td class="memItemLeft">ID3D11RenderTargetView *&#160;</td><td class="memItemRight"><a class="el" href="#ad633d9c26f6ac4b44918dd4a3a69c8f8">getRenderTargetView</a> () const</td></tr>
@@ -219,7 +219,7 @@ Public Member Functions</h2></td></tr>
 <p>Libera el recurso ID3D11RenderTargetView en memoria de la GPU. </p>
 <p>Libera de forma segura el puntero COM del <a class="el" href="class_render_target_view.html" title="Encapsula un recurso ID3D11RenderTargetView para enlazar y limpiar búferes de color en la GPU.">RenderTargetView</a>. </p>
 
-<p class="definition">Definition at line <a class="el" href="_render_target_view_8cpp_source.html#l00151">151</a> of file <a class="el" href="_render_target_view_8cpp_source.html">RenderTargetView.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_render_target_view_8cpp_source.html#l00160">160</a> of file <a class="el" href="_render_target_view_8cpp_source.html">RenderTargetView.cpp</a>.</p>
 
 </div>
 </div>
@@ -249,7 +249,7 @@ Public Member Functions</h2></td></tr>
 <p>Obtiene el puntero nativo de Direct3D 11 a la vista de destino de renderizado. </p>
 <dl class="section return"><dt>Returns</dt><dd>Puntero a ID3D11RenderTargetView, o nullptr si no ha sido inicializado. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="_render_target_view_8h_source.html#l00106">106</a> of file <a class="el" href="_render_target_view_8h_source.html">RenderTargetView.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_render_target_view_8h_source.html#l00114">114</a> of file <a class="el" href="_render_target_view_8h_source.html">RenderTargetView.h</a>.</p>
 
 </div>
 </div>
@@ -289,7 +289,7 @@ Public Member Functions</h2></td></tr>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>S_OK si la creación fue exitosa, o un código de error HRESULT en caso contrario. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="_render_target_view_8cpp_source.html#l00090">90</a> of file <a class="el" href="_render_target_view_8cpp_source.html">RenderTargetView.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_render_target_view_8cpp_source.html#l00094">94</a> of file <a class="el" href="_render_target_view_8cpp_source.html">RenderTargetView.cpp</a>.</p>
 
 </div>
 </div>
@@ -375,7 +375,7 @@ Public Member Functions</h2></td></tr>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>S_OK si la creación fue exitosa, o un código de error HRESULT en caso contrario. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="_render_target_view_8cpp_source.html#l00052">52</a> of file <a class="el" href="_render_target_view_8cpp_source.html">RenderTargetView.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_render_target_view_8cpp_source.html#l00054">54</a> of file <a class="el" href="_render_target_view_8cpp_source.html">RenderTargetView.cpp</a>.</p>
 
 </div>
 </div>
@@ -420,12 +420,12 @@ Public Member Functions</h2></td></tr>
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="_render_target_view_8cpp_source.html#l00113">113</a> of file <a class="el" href="_render_target_view_8cpp_source.html">RenderTargetView.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_render_target_view_8cpp_source.html#l00119">119</a> of file <a class="el" href="_render_target_view_8cpp_source.html">RenderTargetView.cpp</a>.</p>
 
 </div>
 </div>
-<a id="a5e053b963c38f91d83e8db70bd1dab55" name="a5e053b963c38f91d83e8db70bd1dab55"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a5e053b963c38f91d83e8db70bd1dab55">&#9670;&#160;</a></span>render() <span class="overload">[2/2]</span></h2>
+<a id="a9315dfd6ebb326b9e9e50a8345669f86" name="a9315dfd6ebb326b9e9e50a8345669f86"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9315dfd6ebb326b9e9e50a8345669f86">&#9670;&#160;</a></span>render() <span class="overload">[2/2]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -438,13 +438,12 @@ Public Member Functions</h2></td></tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">unsigned int</td>          <td class="paramname"><span class="paramname"><em>numViews</em></span>&#160;)</td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>numViews</em></span>&#160;)</td>
         </tr>
       </table>
 </div><div class="memdoc">
 
 <p>Enlaza la vista de renderizado a la etapa Output-Merger sin un <a class="el" href="class_depth_stencil_view.html" title="Encapsula un recurso ID3D11DepthStencilView para controlar las pruebas de profundidad y stencil en la...">DepthStencilView</a>. </p>
-<p>Asigna el Render Target en la etapa Output-Merger sin búfer de profundidad.</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramname">deviceContext</td><td>Contexto de dispositivo donde se ejecutarán los comandos. </td></tr>
@@ -452,8 +451,6 @@ Public Member Functions</h2></td></tr>
   </table>
   </dd>
 </dl>
-
-<p class="definition">Definition at line <a class="el" href="_render_target_view_8cpp_source.html#l00134">134</a> of file <a class="el" href="_render_target_view_8cpp_source.html">RenderTargetView.cpp</a>.</p>
 
 </div>
 </div>
@@ -475,7 +472,7 @@ Public Member Functions</h2></td></tr>
 <p>Actualiza el estado interno del <a class="el" href="class_render_target_view.html" title="Encapsula un recurso ID3D11RenderTargetView para enlazar y limpiar búferes de color en la GPU.">RenderTargetView</a> (reservado para uso futuro). </p>
 <p>Actualización por cuadro (sin implementación actual). </p>
 
-<p class="definition">Definition at line <a class="el" href="_render_target_view_8cpp_source.html#l00106">106</a> of file <a class="el" href="_render_target_view_8cpp_source.html">RenderTargetView.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_render_target_view_8cpp_source.html#l00112">112</a> of file <a class="el" href="_render_target_view_8cpp_source.html">RenderTargetView.cpp</a>.</p>
 
 </div>
 </div>

@@ -122,138 +122,145 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('_render_target
 <div class="line"><a id="l00011" name="l00011"></a><span class="lineno">   11</span></div>
 <div class="line"><a id="l00015" name="l00015"></a><span class="lineno">   15</span>HRESULT</div>
 <div class="foldopen" id="foldopen00016" data-start="{" data-end="}">
-<div class="line"><a id="l00016" name="l00016"></a><span class="lineno"><a class="line" href="class_render_target_view.html#add5e737ffa7f128b92c699199fc10f29">   16</a></span><a class="code hl_function" href="class_render_target_view.html#add5e737ffa7f128b92c699199fc10f29">RenderTargetView::init</a>(<a class="code hl_class" href="class_device.html">Device</a>&amp; device, <a class="code hl_class" href="class_texture2_d.html">Texture2D</a>&amp; backBuffer, DXGI_FORMAT Format) {</div>
-<div class="line"><a id="l00017" name="l00017"></a><span class="lineno">   17</span>  <span class="keywordflow">if</span> (!device.<a class="code hl_function" href="class_device.html#a5a8f488c1070f5a8b7274872b0526d22">getDevice</a>()) {</div>
-<div class="line"><a id="l00018" name="l00018"></a><span class="lineno">   18</span>    <a class="code hl_define" href="_prerequisites_8h.html#ab5d83f25f2317ec67a651392ed1ac091">ERROR</a>(<span class="stringliteral">&quot;RenderTargetView&quot;</span>, <span class="stringliteral">&quot;init&quot;</span>, <span class="stringliteral">&quot;Device is nullptr.&quot;</span>);</div>
-<div class="line"><a id="l00019" name="l00019"></a><span class="lineno">   19</span>    <span class="keywordflow">return</span> E_POINTER;</div>
-<div class="line"><a id="l00020" name="l00020"></a><span class="lineno">   20</span>  }</div>
-<div class="line"><a id="l00021" name="l00021"></a><span class="lineno">   21</span> </div>
-<div class="line"><a id="l00022" name="l00022"></a><span class="lineno">   22</span>  <span class="keywordflow">if</span> (!backBuffer.<a class="code hl_function" href="class_texture2_d.html#afad1554c198bf211131bce9864508f44">getTexture</a>()) {</div>
-<div class="line"><a id="l00023" name="l00023"></a><span class="lineno">   23</span>    <a class="code hl_define" href="_prerequisites_8h.html#ab5d83f25f2317ec67a651392ed1ac091">ERROR</a>(<span class="stringliteral">&quot;RenderTargetView&quot;</span>, <span class="stringliteral">&quot;init&quot;</span>, <span class="stringliteral">&quot;Texture is nullptr.&quot;</span>);</div>
-<div class="line"><a id="l00024" name="l00024"></a><span class="lineno">   24</span>    <span class="keywordflow">return</span> E_POINTER;</div>
-<div class="line"><a id="l00025" name="l00025"></a><span class="lineno">   25</span>  }</div>
-<div class="line"><a id="l00026" name="l00026"></a><span class="lineno">   26</span> </div>
-<div class="line"><a id="l00027" name="l00027"></a><span class="lineno">   27</span>  <span class="keywordflow">if</span> (Format == DXGI_FORMAT_UNKNOWN) {</div>
-<div class="line"><a id="l00028" name="l00028"></a><span class="lineno">   28</span>    <a class="code hl_define" href="_prerequisites_8h.html#ab5d83f25f2317ec67a651392ed1ac091">ERROR</a>(<span class="stringliteral">&quot;RenderTargetView&quot;</span>, <span class="stringliteral">&quot;init&quot;</span>, <span class="stringliteral">&quot;Format is DXGI_FORMAT_UNKNOWN.&quot;</span>);</div>
-<div class="line"><a id="l00029" name="l00029"></a><span class="lineno">   29</span>    <span class="keywordflow">return</span> E_INVALIDARG;</div>
-<div class="line"><a id="l00030" name="l00030"></a><span class="lineno">   30</span>  }</div>
-<div class="line"><a id="l00031" name="l00031"></a><span class="lineno">   31</span> </div>
-<div class="line"><a id="l00032" name="l00032"></a><span class="lineno">   32</span>  D3D11_RENDER_TARGET_VIEW_DESC desc;</div>
-<div class="line"><a id="l00033" name="l00033"></a><span class="lineno">   33</span>  memset(&amp;desc, 0, <span class="keyword">sizeof</span>(desc));</div>
-<div class="line"><a id="l00034" name="l00034"></a><span class="lineno">   34</span>  desc.Format = Format;</div>
-<div class="line"><a id="l00035" name="l00035"></a><span class="lineno">   35</span>  desc.ViewDimension = D3D11_RTV_DIMENSION_TEXTURE2D;</div>
-<div class="line"><a id="l00036" name="l00036"></a><span class="lineno">   36</span> </div>
-<div class="line"><a id="l00037" name="l00037"></a><span class="lineno">   37</span>  HRESULT hr = device.<a class="code hl_function" href="class_device.html#a83d4b0e9c34170ac366f1ba0d0d10cae">CreateRenderTargetView</a>(backBuffer.<a class="code hl_function" href="class_texture2_d.html#afad1554c198bf211131bce9864508f44">getTexture</a>(), &amp;desc,</div>
-<div class="line"><a id="l00038" name="l00038"></a><span class="lineno">   38</span>    &amp;m_RenderTargetView);</div>
-<div class="line"><a id="l00039" name="l00039"></a><span class="lineno">   39</span>  <span class="keywordflow">if</span> (FAILED(hr)) {</div>
-<div class="line"><a id="l00040" name="l00040"></a><span class="lineno">   40</span>    <a class="code hl_define" href="_prerequisites_8h.html#ab5d83f25f2317ec67a651392ed1ac091">ERROR</a>(<span class="stringliteral">&quot;RenderTargetView&quot;</span>, <span class="stringliteral">&quot;init&quot;</span>, (<span class="stringliteral">&quot;Failed to create render target view. HRESULT: &quot;</span></div>
-<div class="line"><a id="l00041" name="l00041"></a><span class="lineno">   41</span>      + std::to_string(hr)).c_str());</div>
-<div class="line"><a id="l00042" name="l00042"></a><span class="lineno">   42</span>    <span class="keywordflow">return</span> hr;</div>
-<div class="line"><a id="l00043" name="l00043"></a><span class="lineno">   43</span>  }</div>
-<div class="line"><a id="l00044" name="l00044"></a><span class="lineno">   44</span> </div>
-<div class="line"><a id="l00045" name="l00045"></a><span class="lineno">   45</span>  <span class="keywordflow">return</span> S_OK;</div>
-<div class="line"><a id="l00046" name="l00046"></a><span class="lineno">   46</span>}</div>
+<div class="line"><a id="l00016" name="l00016"></a><span class="lineno"><a class="line" href="class_render_target_view.html#add5e737ffa7f128b92c699199fc10f29">   16</a></span><a class="code hl_function" href="class_render_target_view.html#add5e737ffa7f128b92c699199fc10f29">RenderTargetView::init</a>(<a class="code hl_class" href="class_device.html">Device</a>&amp; device,</div>
+<div class="line"><a id="l00017" name="l00017"></a><span class="lineno">   17</span>                       <a class="code hl_class" href="class_texture2_d.html">Texture2D</a>&amp; backBuffer,</div>
+<div class="line"><a id="l00018" name="l00018"></a><span class="lineno">   18</span>                       DXGI_FORMAT Format) {</div>
+<div class="line"><a id="l00019" name="l00019"></a><span class="lineno">   19</span>  <span class="keywordflow">if</span> (!device.<a class="code hl_function" href="class_device.html#a5a8f488c1070f5a8b7274872b0526d22">getDevice</a>()) {</div>
+<div class="line"><a id="l00020" name="l00020"></a><span class="lineno">   20</span>    <a class="code hl_define" href="_prerequisites_8h.html#ab5d83f25f2317ec67a651392ed1ac091">ERROR</a>(<span class="stringliteral">&quot;RenderTargetView&quot;</span>, <span class="stringliteral">&quot;init&quot;</span>, <span class="stringliteral">&quot;Device is nullptr.&quot;</span>);</div>
+<div class="line"><a id="l00021" name="l00021"></a><span class="lineno">   21</span>    <span class="keywordflow">return</span> E_POINTER;</div>
+<div class="line"><a id="l00022" name="l00022"></a><span class="lineno">   22</span>  }</div>
+<div class="line"><a id="l00023" name="l00023"></a><span class="lineno">   23</span> </div>
+<div class="line"><a id="l00024" name="l00024"></a><span class="lineno">   24</span>  <span class="keywordflow">if</span> (!backBuffer.<a class="code hl_function" href="class_texture2_d.html#afad1554c198bf211131bce9864508f44">getTexture</a>()) {</div>
+<div class="line"><a id="l00025" name="l00025"></a><span class="lineno">   25</span>    <a class="code hl_define" href="_prerequisites_8h.html#ab5d83f25f2317ec67a651392ed1ac091">ERROR</a>(<span class="stringliteral">&quot;RenderTargetView&quot;</span>, <span class="stringliteral">&quot;init&quot;</span>, <span class="stringliteral">&quot;Texture is nullptr.&quot;</span>);</div>
+<div class="line"><a id="l00026" name="l00026"></a><span class="lineno">   26</span>    <span class="keywordflow">return</span> E_POINTER;</div>
+<div class="line"><a id="l00027" name="l00027"></a><span class="lineno">   27</span>  }</div>
+<div class="line"><a id="l00028" name="l00028"></a><span class="lineno">   28</span> </div>
+<div class="line"><a id="l00029" name="l00029"></a><span class="lineno">   29</span>  <span class="keywordflow">if</span> (Format == DXGI_FORMAT_UNKNOWN) {</div>
+<div class="line"><a id="l00030" name="l00030"></a><span class="lineno">   30</span>    <a class="code hl_define" href="_prerequisites_8h.html#ab5d83f25f2317ec67a651392ed1ac091">ERROR</a>(<span class="stringliteral">&quot;RenderTargetView&quot;</span>, <span class="stringliteral">&quot;init&quot;</span>, <span class="stringliteral">&quot;Format is DXGI_FORMAT_UNKNOWN.&quot;</span>);</div>
+<div class="line"><a id="l00031" name="l00031"></a><span class="lineno">   31</span>    <span class="keywordflow">return</span> E_INVALIDARG;</div>
+<div class="line"><a id="l00032" name="l00032"></a><span class="lineno">   32</span>  }</div>
+<div class="line"><a id="l00033" name="l00033"></a><span class="lineno">   33</span> </div>
+<div class="line"><a id="l00034" name="l00034"></a><span class="lineno">   34</span>  D3D11_RENDER_TARGET_VIEW_DESC desc;</div>
+<div class="line"><a id="l00035" name="l00035"></a><span class="lineno">   35</span>  memset(&amp;desc, 0, <span class="keyword">sizeof</span>(desc));</div>
+<div class="line"><a id="l00036" name="l00036"></a><span class="lineno">   36</span>  desc.Format = Format;</div>
+<div class="line"><a id="l00037" name="l00037"></a><span class="lineno">   37</span>  desc.ViewDimension = D3D11_RTV_DIMENSION_TEXTURE2D;</div>
+<div class="line"><a id="l00038" name="l00038"></a><span class="lineno">   38</span> </div>
+<div class="line"><a id="l00039" name="l00039"></a><span class="lineno">   39</span>  HRESULT hr = device.<a class="code hl_function" href="class_device.html#a83d4b0e9c34170ac366f1ba0d0d10cae">CreateRenderTargetView</a>(backBuffer.<a class="code hl_function" href="class_texture2_d.html#afad1554c198bf211131bce9864508f44">getTexture</a>(), &amp;desc,</div>
+<div class="line"><a id="l00040" name="l00040"></a><span class="lineno">   40</span>    &amp;m_RenderTargetView);</div>
+<div class="line"><a id="l00041" name="l00041"></a><span class="lineno">   41</span>  <span class="keywordflow">if</span> (FAILED(hr)) {</div>
+<div class="line"><a id="l00042" name="l00042"></a><span class="lineno">   42</span>    <a class="code hl_define" href="_prerequisites_8h.html#ab5d83f25f2317ec67a651392ed1ac091">ERROR</a>(<span class="stringliteral">&quot;RenderTargetView&quot;</span>, <span class="stringliteral">&quot;init&quot;</span>, (<span class="stringliteral">&quot;Failed to create render target view. HRESULT: &quot;</span></div>
+<div class="line"><a id="l00043" name="l00043"></a><span class="lineno">   43</span>      + std::to_string(hr)).c_str());</div>
+<div class="line"><a id="l00044" name="l00044"></a><span class="lineno">   44</span>    <span class="keywordflow">return</span> hr;</div>
+<div class="line"><a id="l00045" name="l00045"></a><span class="lineno">   45</span>  }</div>
+<div class="line"><a id="l00046" name="l00046"></a><span class="lineno">   46</span> </div>
+<div class="line"><a id="l00047" name="l00047"></a><span class="lineno">   47</span>  <span class="keywordflow">return</span> S_OK;</div>
+<div class="line"><a id="l00048" name="l00048"></a><span class="lineno">   48</span>}</div>
 </div>
-<div class="line"><a id="l00047" name="l00047"></a><span class="lineno">   47</span></div>
-<div class="line"><a id="l00051" name="l00051"></a><span class="lineno">   51</span>HRESULT</div>
-<div class="foldopen" id="foldopen00052" data-start="{" data-end="}">
-<div class="line"><a id="l00052" name="l00052"></a><span class="lineno"><a class="line" href="class_render_target_view.html#a87692572b5746654e02103f252ccac52">   52</a></span><a class="code hl_function" href="class_render_target_view.html#add5e737ffa7f128b92c699199fc10f29">RenderTargetView::init</a>(<a class="code hl_class" href="class_device.html">Device</a>&amp; device, <a class="code hl_class" href="class_texture2_d.html">Texture2D</a>&amp; inTex, D3D11_RTV_DIMENSION ViewDimension,</div>
-<div class="line"><a id="l00053" name="l00053"></a><span class="lineno">   53</span>  DXGI_FORMAT Format) {</div>
-<div class="line"><a id="l00054" name="l00054"></a><span class="lineno">   54</span>  <span class="keywordflow">if</span> (!device.<a class="code hl_function" href="class_device.html#a5a8f488c1070f5a8b7274872b0526d22">getDevice</a>()) {</div>
-<div class="line"><a id="l00055" name="l00055"></a><span class="lineno">   55</span>    <a class="code hl_define" href="_prerequisites_8h.html#ab5d83f25f2317ec67a651392ed1ac091">ERROR</a>(<span class="stringliteral">&quot;RenderTargetView&quot;</span>, <span class="stringliteral">&quot;init&quot;</span>, <span class="stringliteral">&quot;Device is nullptr.&quot;</span>);</div>
-<div class="line"><a id="l00056" name="l00056"></a><span class="lineno">   56</span>    <span class="keywordflow">return</span> E_POINTER;</div>
-<div class="line"><a id="l00057" name="l00057"></a><span class="lineno">   57</span>  }</div>
-<div class="line"><a id="l00058" name="l00058"></a><span class="lineno">   58</span> </div>
-<div class="line"><a id="l00059" name="l00059"></a><span class="lineno">   59</span>  <span class="keywordflow">if</span> (!inTex.<a class="code hl_function" href="class_texture2_d.html#afad1554c198bf211131bce9864508f44">getTexture</a>()) {</div>
-<div class="line"><a id="l00060" name="l00060"></a><span class="lineno">   60</span>    <a class="code hl_define" href="_prerequisites_8h.html#ab5d83f25f2317ec67a651392ed1ac091">ERROR</a>(<span class="stringliteral">&quot;RenderTargetView&quot;</span>, <span class="stringliteral">&quot;init&quot;</span>, <span class="stringliteral">&quot;Texture is nullptr.&quot;</span>);</div>
-<div class="line"><a id="l00061" name="l00061"></a><span class="lineno">   61</span>    <span class="keywordflow">return</span> E_POINTER;</div>
-<div class="line"><a id="l00062" name="l00062"></a><span class="lineno">   62</span>  }</div>
-<div class="line"><a id="l00063" name="l00063"></a><span class="lineno">   63</span> </div>
-<div class="line"><a id="l00064" name="l00064"></a><span class="lineno">   64</span>  <span class="keywordflow">if</span> (Format == DXGI_FORMAT_UNKNOWN) {</div>
-<div class="line"><a id="l00065" name="l00065"></a><span class="lineno">   65</span>    <a class="code hl_define" href="_prerequisites_8h.html#ab5d83f25f2317ec67a651392ed1ac091">ERROR</a>(<span class="stringliteral">&quot;RenderTargetView&quot;</span>, <span class="stringliteral">&quot;init&quot;</span>, <span class="stringliteral">&quot;Format is DXGI_FORMAT_UNKNOWN.&quot;</span>);</div>
-<div class="line"><a id="l00066" name="l00066"></a><span class="lineno">   66</span>    <span class="keywordflow">return</span> E_INVALIDARG;</div>
-<div class="line"><a id="l00067" name="l00067"></a><span class="lineno">   67</span>  }</div>
-<div class="line"><a id="l00068" name="l00068"></a><span class="lineno">   68</span> </div>
-<div class="line"><a id="l00069" name="l00069"></a><span class="lineno">   69</span>  D3D11_RENDER_TARGET_VIEW_DESC desc;</div>
-<div class="line"><a id="l00070" name="l00070"></a><span class="lineno">   70</span>  memset(&amp;desc, 0, <span class="keyword">sizeof</span>(desc));</div>
-<div class="line"><a id="l00071" name="l00071"></a><span class="lineno">   71</span>  desc.Format = Format;</div>
-<div class="line"><a id="l00072" name="l00072"></a><span class="lineno">   72</span>  desc.ViewDimension = ViewDimension;</div>
-<div class="line"><a id="l00073" name="l00073"></a><span class="lineno">   73</span> </div>
-<div class="line"><a id="l00074" name="l00074"></a><span class="lineno">   74</span>  HRESULT hr = device.<a class="code hl_function" href="class_device.html#a83d4b0e9c34170ac366f1ba0d0d10cae">CreateRenderTargetView</a>(inTex.<a class="code hl_function" href="class_texture2_d.html#afad1554c198bf211131bce9864508f44">getTexture</a>(),</div>
-<div class="line"><a id="l00075" name="l00075"></a><span class="lineno">   75</span>    &amp;desc, &amp;m_RenderTargetView);</div>
-<div class="line"><a id="l00076" name="l00076"></a><span class="lineno">   76</span> </div>
-<div class="line"><a id="l00077" name="l00077"></a><span class="lineno">   77</span>  <span class="keywordflow">if</span> (FAILED(hr)) {</div>
-<div class="line"><a id="l00078" name="l00078"></a><span class="lineno">   78</span>    <a class="code hl_define" href="_prerequisites_8h.html#ab5d83f25f2317ec67a651392ed1ac091">ERROR</a>(<span class="stringliteral">&quot;RenderTargetView&quot;</span>, <span class="stringliteral">&quot;init&quot;</span>, (<span class="stringliteral">&quot;Failed to create render target view. HRESULT: &quot;</span></div>
-<div class="line"><a id="l00079" name="l00079"></a><span class="lineno">   79</span>      + std::to_string(hr)).c_str());</div>
-<div class="line"><a id="l00080" name="l00080"></a><span class="lineno">   80</span>    <span class="keywordflow">return</span> hr;</div>
-<div class="line"><a id="l00081" name="l00081"></a><span class="lineno">   81</span>  }</div>
-<div class="line"><a id="l00082" name="l00082"></a><span class="lineno">   82</span> </div>
-<div class="line"><a id="l00083" name="l00083"></a><span class="lineno">   83</span>  <span class="keywordflow">return</span> S_OK;</div>
-<div class="line"><a id="l00084" name="l00084"></a><span class="lineno">   84</span>}</div>
+<div class="line"><a id="l00049" name="l00049"></a><span class="lineno">   49</span></div>
+<div class="line"><a id="l00053" name="l00053"></a><span class="lineno">   53</span>HRESULT</div>
+<div class="foldopen" id="foldopen00054" data-start="{" data-end="}">
+<div class="line"><a id="l00054" name="l00054"></a><span class="lineno"><a class="line" href="class_render_target_view.html#a87692572b5746654e02103f252ccac52">   54</a></span><a class="code hl_function" href="class_render_target_view.html#add5e737ffa7f128b92c699199fc10f29">RenderTargetView::init</a>(<a class="code hl_class" href="class_device.html">Device</a>&amp; device,</div>
+<div class="line"><a id="l00055" name="l00055"></a><span class="lineno">   55</span>                       <a class="code hl_class" href="class_texture2_d.html">Texture2D</a>&amp; inTex,</div>
+<div class="line"><a id="l00056" name="l00056"></a><span class="lineno">   56</span>                       D3D11_RTV_DIMENSION ViewDimension,</div>
+<div class="line"><a id="l00057" name="l00057"></a><span class="lineno">   57</span>                       DXGI_FORMAT Format) {</div>
+<div class="line"><a id="l00058" name="l00058"></a><span class="lineno">   58</span>  <span class="keywordflow">if</span> (!device.<a class="code hl_function" href="class_device.html#a5a8f488c1070f5a8b7274872b0526d22">getDevice</a>()) {</div>
+<div class="line"><a id="l00059" name="l00059"></a><span class="lineno">   59</span>    <a class="code hl_define" href="_prerequisites_8h.html#ab5d83f25f2317ec67a651392ed1ac091">ERROR</a>(<span class="stringliteral">&quot;RenderTargetView&quot;</span>, <span class="stringliteral">&quot;init&quot;</span>, <span class="stringliteral">&quot;Device is nullptr.&quot;</span>);</div>
+<div class="line"><a id="l00060" name="l00060"></a><span class="lineno">   60</span>    <span class="keywordflow">return</span> E_POINTER;</div>
+<div class="line"><a id="l00061" name="l00061"></a><span class="lineno">   61</span>  }</div>
+<div class="line"><a id="l00062" name="l00062"></a><span class="lineno">   62</span> </div>
+<div class="line"><a id="l00063" name="l00063"></a><span class="lineno">   63</span>  <span class="keywordflow">if</span> (!inTex.<a class="code hl_function" href="class_texture2_d.html#afad1554c198bf211131bce9864508f44">getTexture</a>()) {</div>
+<div class="line"><a id="l00064" name="l00064"></a><span class="lineno">   64</span>    <a class="code hl_define" href="_prerequisites_8h.html#ab5d83f25f2317ec67a651392ed1ac091">ERROR</a>(<span class="stringliteral">&quot;RenderTargetView&quot;</span>, <span class="stringliteral">&quot;init&quot;</span>, <span class="stringliteral">&quot;Texture is nullptr.&quot;</span>);</div>
+<div class="line"><a id="l00065" name="l00065"></a><span class="lineno">   65</span>    <span class="keywordflow">return</span> E_POINTER;</div>
+<div class="line"><a id="l00066" name="l00066"></a><span class="lineno">   66</span>  }</div>
+<div class="line"><a id="l00067" name="l00067"></a><span class="lineno">   67</span> </div>
+<div class="line"><a id="l00068" name="l00068"></a><span class="lineno">   68</span>  <span class="keywordflow">if</span> (Format == DXGI_FORMAT_UNKNOWN) {</div>
+<div class="line"><a id="l00069" name="l00069"></a><span class="lineno">   69</span>    <a class="code hl_define" href="_prerequisites_8h.html#ab5d83f25f2317ec67a651392ed1ac091">ERROR</a>(<span class="stringliteral">&quot;RenderTargetView&quot;</span>, <span class="stringliteral">&quot;init&quot;</span>, <span class="stringliteral">&quot;Format is DXGI_FORMAT_UNKNOWN.&quot;</span>);</div>
+<div class="line"><a id="l00070" name="l00070"></a><span class="lineno">   70</span>    <span class="keywordflow">return</span> E_INVALIDARG;</div>
+<div class="line"><a id="l00071" name="l00071"></a><span class="lineno">   71</span>  }</div>
+<div class="line"><a id="l00072" name="l00072"></a><span class="lineno">   72</span> </div>
+<div class="line"><a id="l00073" name="l00073"></a><span class="lineno">   73</span>  D3D11_RENDER_TARGET_VIEW_DESC desc;</div>
+<div class="line"><a id="l00074" name="l00074"></a><span class="lineno">   74</span>  memset(&amp;desc, 0, <span class="keyword">sizeof</span>(desc));</div>
+<div class="line"><a id="l00075" name="l00075"></a><span class="lineno">   75</span>  desc.Format = Format;</div>
+<div class="line"><a id="l00076" name="l00076"></a><span class="lineno">   76</span>  desc.ViewDimension = ViewDimension;</div>
+<div class="line"><a id="l00077" name="l00077"></a><span class="lineno">   77</span> </div>
+<div class="line"><a id="l00078" name="l00078"></a><span class="lineno">   78</span>  HRESULT hr = device.<a class="code hl_function" href="class_device.html#a83d4b0e9c34170ac366f1ba0d0d10cae">CreateRenderTargetView</a>(inTex.<a class="code hl_function" href="class_texture2_d.html#afad1554c198bf211131bce9864508f44">getTexture</a>(),</div>
+<div class="line"><a id="l00079" name="l00079"></a><span class="lineno">   79</span>    &amp;desc, &amp;m_RenderTargetView);</div>
+<div class="line"><a id="l00080" name="l00080"></a><span class="lineno">   80</span> </div>
+<div class="line"><a id="l00081" name="l00081"></a><span class="lineno">   81</span>  <span class="keywordflow">if</span> (FAILED(hr)) {</div>
+<div class="line"><a id="l00082" name="l00082"></a><span class="lineno">   82</span>    <a class="code hl_define" href="_prerequisites_8h.html#ab5d83f25f2317ec67a651392ed1ac091">ERROR</a>(<span class="stringliteral">&quot;RenderTargetView&quot;</span>, <span class="stringliteral">&quot;init&quot;</span>, (<span class="stringliteral">&quot;Failed to create render target view. HRESULT: &quot;</span></div>
+<div class="line"><a id="l00083" name="l00083"></a><span class="lineno">   83</span>      + std::to_string(hr)).c_str());</div>
+<div class="line"><a id="l00084" name="l00084"></a><span class="lineno">   84</span>    <span class="keywordflow">return</span> hr;</div>
+<div class="line"><a id="l00085" name="l00085"></a><span class="lineno">   85</span>  }</div>
+<div class="line"><a id="l00086" name="l00086"></a><span class="lineno">   86</span> </div>
+<div class="line"><a id="l00087" name="l00087"></a><span class="lineno">   87</span>  <span class="keywordflow">return</span> S_OK;</div>
+<div class="line"><a id="l00088" name="l00088"></a><span class="lineno">   88</span>}</div>
 </div>
-<div class="line"><a id="l00085" name="l00085"></a><span class="lineno">   85</span></div>
-<div class="line"><a id="l00089" name="l00089"></a><span class="lineno">   89</span>HRESULT</div>
-<div class="foldopen" id="foldopen00090" data-start="{" data-end="}">
-<div class="line"><a id="l00090" name="l00090"></a><span class="lineno"><a class="line" href="class_render_target_view.html#a77ea6777469a5cd013fdce3f297a1864">   90</a></span><a class="code hl_function" href="class_render_target_view.html#add5e737ffa7f128b92c699199fc10f29">RenderTargetView::init</a>(<a class="code hl_class" href="class_device.html">Device</a>&amp; device, ID3D11Texture2D* backBuffer, DXGI_FORMAT Format) {</div>
-<div class="line"><a id="l00091" name="l00091"></a><span class="lineno">   91</span>  <span class="keywordflow">if</span> (!device.<a class="code hl_function" href="class_device.html#a5a8f488c1070f5a8b7274872b0526d22">getDevice</a>()) <span class="keywordflow">return</span> E_POINTER;</div>
-<div class="line"><a id="l00092" name="l00092"></a><span class="lineno">   92</span>  <span class="keywordflow">if</span> (!backBuffer) <span class="keywordflow">return</span> E_POINTER;</div>
-<div class="line"><a id="l00093" name="l00093"></a><span class="lineno">   93</span> </div>
-<div class="line"><a id="l00094" name="l00094"></a><span class="lineno">   94</span>  D3D11_RENDER_TARGET_VIEW_DESC desc;</div>
-<div class="line"><a id="l00095" name="l00095"></a><span class="lineno">   95</span>  memset(&amp;desc, 0, <span class="keyword">sizeof</span>(desc));</div>
-<div class="line"><a id="l00096" name="l00096"></a><span class="lineno">   96</span>  desc.Format = Format;</div>
-<div class="line"><a id="l00097" name="l00097"></a><span class="lineno">   97</span>  desc.ViewDimension = D3D11_RTV_DIMENSION_TEXTURE2D;</div>
-<div class="line"><a id="l00098" name="l00098"></a><span class="lineno">   98</span> </div>
-<div class="line"><a id="l00099" name="l00099"></a><span class="lineno">   99</span>  <span class="keywordflow">return</span> device.<a class="code hl_function" href="class_device.html#a83d4b0e9c34170ac366f1ba0d0d10cae">CreateRenderTargetView</a>(backBuffer, &amp;desc, &amp;m_RenderTargetView);</div>
-<div class="line"><a id="l00100" name="l00100"></a><span class="lineno">  100</span>}</div>
+<div class="line"><a id="l00089" name="l00089"></a><span class="lineno">   89</span></div>
+<div class="line"><a id="l00093" name="l00093"></a><span class="lineno">   93</span>HRESULT</div>
+<div class="foldopen" id="foldopen00094" data-start="{" data-end="}">
+<div class="line"><a id="l00094" name="l00094"></a><span class="lineno"><a class="line" href="class_render_target_view.html#a77ea6777469a5cd013fdce3f297a1864">   94</a></span><a class="code hl_function" href="class_render_target_view.html#add5e737ffa7f128b92c699199fc10f29">RenderTargetView::init</a>(<a class="code hl_class" href="class_device.html">Device</a>&amp; device,</div>
+<div class="line"><a id="l00095" name="l00095"></a><span class="lineno">   95</span>                       ID3D11Texture2D* backBuffer,</div>
+<div class="line"><a id="l00096" name="l00096"></a><span class="lineno">   96</span>                       DXGI_FORMAT Format) {</div>
+<div class="line"><a id="l00097" name="l00097"></a><span class="lineno">   97</span>  <span class="keywordflow">if</span> (!device.<a class="code hl_function" href="class_device.html#a5a8f488c1070f5a8b7274872b0526d22">getDevice</a>()) <span class="keywordflow">return</span> E_POINTER;</div>
+<div class="line"><a id="l00098" name="l00098"></a><span class="lineno">   98</span>  <span class="keywordflow">if</span> (!backBuffer) <span class="keywordflow">return</span> E_POINTER;</div>
+<div class="line"><a id="l00099" name="l00099"></a><span class="lineno">   99</span> </div>
+<div class="line"><a id="l00100" name="l00100"></a><span class="lineno">  100</span>  D3D11_RENDER_TARGET_VIEW_DESC desc;</div>
+<div class="line"><a id="l00101" name="l00101"></a><span class="lineno">  101</span>  memset(&amp;desc, 0, <span class="keyword">sizeof</span>(desc));</div>
+<div class="line"><a id="l00102" name="l00102"></a><span class="lineno">  102</span>  desc.Format = Format;</div>
+<div class="line"><a id="l00103" name="l00103"></a><span class="lineno">  103</span>  desc.ViewDimension = D3D11_RTV_DIMENSION_TEXTURE2D;</div>
+<div class="line"><a id="l00104" name="l00104"></a><span class="lineno">  104</span> </div>
+<div class="line"><a id="l00105" name="l00105"></a><span class="lineno">  105</span>  <span class="keywordflow">return</span> device.<a class="code hl_function" href="class_device.html#a83d4b0e9c34170ac366f1ba0d0d10cae">CreateRenderTargetView</a>(backBuffer, &amp;desc, &amp;m_RenderTargetView);</div>
+<div class="line"><a id="l00106" name="l00106"></a><span class="lineno">  106</span>}</div>
 </div>
-<div class="line"><a id="l00101" name="l00101"></a><span class="lineno">  101</span></div>
-<div class="line"><a id="l00105" name="l00105"></a><span class="lineno">  105</span><span class="keywordtype">void</span></div>
-<div class="foldopen" id="foldopen00106" data-start="{" data-end="}">
-<div class="line"><a id="l00106" name="l00106"></a><span class="lineno"><a class="line" href="class_render_target_view.html#a66cfea699bdc7ac4b4c3560e036f3263">  106</a></span><a class="code hl_function" href="class_render_target_view.html#a66cfea699bdc7ac4b4c3560e036f3263">RenderTargetView::update</a>() {</div>
-<div class="line"><a id="l00107" name="l00107"></a><span class="lineno">  107</span>}</div>
+<div class="line"><a id="l00107" name="l00107"></a><span class="lineno">  107</span></div>
+<div class="line"><a id="l00111" name="l00111"></a><span class="lineno">  111</span><span class="keywordtype">void</span></div>
+<div class="foldopen" id="foldopen00112" data-start="{" data-end="}">
+<div class="line"><a id="l00112" name="l00112"></a><span class="lineno"><a class="line" href="class_render_target_view.html#a66cfea699bdc7ac4b4c3560e036f3263">  112</a></span><a class="code hl_function" href="class_render_target_view.html#a66cfea699bdc7ac4b4c3560e036f3263">RenderTargetView::update</a>() {</div>
+<div class="line"><a id="l00113" name="l00113"></a><span class="lineno">  113</span>}</div>
 </div>
-<div class="line"><a id="l00108" name="l00108"></a><span class="lineno">  108</span></div>
-<div class="line"><a id="l00112" name="l00112"></a><span class="lineno">  112</span><span class="keywordtype">void</span></div>
-<div class="foldopen" id="foldopen00113" data-start="{" data-end="}">
-<div class="line"><a id="l00113" name="l00113"></a><span class="lineno"><a class="line" href="class_render_target_view.html#ad9ac3fccde4a7428aa872359a73cd78b">  113</a></span><a class="code hl_function" href="class_render_target_view.html#ad9ac3fccde4a7428aa872359a73cd78b">RenderTargetView::render</a>(<a class="code hl_class" href="class_device_context.html">DeviceContext</a>&amp; deviceContext, <a class="code hl_class" href="class_depth_stencil_view.html">DepthStencilView</a>&amp; depthStencilView,</div>
-<div class="line"><a id="l00114" name="l00114"></a><span class="lineno">  114</span>  <span class="keywordtype">unsigned</span> <span class="keywordtype">int</span> numViews, <span class="keyword">const</span> <span class="keywordtype">float</span> ClearColor[4]) {</div>
-<div class="line"><a id="l00115" name="l00115"></a><span class="lineno">  115</span>  <span class="keywordflow">if</span> (!deviceContext.<a class="code hl_function" href="class_device_context.html#aefe6ce634e5daa3747dee6e2061b4914">getDeviceContext</a>()) {</div>
-<div class="line"><a id="l00116" name="l00116"></a><span class="lineno">  116</span>    <a class="code hl_define" href="_prerequisites_8h.html#ab5d83f25f2317ec67a651392ed1ac091">ERROR</a>(<span class="stringliteral">&quot;RenderTargetView&quot;</span>, <span class="stringliteral">&quot;render&quot;</span>, <span class="stringliteral">&quot;DeviceContext is nullptr.&quot;</span>);</div>
-<div class="line"><a id="l00117" name="l00117"></a><span class="lineno">  117</span>    <span class="keywordflow">return</span>;</div>
-<div class="line"><a id="l00118" name="l00118"></a><span class="lineno">  118</span>  }</div>
-<div class="line"><a id="l00119" name="l00119"></a><span class="lineno">  119</span>  <span class="keywordflow">if</span> (!m_RenderTargetView) {</div>
-<div class="line"><a id="l00120" name="l00120"></a><span class="lineno">  120</span>    <a class="code hl_define" href="_prerequisites_8h.html#ab5d83f25f2317ec67a651392ed1ac091">ERROR</a>(<span class="stringliteral">&quot;RenderTargetView&quot;</span>, <span class="stringliteral">&quot;render&quot;</span>, <span class="stringliteral">&quot;RenderTargetView is nullptr.&quot;</span>);</div>
-<div class="line"><a id="l00121" name="l00121"></a><span class="lineno">  121</span>    <span class="keywordflow">return</span>;</div>
-<div class="line"><a id="l00122" name="l00122"></a><span class="lineno">  122</span>  }</div>
-<div class="line"><a id="l00123" name="l00123"></a><span class="lineno">  123</span> </div>
-<div class="line"><a id="l00124" name="l00124"></a><span class="lineno">  124</span>  deviceContext.<a class="code hl_function" href="class_device_context.html#ae958b30f70da60280025e9e364df2ef0">ClearRenderTargetView</a>(m_RenderTargetView, ClearColor);</div>
-<div class="line"><a id="l00125" name="l00125"></a><span class="lineno">  125</span> </div>
-<div class="line"><a id="l00126" name="l00126"></a><span class="lineno">  126</span>  deviceContext.<a class="code hl_function" href="class_device_context.html#a9f73f4e05b95b75e88693bd85846af49">OMSetRenderTargets</a>(numViews, &amp;m_RenderTargetView,</div>
-<div class="line"><a id="l00127" name="l00127"></a><span class="lineno">  127</span>    depthStencilView.<a class="code hl_function" href="class_depth_stencil_view.html#a534843a28d720867dcfff93bf5792ba6">getDepthStencilView</a>());</div>
-<div class="line"><a id="l00128" name="l00128"></a><span class="lineno">  128</span>}</div>
+<div class="line"><a id="l00114" name="l00114"></a><span class="lineno">  114</span></div>
+<div class="line"><a id="l00118" name="l00118"></a><span class="lineno">  118</span><span class="keywordtype">void</span></div>
+<div class="foldopen" id="foldopen00119" data-start="{" data-end="}">
+<div class="line"><a id="l00119" name="l00119"></a><span class="lineno"><a class="line" href="class_render_target_view.html#ad9ac3fccde4a7428aa872359a73cd78b">  119</a></span><a class="code hl_function" href="class_render_target_view.html#ad9ac3fccde4a7428aa872359a73cd78b">RenderTargetView::render</a>(<a class="code hl_class" href="class_device_context.html">DeviceContext</a>&amp; deviceContext,</div>
+<div class="line"><a id="l00120" name="l00120"></a><span class="lineno">  120</span>                         <a class="code hl_class" href="class_depth_stencil_view.html">DepthStencilView</a>&amp; depthStencilView,</div>
+<div class="line"><a id="l00121" name="l00121"></a><span class="lineno">  121</span>                         <span class="keywordtype">unsigned</span> <span class="keywordtype">int</span> numViews,</div>
+<div class="line"><a id="l00122" name="l00122"></a><span class="lineno">  122</span>                         <span class="keyword">const</span> <span class="keywordtype">float</span> ClearColor[4]) {</div>
+<div class="line"><a id="l00123" name="l00123"></a><span class="lineno">  123</span>  <span class="keywordflow">if</span> (!deviceContext.<a class="code hl_function" href="class_device_context.html#aefe6ce634e5daa3747dee6e2061b4914">getDeviceContext</a>()) {</div>
+<div class="line"><a id="l00124" name="l00124"></a><span class="lineno">  124</span>    <a class="code hl_define" href="_prerequisites_8h.html#ab5d83f25f2317ec67a651392ed1ac091">ERROR</a>(<span class="stringliteral">&quot;RenderTargetView&quot;</span>, <span class="stringliteral">&quot;render&quot;</span>, <span class="stringliteral">&quot;DeviceContext is nullptr.&quot;</span>);</div>
+<div class="line"><a id="l00125" name="l00125"></a><span class="lineno">  125</span>    <span class="keywordflow">return</span>;</div>
+<div class="line"><a id="l00126" name="l00126"></a><span class="lineno">  126</span>  }</div>
+<div class="line"><a id="l00127" name="l00127"></a><span class="lineno">  127</span>  <span class="keywordflow">if</span> (!m_RenderTargetView) {</div>
+<div class="line"><a id="l00128" name="l00128"></a><span class="lineno">  128</span>    <a class="code hl_define" href="_prerequisites_8h.html#ab5d83f25f2317ec67a651392ed1ac091">ERROR</a>(<span class="stringliteral">&quot;RenderTargetView&quot;</span>, <span class="stringliteral">&quot;render&quot;</span>, <span class="stringliteral">&quot;RenderTargetView is nullptr.&quot;</span>);</div>
+<div class="line"><a id="l00129" name="l00129"></a><span class="lineno">  129</span>    <span class="keywordflow">return</span>;</div>
+<div class="line"><a id="l00130" name="l00130"></a><span class="lineno">  130</span>  }</div>
+<div class="line"><a id="l00131" name="l00131"></a><span class="lineno">  131</span> </div>
+<div class="line"><a id="l00132" name="l00132"></a><span class="lineno">  132</span>  deviceContext.<a class="code hl_function" href="class_device_context.html#ae958b30f70da60280025e9e364df2ef0">ClearRenderTargetView</a>(m_RenderTargetView, ClearColor);</div>
+<div class="line"><a id="l00133" name="l00133"></a><span class="lineno">  133</span> </div>
+<div class="line"><a id="l00134" name="l00134"></a><span class="lineno">  134</span>  deviceContext.<a class="code hl_function" href="class_device_context.html#a9f73f4e05b95b75e88693bd85846af49">OMSetRenderTargets</a>(numViews, &amp;m_RenderTargetView,</div>
+<div class="line"><a id="l00135" name="l00135"></a><span class="lineno">  135</span>    depthStencilView.<a class="code hl_function" href="class_depth_stencil_view.html#a534843a28d720867dcfff93bf5792ba6">getDepthStencilView</a>());</div>
+<div class="line"><a id="l00136" name="l00136"></a><span class="lineno">  136</span>}</div>
 </div>
-<div class="line"><a id="l00129" name="l00129"></a><span class="lineno">  129</span></div>
-<div class="line"><a id="l00133" name="l00133"></a><span class="lineno">  133</span><span class="keywordtype">void</span></div>
-<div class="foldopen" id="foldopen00134" data-start="{" data-end="}">
-<div class="line"><a id="l00134" name="l00134"></a><span class="lineno"><a class="line" href="class_render_target_view.html#a5e053b963c38f91d83e8db70bd1dab55">  134</a></span><a class="code hl_function" href="class_render_target_view.html#ad9ac3fccde4a7428aa872359a73cd78b">RenderTargetView::render</a>(<a class="code hl_class" href="class_device_context.html">DeviceContext</a>&amp; deviceContext, <span class="keywordtype">unsigned</span> <span class="keywordtype">int</span> numViews) {</div>
-<div class="line"><a id="l00135" name="l00135"></a><span class="lineno">  135</span>  <span class="keywordflow">if</span> (!deviceContext.<a class="code hl_function" href="class_device_context.html#aefe6ce634e5daa3747dee6e2061b4914">getDeviceContext</a>()) {</div>
-<div class="line"><a id="l00136" name="l00136"></a><span class="lineno">  136</span>    <a class="code hl_define" href="_prerequisites_8h.html#ab5d83f25f2317ec67a651392ed1ac091">ERROR</a>(<span class="stringliteral">&quot;RenderTargetView&quot;</span>, <span class="stringliteral">&quot;render&quot;</span>, <span class="stringliteral">&quot;DeviceContext is nullptr.&quot;</span>);</div>
-<div class="line"><a id="l00137" name="l00137"></a><span class="lineno">  137</span>    <span class="keywordflow">return</span>;</div>
-<div class="line"><a id="l00138" name="l00138"></a><span class="lineno">  138</span>  }</div>
-<div class="line"><a id="l00139" name="l00139"></a><span class="lineno">  139</span>  <span class="keywordflow">if</span> (!m_RenderTargetView) {</div>
-<div class="line"><a id="l00140" name="l00140"></a><span class="lineno">  140</span>    <a class="code hl_define" href="_prerequisites_8h.html#ab5d83f25f2317ec67a651392ed1ac091">ERROR</a>(<span class="stringliteral">&quot;RenderTargetView&quot;</span>, <span class="stringliteral">&quot;render&quot;</span>, <span class="stringliteral">&quot;RenderTargetView is nullptr.&quot;</span>);</div>
-<div class="line"><a id="l00141" name="l00141"></a><span class="lineno">  141</span>    <span class="keywordflow">return</span>;</div>
-<div class="line"><a id="l00142" name="l00142"></a><span class="lineno">  142</span>  }</div>
-<div class="line"><a id="l00143" name="l00143"></a><span class="lineno">  143</span> </div>
-<div class="line"><a id="l00144" name="l00144"></a><span class="lineno">  144</span>  deviceContext.<a class="code hl_function" href="class_device_context.html#a9f73f4e05b95b75e88693bd85846af49">OMSetRenderTargets</a>(numViews, &amp;m_RenderTargetView, <span class="keyword">nullptr</span>);</div>
-<div class="line"><a id="l00145" name="l00145"></a><span class="lineno">  145</span>}</div>
-</div>
-<div class="line"><a id="l00146" name="l00146"></a><span class="lineno">  146</span></div>
-<div class="line"><a id="l00150" name="l00150"></a><span class="lineno">  150</span><span class="keywordtype">void</span></div>
-<div class="foldopen" id="foldopen00151" data-start="{" data-end="}">
-<div class="line"><a id="l00151" name="l00151"></a><span class="lineno"><a class="line" href="class_render_target_view.html#a0fe752cbf45bf52913494fc734aa2c69">  151</a></span><a class="code hl_function" href="class_render_target_view.html#a0fe752cbf45bf52913494fc734aa2c69">RenderTargetView::destroy</a>() {</div>
-<div class="line"><a id="l00152" name="l00152"></a><span class="lineno">  152</span>  <a class="code hl_function" href="_prerequisites_8h.html#a50401114eeb128d3c3fd2861a17ef791">SafeRelease</a>(m_RenderTargetView);</div>
-<div class="line"><a id="l00153" name="l00153"></a><span class="lineno">  153</span>}</div>
+<div class="line"><a id="l00137" name="l00137"></a><span class="lineno">  137</span></div>
+<div class="line"><a id="l00141" name="l00141"></a><span class="lineno">  141</span><span class="keywordtype">void</span></div>
+<div class="line"><a id="l00142" name="l00142"></a><span class="lineno">  142</span><a class="code hl_function" href="class_render_target_view.html#ad9ac3fccde4a7428aa872359a73cd78b">RenderTargetView::render</a>(<a class="code hl_class" href="class_device_context.html">DeviceContext</a>&amp; deviceContext,</div>
+<div class="line"><a id="l00143" name="l00143"></a><span class="lineno">  143</span>                         <span class="keywordtype">unsigned</span> <span class="keywordtype">int</span> numViews) {</div>
+<div class="line"><a id="l00144" name="l00144"></a><span class="lineno">  144</span>  <span class="keywordflow">if</span> (!deviceContext.<a class="code hl_function" href="class_device_context.html#aefe6ce634e5daa3747dee6e2061b4914">getDeviceContext</a>()) {</div>
+<div class="line"><a id="l00145" name="l00145"></a><span class="lineno">  145</span>    <a class="code hl_define" href="_prerequisites_8h.html#ab5d83f25f2317ec67a651392ed1ac091">ERROR</a>(<span class="stringliteral">&quot;RenderTargetView&quot;</span>, <span class="stringliteral">&quot;render&quot;</span>, <span class="stringliteral">&quot;DeviceContext is nullptr.&quot;</span>);</div>
+<div class="line"><a id="l00146" name="l00146"></a><span class="lineno">  146</span>    <span class="keywordflow">return</span>;</div>
+<div class="line"><a id="l00147" name="l00147"></a><span class="lineno">  147</span>  }</div>
+<div class="line"><a id="l00148" name="l00148"></a><span class="lineno">  148</span>  <span class="keywordflow">if</span> (!m_RenderTargetView) {</div>
+<div class="line"><a id="l00149" name="l00149"></a><span class="lineno">  149</span>    <a class="code hl_define" href="_prerequisites_8h.html#ab5d83f25f2317ec67a651392ed1ac091">ERROR</a>(<span class="stringliteral">&quot;RenderTargetView&quot;</span>, <span class="stringliteral">&quot;render&quot;</span>, <span class="stringliteral">&quot;RenderTargetView is nullptr.&quot;</span>);</div>
+<div class="line"><a id="l00150" name="l00150"></a><span class="lineno">  150</span>    <span class="keywordflow">return</span>;</div>
+<div class="line"><a id="l00151" name="l00151"></a><span class="lineno">  151</span>  }</div>
+<div class="line"><a id="l00152" name="l00152"></a><span class="lineno">  152</span> </div>
+<div class="line"><a id="l00153" name="l00153"></a><span class="lineno">  153</span>  deviceContext.<a class="code hl_function" href="class_device_context.html#a9f73f4e05b95b75e88693bd85846af49">OMSetRenderTargets</a>(numViews, &amp;m_RenderTargetView, <span class="keyword">nullptr</span>);</div>
+<div class="line"><a id="l00154" name="l00154"></a><span class="lineno">  154</span>}</div>
+<div class="line"><a id="l00155" name="l00155"></a><span class="lineno">  155</span></div>
+<div class="line"><a id="l00159" name="l00159"></a><span class="lineno">  159</span><span class="keywordtype">void</span></div>
+<div class="foldopen" id="foldopen00160" data-start="{" data-end="}">
+<div class="line"><a id="l00160" name="l00160"></a><span class="lineno"><a class="line" href="class_render_target_view.html#a0fe752cbf45bf52913494fc734aa2c69">  160</a></span><a class="code hl_function" href="class_render_target_view.html#a0fe752cbf45bf52913494fc734aa2c69">RenderTargetView::destroy</a>() {</div>
+<div class="line"><a id="l00161" name="l00161"></a><span class="lineno">  161</span>  <a class="code hl_function" href="_prerequisites_8h.html#a50401114eeb128d3c3fd2861a17ef791">SafeRelease</a>(m_RenderTargetView);</div>
+<div class="line"><a id="l00162" name="l00162"></a><span class="lineno">  162</span>}</div>
 </div>
 <div class="ttc" id="a_depth_stencil_view_8h_html"><div class="ttname"><a href="_depth_stencil_view_8h.html">DepthStencilView.h</a></div><div class="ttdoc">Declaración de la clase DepthStencilView para gestionar vistas de profundidad y stencil en DirectX 11...</div></div>
 <div class="ttc" id="a_device_8h_html"><div class="ttname"><a href="_device_8h.html">Device.h</a></div></div>
@@ -263,20 +270,20 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('_render_target
 <div class="ttc" id="a_render_target_view_8h_html"><div class="ttname"><a href="_render_target_view_8h.html">RenderTargetView.h</a></div><div class="ttdoc">Declaración de la clase RenderTargetView para gestionar vistas de destino de renderizado en DirectX 1...</div></div>
 <div class="ttc" id="a_texture2_d_8h_html"><div class="ttname"><a href="_texture2_d_8h.html">Texture2D.h</a></div></div>
 <div class="ttc" id="aclass_depth_stencil_view_html"><div class="ttname"><a href="class_depth_stencil_view.html">DepthStencilView</a></div><div class="ttdoc">Encapsula un recurso ID3D11DepthStencilView para controlar las pruebas de profundidad y stencil en la...</div><div class="ttdef"><b>Definition</b> <a href="_depth_stencil_view_8h_source.html#l00017">DepthStencilView.h:18</a></div></div>
-<div class="ttc" id="aclass_depth_stencil_view_html_a534843a28d720867dcfff93bf5792ba6"><div class="ttname"><a href="class_depth_stencil_view.html#a534843a28d720867dcfff93bf5792ba6">DepthStencilView::getDepthStencilView</a></div><div class="ttdeci">ID3D11DepthStencilView * getDepthStencilView() const</div><div class="ttdoc">Obtiene el puntero nativo de Direct3D 11 a la vista de profundidad y stencil.</div><div class="ttdef"><b>Definition</b> <a href="_depth_stencil_view_8h_source.html#l00080">DepthStencilView.h:80</a></div></div>
+<div class="ttc" id="aclass_depth_stencil_view_html_a534843a28d720867dcfff93bf5792ba6"><div class="ttname"><a href="class_depth_stencil_view.html#a534843a28d720867dcfff93bf5792ba6">DepthStencilView::getDepthStencilView</a></div><div class="ttdeci">ID3D11DepthStencilView * getDepthStencilView() const</div><div class="ttdoc">Obtiene el puntero nativo de Direct3D 11 a la vista de profundidad y stencil.</div><div class="ttdef"><b>Definition</b> <a href="_depth_stencil_view_8h_source.html#l00084">DepthStencilView.h:84</a></div></div>
 <div class="ttc" id="aclass_device_context_html"><div class="ttname"><a href="class_device_context.html">DeviceContext</a></div><div class="ttdoc">Clase que encapsula el contexto del dispositivo (ID3D11DeviceContext) de Direct3D 11.</div><div class="ttdef"><b>Definition</b> <a href="_device_context_8h_source.html#l00011">DeviceContext.h:12</a></div></div>
 <div class="ttc" id="aclass_device_context_html_a9f73f4e05b95b75e88693bd85846af49"><div class="ttname"><a href="class_device_context.html#a9f73f4e05b95b75e88693bd85846af49">DeviceContext::OMSetRenderTargets</a></div><div class="ttdeci">void OMSetRenderTargets(unsigned int NumViews, ID3D11RenderTargetView *const *ppRenderTargetViews, ID3D11DepthStencilView *pDepthStencilView)</div><div class="ttdoc">Enlaza los Render Targets y el Depth/Stencil al Output Merger (OM).</div><div class="ttdef"><b>Definition</b> <a href="_device_context_8cpp_source.html#l00089">DeviceContext.cpp:89</a></div></div>
-<div class="ttc" id="aclass_device_context_html_ae958b30f70da60280025e9e364df2ef0"><div class="ttname"><a href="class_device_context.html#ae958b30f70da60280025e9e364df2ef0">DeviceContext::ClearRenderTargetView</a></div><div class="ttdeci">void ClearRenderTargetView(ID3D11RenderTargetView *pRenderTargetView, const float ColorRGBA[4])</div><div class="ttdoc">Limpia la vista del Render Target con un color específico.</div><div class="ttdef"><b>Definition</b> <a href="_device_context_8cpp_source.html#l00102">DeviceContext.cpp:102</a></div></div>
+<div class="ttc" id="aclass_device_context_html_ae958b30f70da60280025e9e364df2ef0"><div class="ttname"><a href="class_device_context.html#ae958b30f70da60280025e9e364df2ef0">DeviceContext::ClearRenderTargetView</a></div><div class="ttdeci">void ClearRenderTargetView(ID3D11RenderTargetView *pRenderTargetView, const float ColorRGBA[4])</div><div class="ttdoc">Limpia la vista del Render Target con un color específico.</div><div class="ttdef"><b>Definition</b> <a href="_device_context_8cpp_source.html#l00103">DeviceContext.cpp:103</a></div></div>
 <div class="ttc" id="aclass_device_context_html_aefe6ce634e5daa3747dee6e2061b4914"><div class="ttname"><a href="class_device_context.html#aefe6ce634e5daa3747dee6e2061b4914">DeviceContext::getDeviceContext</a></div><div class="ttdeci">ID3D11DeviceContext * getDeviceContext() const noexcept</div><div class="ttdoc">Obtiene el puntero directo al recurso nativo ID3D11DeviceContext.</div><div class="ttdef"><b>Definition</b> <a href="_device_context_8h_source.html#l00029">DeviceContext.h:29</a></div></div>
 <div class="ttc" id="aclass_device_html"><div class="ttname"><a href="class_device.html">Device</a></div><div class="ttdoc">Clase que encapsula el dispositivo de Direct3D 11 (ID3D11Device).</div><div class="ttdef"><b>Definition</b> <a href="_device_8h_source.html#l00011">Device.h:12</a></div></div>
 <div class="ttc" id="aclass_device_html_a5a8f488c1070f5a8b7274872b0526d22"><div class="ttname"><a href="class_device.html#a5a8f488c1070f5a8b7274872b0526d22">Device::getDevice</a></div><div class="ttdeci">ID3D11Device * getDevice() const noexcept</div><div class="ttdoc">Obtiene el puntero directo al recurso nativo ID3D11Device.</div><div class="ttdef"><b>Definition</b> <a href="_device_8h_source.html#l00044">Device.h:44</a></div></div>
 <div class="ttc" id="aclass_device_html_a83d4b0e9c34170ac366f1ba0d0d10cae"><div class="ttname"><a href="class_device.html#a83d4b0e9c34170ac366f1ba0d0d10cae">Device::CreateRenderTargetView</a></div><div class="ttdeci">HRESULT CreateRenderTargetView(ID3D11Resource *pResource, const D3D11_RENDER_TARGET_VIEW_DESC *pDesc, ID3D11RenderTargetView **ppRTView)</div><div class="ttdoc">Crea una vista de Render Target (RTV) para un recurso.</div><div class="ttdef"><b>Definition</b> <a href="_device_8cpp_source.html#l00050">Device.cpp:50</a></div></div>
-<div class="ttc" id="aclass_render_target_view_html_a0fe752cbf45bf52913494fc734aa2c69"><div class="ttname"><a href="class_render_target_view.html#a0fe752cbf45bf52913494fc734aa2c69">RenderTargetView::destroy</a></div><div class="ttdeci">void destroy()</div><div class="ttdoc">Libera el recurso ID3D11RenderTargetView en memoria de la GPU.</div><div class="ttdef"><b>Definition</b> <a href="#l00151">RenderTargetView.cpp:151</a></div></div>
-<div class="ttc" id="aclass_render_target_view_html_a66cfea699bdc7ac4b4c3560e036f3263"><div class="ttname"><a href="class_render_target_view.html#a66cfea699bdc7ac4b4c3560e036f3263">RenderTargetView::update</a></div><div class="ttdeci">void update()</div><div class="ttdoc">Actualiza el estado interno del RenderTargetView (reservado para uso futuro).</div><div class="ttdef"><b>Definition</b> <a href="#l00106">RenderTargetView.cpp:106</a></div></div>
-<div class="ttc" id="aclass_render_target_view_html_ad9ac3fccde4a7428aa872359a73cd78b"><div class="ttname"><a href="class_render_target_view.html#ad9ac3fccde4a7428aa872359a73cd78b">RenderTargetView::render</a></div><div class="ttdeci">void render(DeviceContext &amp;deviceContext, DepthStencilView &amp;depthStencilView, unsigned int numViews, const float ClearColor[4])</div><div class="ttdoc">Limpia el destino de renderizado con un color dado y lo enlaza junto con el DepthStencilView.</div><div class="ttdef"><b>Definition</b> <a href="#l00113">RenderTargetView.cpp:113</a></div></div>
+<div class="ttc" id="aclass_render_target_view_html_a0fe752cbf45bf52913494fc734aa2c69"><div class="ttname"><a href="class_render_target_view.html#a0fe752cbf45bf52913494fc734aa2c69">RenderTargetView::destroy</a></div><div class="ttdeci">void destroy()</div><div class="ttdoc">Libera el recurso ID3D11RenderTargetView en memoria de la GPU.</div><div class="ttdef"><b>Definition</b> <a href="#l00160">RenderTargetView.cpp:160</a></div></div>
+<div class="ttc" id="aclass_render_target_view_html_a66cfea699bdc7ac4b4c3560e036f3263"><div class="ttname"><a href="class_render_target_view.html#a66cfea699bdc7ac4b4c3560e036f3263">RenderTargetView::update</a></div><div class="ttdeci">void update()</div><div class="ttdoc">Actualiza el estado interno del RenderTargetView (reservado para uso futuro).</div><div class="ttdef"><b>Definition</b> <a href="#l00112">RenderTargetView.cpp:112</a></div></div>
+<div class="ttc" id="aclass_render_target_view_html_ad9ac3fccde4a7428aa872359a73cd78b"><div class="ttname"><a href="class_render_target_view.html#ad9ac3fccde4a7428aa872359a73cd78b">RenderTargetView::render</a></div><div class="ttdeci">void render(DeviceContext &amp;deviceContext, DepthStencilView &amp;depthStencilView, unsigned int numViews, const float ClearColor[4])</div><div class="ttdoc">Limpia el destino de renderizado con un color dado y lo enlaza junto con el DepthStencilView.</div><div class="ttdef"><b>Definition</b> <a href="#l00119">RenderTargetView.cpp:119</a></div></div>
 <div class="ttc" id="aclass_render_target_view_html_add5e737ffa7f128b92c699199fc10f29"><div class="ttname"><a href="class_render_target_view.html#add5e737ffa7f128b92c699199fc10f29">RenderTargetView::init</a></div><div class="ttdeci">HRESULT init(Device &amp;device, Texture2D &amp;backBuffer, DXGI_FORMAT Format)</div><div class="ttdoc">Inicializa la vista de renderizado a partir de una textura 2D (backbuffer).</div><div class="ttdef"><b>Definition</b> <a href="#l00016">RenderTargetView.cpp:16</a></div></div>
 <div class="ttc" id="aclass_texture2_d_html"><div class="ttname"><a href="class_texture2_d.html">Texture2D</a></div><div class="ttdoc">Clase que encapsula una textura 2D en Direct3D 11.</div><div class="ttdef"><b>Definition</b> <a href="_texture2_d_8h_source.html#l00015">Texture2D.h:16</a></div></div>
-<div class="ttc" id="aclass_texture2_d_html_afad1554c198bf211131bce9864508f44"><div class="ttname"><a href="class_texture2_d.html#afad1554c198bf211131bce9864508f44">Texture2D::getTexture</a></div><div class="ttdeci">ID3D11Texture2D * getTexture() const noexcept</div><div class="ttdoc">Obtiene el puntero nativo de la textura.</div><div class="ttdef"><b>Definition</b> <a href="_texture2_d_8h_source.html#l00156">Texture2D.h:156</a></div></div>
+<div class="ttc" id="aclass_texture2_d_html_afad1554c198bf211131bce9864508f44"><div class="ttname"><a href="class_texture2_d.html#afad1554c198bf211131bce9864508f44">Texture2D::getTexture</a></div><div class="ttdeci">ID3D11Texture2D * getTexture() const noexcept</div><div class="ttdoc">Obtiene el puntero nativo de la textura.</div><div class="ttdef"><b>Definition</b> <a href="_texture2_d_8h_source.html#l00160">Texture2D.h:160</a></div></div>
 </div><!-- fragment --></div><!-- contents -->
 </div><!-- doc-content -->
 </div><!-- container -->

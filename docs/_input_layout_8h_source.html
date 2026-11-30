@@ -130,38 +130,39 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('_input_layout_
 <div class="line"><a id="l00028" name="l00028"></a><span class="lineno"><a class="line" href="class_input_layout.html#aa1e7138ae46d3fc9407a33c6a4d4a010">   28</a></span>  <a class="code hl_function" href="class_input_layout.html#aa1e7138ae46d3fc9407a33c6a4d4a010">~InputLayout</a>() = <span class="keywordflow">default</span>;</div>
 <div class="line"><a id="l00029" name="l00029"></a><span class="lineno">   29</span></div>
 <div class="line"><a id="l00038" name="l00038"></a><span class="lineno">   38</span>  HRESULT</div>
-<div class="line"><a id="l00039" name="l00039"></a><span class="lineno">   39</span>  <a class="code hl_function" href="class_input_layout.html#a7621533fce77f2292a8e81ad1a8ae1b8">init</a>(<a class="code hl_class" href="class_device.html">Device</a>&amp; device, <span class="keyword">const</span> std::vector&lt;D3D11_INPUT_ELEMENT_DESC&gt;&amp; layout,</div>
-<div class="line"><a id="l00040" name="l00040"></a><span class="lineno">   40</span>      ID3DBlob* vertexShaderData);</div>
-<div class="line"><a id="l00041" name="l00041"></a><span class="lineno">   41</span></div>
-<div class="line"><a id="l00045" name="l00045"></a><span class="lineno">   45</span>  <span class="keywordtype">void</span></div>
-<div class="line"><a id="l00046" name="l00046"></a><span class="lineno">   46</span>  <a class="code hl_function" href="class_input_layout.html#ab88140b2eea4e96e9b5099f8ca15c29f">update</a>();</div>
-<div class="line"><a id="l00047" name="l00047"></a><span class="lineno">   47</span></div>
-<div class="line"><a id="l00053" name="l00053"></a><span class="lineno">   53</span>  <span class="keywordtype">void</span></div>
-<div class="line"><a id="l00054" name="l00054"></a><span class="lineno">   54</span>  <a class="code hl_function" href="class_input_layout.html#ae5bb86e9c73d6b92bdfc22029c378314">render</a>(<a class="code hl_class" href="class_device_context.html">DeviceContext</a>&amp; deviceContext);</div>
-<div class="line"><a id="l00055" name="l00055"></a><span class="lineno">   55</span></div>
-<div class="line"><a id="l00059" name="l00059"></a><span class="lineno">   59</span>  <span class="keywordtype">void</span></div>
-<div class="line"><a id="l00060" name="l00060"></a><span class="lineno">   60</span>  <a class="code hl_function" href="class_input_layout.html#a1f5cebfa79d4fb6675263fbefeb7e16a">destroy</a>();</div>
-<div class="line"><a id="l00061" name="l00061"></a><span class="lineno">   61</span></div>
-<div class="line"><a id="l00067" name="l00067"></a><span class="lineno">   67</span>  ID3D11InputLayout*</div>
-<div class="foldopen" id="foldopen00068" data-start="{" data-end="}">
-<div class="line"><a id="l00068" name="l00068"></a><span class="lineno"><a class="line" href="class_input_layout.html#a31d9546d970a22157f7a726cf8e91eb5">   68</a></span>  <a class="code hl_function" href="class_input_layout.html#a31d9546d970a22157f7a726cf8e91eb5">getInputLayout</a>()<span class="keyword"> const </span>{</div>
-<div class="line"><a id="l00069" name="l00069"></a><span class="lineno">   69</span>    <span class="keywordflow">return</span> m_InputLayout;</div>
-<div class="line"><a id="l00070" name="l00070"></a><span class="lineno">   70</span>  }</div>
+<div class="line"><a id="l00039" name="l00039"></a><span class="lineno">   39</span>  <a class="code hl_function" href="class_input_layout.html#a7621533fce77f2292a8e81ad1a8ae1b8">init</a>(<a class="code hl_class" href="class_device.html">Device</a>&amp; device,</div>
+<div class="line"><a id="l00040" name="l00040"></a><span class="lineno">   40</span>       <span class="keyword">const</span> std::vector&lt;D3D11_INPUT_ELEMENT_DESC&gt;&amp; layout,</div>
+<div class="line"><a id="l00041" name="l00041"></a><span class="lineno">   41</span>       ID3DBlob* vertexShaderData);</div>
+<div class="line"><a id="l00042" name="l00042"></a><span class="lineno">   42</span></div>
+<div class="line"><a id="l00046" name="l00046"></a><span class="lineno">   46</span>  <span class="keywordtype">void</span></div>
+<div class="line"><a id="l00047" name="l00047"></a><span class="lineno">   47</span>  <a class="code hl_function" href="class_input_layout.html#ab88140b2eea4e96e9b5099f8ca15c29f">update</a>();</div>
+<div class="line"><a id="l00048" name="l00048"></a><span class="lineno">   48</span></div>
+<div class="line"><a id="l00054" name="l00054"></a><span class="lineno">   54</span>  <span class="keywordtype">void</span></div>
+<div class="line"><a id="l00055" name="l00055"></a><span class="lineno">   55</span>  <a class="code hl_function" href="class_input_layout.html#ae5bb86e9c73d6b92bdfc22029c378314">render</a>(<a class="code hl_class" href="class_device_context.html">DeviceContext</a>&amp; deviceContext);</div>
+<div class="line"><a id="l00056" name="l00056"></a><span class="lineno">   56</span></div>
+<div class="line"><a id="l00060" name="l00060"></a><span class="lineno">   60</span>  <span class="keywordtype">void</span></div>
+<div class="line"><a id="l00061" name="l00061"></a><span class="lineno">   61</span>  <a class="code hl_function" href="class_input_layout.html#a1f5cebfa79d4fb6675263fbefeb7e16a">destroy</a>();</div>
+<div class="line"><a id="l00062" name="l00062"></a><span class="lineno">   62</span></div>
+<div class="line"><a id="l00068" name="l00068"></a><span class="lineno">   68</span>  ID3D11InputLayout*</div>
+<div class="foldopen" id="foldopen00069" data-start="{" data-end="}">
+<div class="line"><a id="l00069" name="l00069"></a><span class="lineno"><a class="line" href="class_input_layout.html#a31d9546d970a22157f7a726cf8e91eb5">   69</a></span>  <a class="code hl_function" href="class_input_layout.html#a31d9546d970a22157f7a726cf8e91eb5">getInputLayout</a>()<span class="keyword"> const </span>{</div>
+<div class="line"><a id="l00070" name="l00070"></a><span class="lineno">   70</span>    <span class="keywordflow">return</span> m_InputLayout;</div>
+<div class="line"><a id="l00071" name="l00071"></a><span class="lineno">   71</span>  }</div>
 </div>
-<div class="line"><a id="l00071" name="l00071"></a><span class="lineno">   71</span> </div>
-<div class="line"><a id="l00072" name="l00072"></a><span class="lineno">   72</span><span class="keyword">private</span>:</div>
-<div class="line"><a id="l00073" name="l00073"></a><span class="lineno">   73</span>  ID3D11InputLayout* m_InputLayout = <span class="keyword">nullptr</span>; </div>
-<div class="line"><a id="l00074" name="l00074"></a><span class="lineno">   74</span>};</div>
+<div class="line"><a id="l00072" name="l00072"></a><span class="lineno">   72</span> </div>
+<div class="line"><a id="l00073" name="l00073"></a><span class="lineno">   73</span><span class="keyword">private</span>:</div>
+<div class="line"><a id="l00074" name="l00074"></a><span class="lineno">   74</span>  ID3D11InputLayout* m_InputLayout = <span class="keyword">nullptr</span>; </div>
+<div class="line"><a id="l00075" name="l00075"></a><span class="lineno">   75</span>};</div>
 </div>
 <div class="ttc" id="a_prerequisites_8h_html"><div class="ttname"><a href="_prerequisites_8h.html">Prerequisites.h</a></div><div class="ttdoc">Archivo de cabecera principal con las dependencias y la API base del motor.</div></div>
 <div class="ttc" id="aclass_device_context_html"><div class="ttname"><a href="class_device_context.html">DeviceContext</a></div><div class="ttdoc">Clase que encapsula el contexto del dispositivo (ID3D11DeviceContext) de Direct3D 11.</div><div class="ttdef"><b>Definition</b> <a href="_device_context_8h_source.html#l00011">DeviceContext.h:12</a></div></div>
 <div class="ttc" id="aclass_device_html"><div class="ttname"><a href="class_device.html">Device</a></div><div class="ttdoc">Clase que encapsula el dispositivo de Direct3D 11 (ID3D11Device).</div><div class="ttdef"><b>Definition</b> <a href="_device_8h_source.html#l00011">Device.h:12</a></div></div>
-<div class="ttc" id="aclass_input_layout_html_a1f5cebfa79d4fb6675263fbefeb7e16a"><div class="ttname"><a href="class_input_layout.html#a1f5cebfa79d4fb6675263fbefeb7e16a">InputLayout::destroy</a></div><div class="ttdeci">void destroy()</div><div class="ttdoc">Libera el recurso ID3D11InputLayout en memoria de la GPU.</div><div class="ttdef"><b>Definition</b> <a href="_input_layout_8cpp_source.html#l00069">InputLayout.cpp:69</a></div></div>
-<div class="ttc" id="aclass_input_layout_html_a31d9546d970a22157f7a726cf8e91eb5"><div class="ttname"><a href="class_input_layout.html#a31d9546d970a22157f7a726cf8e91eb5">InputLayout::getInputLayout</a></div><div class="ttdeci">ID3D11InputLayout * getInputLayout() const</div><div class="ttdoc">Obtiene el puntero nativo de Direct3D 11 al diseño de entrada de vértices.</div><div class="ttdef"><b>Definition</b> <a href="#l00068">InputLayout.h:68</a></div></div>
+<div class="ttc" id="aclass_input_layout_html_a1f5cebfa79d4fb6675263fbefeb7e16a"><div class="ttname"><a href="class_input_layout.html#a1f5cebfa79d4fb6675263fbefeb7e16a">InputLayout::destroy</a></div><div class="ttdeci">void destroy()</div><div class="ttdoc">Libera el recurso ID3D11InputLayout en memoria de la GPU.</div><div class="ttdef"><b>Definition</b> <a href="_input_layout_8cpp_source.html#l00067">InputLayout.cpp:67</a></div></div>
+<div class="ttc" id="aclass_input_layout_html_a31d9546d970a22157f7a726cf8e91eb5"><div class="ttname"><a href="class_input_layout.html#a31d9546d970a22157f7a726cf8e91eb5">InputLayout::getInputLayout</a></div><div class="ttdeci">ID3D11InputLayout * getInputLayout() const</div><div class="ttdoc">Obtiene el puntero nativo de Direct3D 11 al diseño de entrada de vértices.</div><div class="ttdef"><b>Definition</b> <a href="#l00069">InputLayout.h:69</a></div></div>
 <div class="ttc" id="aclass_input_layout_html_a7621533fce77f2292a8e81ad1a8ae1b8"><div class="ttname"><a href="class_input_layout.html#a7621533fce77f2292a8e81ad1a8ae1b8">InputLayout::init</a></div><div class="ttdeci">HRESULT init(Device &amp;device, const std::vector&lt; D3D11_INPUT_ELEMENT_DESC &gt; &amp;layout, ID3DBlob *vertexShaderData)</div><div class="ttdoc">Inicializa el diseño de entrada de vértices validándolo contra el bytecode de un Vertex Shader.</div><div class="ttdef"><b>Definition</b> <a href="_input_layout_8cpp_source.html#l00014">InputLayout.cpp:14</a></div></div>
 <div class="ttc" id="aclass_input_layout_html_aa1e7138ae46d3fc9407a33c6a4d4a010"><div class="ttname"><a href="class_input_layout.html#aa1e7138ae46d3fc9407a33c6a4d4a010">InputLayout::~InputLayout</a></div><div class="ttdeci">~InputLayout()=default</div><div class="ttdoc">Destructor por defecto.</div></div>
-<div class="ttc" id="aclass_input_layout_html_ab88140b2eea4e96e9b5099f8ca15c29f"><div class="ttname"><a href="class_input_layout.html#ab88140b2eea4e96e9b5099f8ca15c29f">InputLayout::update</a></div><div class="ttdeci">void update()</div><div class="ttdoc">Actualiza el estado interno del InputLayout (reservado para uso futuro).</div><div class="ttdef"><b>Definition</b> <a href="_input_layout_8cpp_source.html#l00050">InputLayout.cpp:50</a></div></div>
-<div class="ttc" id="aclass_input_layout_html_ae5bb86e9c73d6b92bdfc22029c378314"><div class="ttname"><a href="class_input_layout.html#ae5bb86e9c73d6b92bdfc22029c378314">InputLayout::render</a></div><div class="ttdeci">void render(DeviceContext &amp;deviceContext)</div><div class="ttdoc">Enlaza este diseño de entrada en la etapa Input-Assembler (IA) de la pipeline.</div><div class="ttdef"><b>Definition</b> <a href="_input_layout_8cpp_source.html#l00057">InputLayout.cpp:57</a></div></div>
+<div class="ttc" id="aclass_input_layout_html_ab88140b2eea4e96e9b5099f8ca15c29f"><div class="ttname"><a href="class_input_layout.html#ab88140b2eea4e96e9b5099f8ca15c29f">InputLayout::update</a></div><div class="ttdeci">void update()</div><div class="ttdoc">Actualiza el estado interno del InputLayout (reservado para uso futuro).</div><div class="ttdef"><b>Definition</b> <a href="_input_layout_8cpp_source.html#l00048">InputLayout.cpp:48</a></div></div>
+<div class="ttc" id="aclass_input_layout_html_ae5bb86e9c73d6b92bdfc22029c378314"><div class="ttname"><a href="class_input_layout.html#ae5bb86e9c73d6b92bdfc22029c378314">InputLayout::render</a></div><div class="ttdeci">void render(DeviceContext &amp;deviceContext)</div><div class="ttdoc">Enlaza este diseño de entrada en la etapa Input-Assembler (IA) de la pipeline.</div><div class="ttdef"><b>Definition</b> <a href="_input_layout_8cpp_source.html#l00055">InputLayout.cpp:55</a></div></div>
 <div class="ttc" id="aclass_input_layout_html_af5294c6ab534b1e388897c146f6c9b44"><div class="ttname"><a href="class_input_layout.html#af5294c6ab534b1e388897c146f6c9b44">InputLayout::InputLayout</a></div><div class="ttdeci">InputLayout()=default</div><div class="ttdoc">Constructor por defecto.</div></div>
 </div><!-- fragment --></div><!-- contents -->
 </div><!-- doc-content -->
