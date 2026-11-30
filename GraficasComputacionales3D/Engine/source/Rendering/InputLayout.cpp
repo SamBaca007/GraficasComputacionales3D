@@ -12,8 +12,8 @@
   */
 HRESULT
 InputLayout::init(Device& device,
-  const std::vector<D3D11_INPUT_ELEMENT_DESC>& layout,
-  ID3DBlob* vertexShaderData) {
+                  const std::vector<D3D11_INPUT_ELEMENT_DESC>& layout,
+                  ID3DBlob* vertexShaderData) {
   if (!device.getDevice()) {
     ERROR("InputLayout", "init", "Device is nullptr.");
     return E_POINTER;
@@ -27,13 +27,11 @@ InputLayout::init(Device& device,
     return E_POINTER;
   }
 
-  HRESULT hr = device.CreateInputLayout(
-    layout.data(),
-    static_cast<UINT>(layout.size()),
-    vertexShaderData->GetBufferPointer(),
-    vertexShaderData->GetBufferSize(),
-    &m_InputLayout
-  );
+  HRESULT hr = device.CreateInputLayout(layout.data(),
+                                        static_cast<UINT>(layout.size()),
+                                        vertexShaderData->GetBufferPointer(),
+                                        vertexShaderData->GetBufferSize(),
+                                        &m_InputLayout);
 
   if (FAILED(hr)) {
     ERROR("InputLayout", "init", "Failed to create InputLayout.");

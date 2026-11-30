@@ -41,8 +41,11 @@ RasterizerState::init(Device& device) {
  * @brief Crea un ID3D11RasterizerState usando los parámetros de relleno, descarte y recorte especificados.
  */
 HRESULT
-RasterizerState::init(Device& device, D3D11_FILL_MODE fill, D3D11_CULL_MODE cull,
-  bool frontCCW, bool depthClip) {
+RasterizerState::init(Device& device,
+                      D3D11_FILL_MODE fill,
+                      D3D11_CULL_MODE cull,
+                      bool frontCCW,
+                      bool depthClip) {
   if (!device.getDevice()) {
     ERROR("RasterizerState", "init", "Device is nullptr.");
     return E_POINTER;

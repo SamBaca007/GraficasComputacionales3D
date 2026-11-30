@@ -12,8 +12,8 @@
   */
 HRESULT
 ShaderProgram::init(Device& device,
-  const std::string& fileName,
-  const std::vector<D3D11_INPUT_ELEMENT_DESC>& layout) {
+                    const std::string& fileName,
+                    const std::vector<D3D11_INPUT_ELEMENT_DESC>& layout) {
   if (!device.getDevice()) {
     ERROR("ShaderProgram", "init", "Device is nullptr.");
     return E_POINTER;
@@ -65,7 +65,8 @@ ShaderProgram::render(DeviceContext& deviceContext) {
  * @brief Enlaza de forma selectiva el Vertex Shader (con su InputLayout) o el Pixel Shader.
  */
 void
-ShaderProgram::render(DeviceContext& deviceContext, ShaderType type) {
+ShaderProgram::render(DeviceContext& deviceContext,
+                      ShaderType type) {
   if (type == ShaderType::VERTEX_SHADER) {
     if (!m_VertexShader) {
       ERROR("ShaderProgram", "render", "VertexShader is nullptr.");
@@ -100,7 +101,7 @@ ShaderProgram::destroy() {
  */
 HRESULT
 ShaderProgram::CreateInputLayout(Device& device,
-  const std::vector<D3D11_INPUT_ELEMENT_DESC>& layout) {
+                                 const std::vector<D3D11_INPUT_ELEMENT_DESC>& layout) {
   if (!m_VertexShaderData) {
     ERROR("ShaderProgram", "CreateInputLayout", "VertexShaderData is nullptr.");
     return E_POINTER;
@@ -116,7 +117,8 @@ ShaderProgram::CreateInputLayout(Device& device,
  * @brief Sobrecarga que delega la creación del shader utilizando la ruta almacenada en m_ShaderFileName.
  */
 HRESULT
-ShaderProgram::CreateShader(Device& device, ShaderType type) {
+ShaderProgram::CreateShader(Device& device,
+                            ShaderType type) {
   return CreateShader(device, type, m_ShaderFileName);
 }
 
@@ -124,7 +126,9 @@ ShaderProgram::CreateShader(Device& device, ShaderType type) {
  * @brief Compila el archivo HLSL y crea el objeto Vertex Shader o Pixel Shader correspondiente en la GPU.
  */
 HRESULT
-ShaderProgram::CreateShader(Device& device, ShaderType type, const std::string& fileName) {
+ShaderProgram::CreateShader(Device& device,
+                            ShaderType type,
+                            const std::string& fileName) {
   if (!device.getDevice()) {
     ERROR("ShaderProgram", "CreateShader", "Device is nullptr.");
     return E_POINTER;
@@ -176,9 +180,9 @@ ShaderProgram::CreateShader(Device& device, ShaderType type, const std::string& 
  */
 HRESULT
 ShaderProgram::CompileShaderFromFile(const char* szFileName,
-  LPCSTR szEntryPoint,
-  LPCSTR szShaderModel,
-  ID3DBlob** ppBlobOut) {
+                                     LPCSTR szEntryPoint,
+                                     LPCSTR szShaderModel,
+                                     ID3DBlob** ppBlobOut) {
   if (!szFileName || !szEntryPoint || !szShaderModel || !ppBlobOut) {
     return E_INVALIDARG;
   }

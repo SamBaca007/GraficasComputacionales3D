@@ -62,7 +62,10 @@ public:
    * @return HRESULT S_OK si la creación del SwapChain fue exitosa, o un código de error.
    */
   HRESULT
-  init(Device device, HWND windowHandle, unsigned int width, unsigned int height);
+  init(Device device,
+       HWND windowHandle,
+       unsigned int width,
+       unsigned int height);
 
   /**
    * @brief Libera de manera segura la memoria del recurso COM del SwapChain.

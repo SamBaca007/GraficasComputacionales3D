@@ -15,7 +15,8 @@ class DeviceContext;
  * @class ShaderProgram
  * @brief Encapsula un programa de shaders completo (Vertex Shader, Pixel Shader e InputLayout) en Direct3D 11.
  */
-class ShaderProgram {
+class
+ShaderProgram {
 public:
   /**
    * @brief Constructor por defecto.
@@ -36,8 +37,9 @@ public:
    * @return S_OK si la inicialización fue exitosa, o un código de error HRESULT en caso contrario.
    */
   HRESULT
-  init(Device& device, const std::string& fileName,
-    const std::vector<D3D11_INPUT_ELEMENT_DESC>& layout);
+  init(Device& device,
+       const std::string& fileName,
+       const std::vector<D3D11_INPUT_ELEMENT_DESC>& layout);
 
   /**
    * @brief Actualiza el estado interno del programa de shaders (reservado para uso futuro).
@@ -60,7 +62,8 @@ public:
    * @param type Tipo de shader a enlazar (VERTEX_SHADER o PIXEL_SHADER).
    */
   void
-  render(DeviceContext& deviceContext, ShaderType type);
+  render(DeviceContext& deviceContext,
+         ShaderType type);
 
   /**
    * @brief Libera todos los recursos de shaders, blobs de compilación y el InputLayout.
@@ -77,7 +80,7 @@ public:
    */
   HRESULT
   CreateInputLayout(Device& device,
-    const std::vector<D3D11_INPUT_ELEMENT_DESC>& layout);
+                    const std::vector<D3D11_INPUT_ELEMENT_DESC>& layout);
 
   /**
    * @brief Compila y crea un shader utilizando el archivo almacenado en m_ShaderFileName.
@@ -87,7 +90,8 @@ public:
    * @return S_OK si la creación fue exitosa, o un código de error HRESULT en caso contrario.
    */
   HRESULT
-  CreateShader(Device& device, ShaderType type);
+  CreateShader(Device& device,
+               ShaderType type);
 
   /**
    * @brief Compila y crea un shader desde un archivo HLSL específico.
@@ -98,7 +102,9 @@ public:
    * @return S_OK si la creación fue exitosa, o un código de error HRESULT en caso contrario.
    */
   HRESULT
-  CreateShader(Device& device, ShaderType type, const std::string& fileName);
+  CreateShader(Device& device,
+               ShaderType type,
+               const std::string& fileName);
 
   /**
    * @brief Compila un archivo HLSL en bytecode de Direct3D utilizando D3DCompileFromFile.
@@ -110,8 +116,10 @@ public:
    * @return S_OK si la compilación fue exitosa, o un código de error HRESULT en caso contrario.
    */
   HRESULT
-  CompileShaderFromFile(const char* szFileName, LPCSTR szEntryPoint, LPCSTR szShaderModel,
-    ID3DBlob** ppBlobOut);
+  CompileShaderFromFile(const char* szFileName,
+                        LPCSTR szEntryPoint,
+                        LPCSTR szShaderModel,
+                        ID3DBlob** ppBlobOut);
 
 public:
   ID3D11VertexShader* m_VertexShader = nullptr; /**< Puntero nativo al Vertex Shader de Direct3D 11. */

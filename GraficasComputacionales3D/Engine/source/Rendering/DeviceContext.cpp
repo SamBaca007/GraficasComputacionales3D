@@ -89,7 +89,8 @@ void
 DeviceContext::OMSetRenderTargets(unsigned int NumViews,
                                   ID3D11RenderTargetView* const* ppRenderTargetViews,
                                   ID3D11DepthStencilView* pDepthStencilView) {
-                                  requireContext().OMSetRenderTargets(NumViews, ppRenderTargetViews, pDepthStencilView);
+                                  requireContext().OMSetRenderTargets(NumViews,
+                                  ppRenderTargetViews, pDepthStencilView);
 }
 
 /**

@@ -36,7 +36,9 @@ public:
    * @return S_OK si la creación fue exitosa, o un código de error HRESULT en caso contrario.
    */
   HRESULT
-  init(Device& device, Texture2D& depthStencil, DXGI_FORMAT format);
+  init(Device& device,
+       Texture2D& depthStencil,
+       DXGI_FORMAT format);
 
   /**
    * @brief Inicializa la vista de profundidad y stencil especificando la dimensión de la vista.
@@ -48,8 +50,10 @@ public:
    * @return S_OK si la creación fue exitosa, o un código de error HRESULT en caso contrario.
    */
   HRESULT
-  init(Device& device, Texture2D& depthStencil, DXGI_FORMAT format,
-      D3D11_DSV_DIMENSION ViewDimension);
+  init(Device& device,
+       Texture2D& depthStencil,
+       DXGI_FORMAT format,
+       D3D11_DSV_DIMENSION ViewDimension);
 
   /**
    * @brief Actualiza el estado interno del DepthStencilView (reservado para uso futuro).

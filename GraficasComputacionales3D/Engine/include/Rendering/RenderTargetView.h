@@ -37,8 +37,9 @@ public:
    * @return S_OK si la creación fue exitosa, o un código de error HRESULT en caso contrario.
    */
   HRESULT
-  init(Device& device, Texture2D& backBuffer,
-      DXGI_FORMAT Format);
+  init(Device& device,
+       Texture2D& backBuffer,
+       DXGI_FORMAT Format);
 
   /**
    * @brief Inicializa la vista de renderizado especificando la dimensión de la vista.
@@ -50,8 +51,10 @@ public:
    * @return S_OK si la creación fue exitosa, o un código de error HRESULT en caso contrario.
    */
   HRESULT
-  init(Device& device, Texture2D& inTex, D3D11_RTV_DIMENSION ViewDimension,
-      DXGI_FORMAT Format);
+  init(Device& device,
+       Texture2D& inTex,
+       D3D11_RTV_DIMENSION ViewDimension,
+       DXGI_FORMAT Format);
 
   /**
    * @brief Inicializa la vista de renderizado a partir de un puntero nativo ID3D11Texture2D.
@@ -62,7 +65,9 @@ public:
    * @return S_OK si la creación fue exitosa, o un código de error HRESULT en caso contrario.
    */
   HRESULT
-  init(Device& device, ID3D11Texture2D* backBuffer, DXGI_FORMAT Format);
+  init(Device& device,
+       ID3D11Texture2D* backBuffer,
+       DXGI_FORMAT Format);
 
   /**
    * @brief Actualiza el estado interno del RenderTargetView (reservado para uso futuro).
@@ -79,8 +84,10 @@ public:
    * @param ClearColor Arreglo RGBA de 4 flotantes con el color de limpieza.
    */
   void
-  render(DeviceContext& deviceContext, DepthStencilView& depthStencilView,
-      unsigned int numViews, const float ClearColor[4]);
+  render(DeviceContext& deviceContext,
+         DepthStencilView& depthStencilView,
+         unsigned int numViews,
+         const float ClearColor[4]);
 
   /**
    * @brief Enlaza la vista de renderizado a la etapa Output-Merger sin un DepthStencilView.
@@ -89,7 +96,8 @@ public:
    * @param numViews Número de vistas de renderizado a enlazar.
    */
   void
-  render(DeviceContext& deviceContext, unsigned int numViews);
+  render(DeviceContext& deviceContext, 
+         int numViews);
 
   /**
    * @brief Libera el recurso ID3D11RenderTargetView en memoria de la GPU.

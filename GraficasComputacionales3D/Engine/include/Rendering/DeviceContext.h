@@ -94,7 +94,7 @@ public:
    */
   void
   ClearRenderTargetView(ID3D11RenderTargetView* pRenderTargetView,
-    const float ColorRGBA[4]);
+                        const float ColorRGBA[4]);
 
   /**
    * @brief Limpia el buffer de profundidad (Depth) y/o el de plantilla (Stencil).
@@ -106,9 +106,9 @@ public:
    */
   void
   ClearDepthStencilView(ID3D11DepthStencilView* pDepthStencilView,
-    unsigned int ClearFlags,
-    float Depth,
-    unsigned int Stencil);
+                        unsigned int ClearFlags,
+                        float Depth,
+                        unsigned int Stencil);
 
   /**
    * @brief Actualiza dinámicamente un recurso de la GPU usando datos de la CPU.
@@ -122,11 +122,11 @@ public:
    */
   void
   UpdateSubresource(ID3D11Resource* pDstResource,
-    unsigned int DstSubresource,
-    const D3D11_BOX* pDstBox,
-    const void* pSrcData,
-    unsigned int SrcRowPitch,
-    unsigned int SrcDepthPitch);
+                    unsigned int DstSubresource,
+                    const D3D11_BOX* pDstBox,
+                    const void* pSrcData,
+                    unsigned int SrcRowPitch,
+                    unsigned int SrcDepthPitch);
 
   /**
    * @brief Enlaza buffers de vértices a la etapa del Input Assembler (IA).
@@ -139,10 +139,10 @@ public:
    */
   void
   IASetVertexBuffers(unsigned int StartSlot,
-    unsigned int NumBuffers,
-    ID3D11Buffer* const* ppVertexBuffers,
-    const unsigned int* pStrides,
-    const unsigned int* pOffsets);
+                     unsigned int NumBuffers,
+                     ID3D11Buffer* const* ppVertexBuffers,
+                     const unsigned int* pStrides,
+                     const unsigned int* pOffsets);
 
   /**
    * @brief Enlaza un buffer de índices a la etapa del Input Assembler (IA).
@@ -153,8 +153,8 @@ public:
    */
   void
   IASetIndexBuffer(ID3D11Buffer* pIndexBuffer,
-    DXGI_FORMAT Format,
-    unsigned int Offset);
+                   DXGI_FORMAT Format,
+                   unsigned int Offset);
 
   /**
    * @brief Define la estructura de datos de entrada (Input Layout) para el Input Assembler.
@@ -189,8 +189,8 @@ public:
    */
   void
   VSSetShader(ID3D11VertexShader* pVertexShader,
-    ID3D11ClassInstance* const* ppClassInstances,
-    unsigned int NumClassInstances);
+              ID3D11ClassInstance* const* ppClassInstances,
+              unsigned int NumClassInstances);
 
   /**
    * @brief Enlaza Constant Buffers a la etapa del Vertex Shader (VS).
@@ -201,8 +201,8 @@ public:
    */
   void
   VSSetConstantBuffers(unsigned int StartSlot,
-    unsigned int NumBuffers,
-    ID3D11Buffer* const* ppConstantBuffers);
+                       unsigned int NumBuffers,
+                       ID3D11Buffer* const* ppConstantBuffers);
 
   /**
    * @brief Enlaza un programa Pixel Shader a la etapa homónima del pipeline.
@@ -213,8 +213,8 @@ public:
    */
   void
   PSSetShader(ID3D11PixelShader* pPixelShader,
-    ID3D11ClassInstance* const* ppClassInstances,
-    unsigned int NumClassInstances);
+              ID3D11ClassInstance* const* ppClassInstances,
+              unsigned int NumClassInstances);
 
   /**
    * @brief Ejecuta el comando de dibujo utilizando índices (Draw Call).
@@ -225,8 +225,8 @@ public:
    */
   void
   DrawIndexed(unsigned int IndexCount,
-    unsigned int StartIndexLocation,
-    int BaseVertexLocation);
+              unsigned int StartIndexLocation,
+              int BaseVertexLocation);
 
 private:
   ID3D11DeviceContext* m_DeviceContext = nullptr; ///< Puntero nativo al DeviceContext de Direct3D.

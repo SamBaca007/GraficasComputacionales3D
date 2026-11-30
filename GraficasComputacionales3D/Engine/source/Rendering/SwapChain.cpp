@@ -31,7 +31,10 @@ SwapChain::destroy() {
  * @return HRESULT S_OK si la creación es exitosa, o un código de error detallado en caso contrario.
  */
 HRESULT
-SwapChain::init(Device device, HWND windowHandle, unsigned int width, unsigned int height) {
+SwapChain::init(Device device,
+                HWND windowHandle,
+                unsigned int width,
+                unsigned int height) {
                 ID3D11Device* pDevice = device.getDevice();
   if (!pDevice) {
     ERROR("SwapChain", "init", "Provided Device is null.");

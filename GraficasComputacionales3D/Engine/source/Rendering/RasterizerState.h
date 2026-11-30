@@ -46,8 +46,11 @@ public:
    * @return S_OK si la creación fue exitosa, o un código de error HRESULT en caso contrario.
    */
   HRESULT
-  init(Device& device, D3D11_FILL_MODE fill, D3D11_CULL_MODE cull, bool frontCCW,
-      bool depthClip);
+  init(Device& device,
+       D3D11_FILL_MODE fill,
+       D3D11_CULL_MODE cull,
+       bool frontCCW,
+       bool depthClip);
 
   /**
    * @brief Actualiza el estado interno del RasterizerState (reservado para uso futuro).

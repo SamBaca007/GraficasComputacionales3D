@@ -78,7 +78,9 @@ public:
    * @return HRESULT S_OK en caso de éxito.
    */
   HRESULT
-  init(Device& device, Texture2D& textureRef, DXGI_FORMAT format);
+  init(Device& device,
+       Texture2D& textureRef,
+       DXGI_FORMAT format);
 
   /**
    * @brief Carga y crea un recurso de textura directamente desde la ruta de una imagen.
@@ -107,7 +109,9 @@ public:
    * @param NumViews Cantidad de vistas a enlazar (generalmente 1).
    */
   void
-  render(DeviceContext& deviceContext, unsigned int StartSlot, unsigned int NumViews);
+  render(DeviceContext& deviceContext,
+         unsigned int StartSlot,
+         unsigned int NumViews);
 
   /**
    * @brief Libera los recursos nativos COM asociados a esta textura.

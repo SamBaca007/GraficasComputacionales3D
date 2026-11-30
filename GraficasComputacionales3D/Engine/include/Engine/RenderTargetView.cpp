@@ -13,7 +13,9 @@
   * @brief Crea un ID3D11RenderTargetView usando un objeto Texture2D y formato explícito.
   */
 HRESULT
-RenderTargetView::init(Device& device, Texture2D& backBuffer, DXGI_FORMAT Format) {
+RenderTargetView::init(Device& device,
+                       Texture2D& backBuffer,
+                       DXGI_FORMAT Format) {
   if (!device.getDevice()) {
     ERROR("RenderTargetView", "init", "Device is nullptr.");
     return E_POINTER;
@@ -49,8 +51,10 @@ RenderTargetView::init(Device& device, Texture2D& backBuffer, DXGI_FORMAT Format
  * @brief Crea un ID3D11RenderTargetView con una dimensión de vista personalizada.
  */
 HRESULT
-RenderTargetView::init(Device& device, Texture2D& inTex, D3D11_RTV_DIMENSION ViewDimension,
-  DXGI_FORMAT Format) {
+RenderTargetView::init(Device& device,
+                       Texture2D& inTex,
+                       D3D11_RTV_DIMENSION ViewDimension,
+                       DXGI_FORMAT Format) {
   if (!device.getDevice()) {
     ERROR("RenderTargetView", "init", "Device is nullptr.");
     return E_POINTER;
@@ -87,7 +91,9 @@ RenderTargetView::init(Device& device, Texture2D& inTex, D3D11_RTV_DIMENSION Vie
  * @brief Crea un ID3D11RenderTargetView directamente desde un puntero nativo ID3D11Texture2D.
  */
 HRESULT
-RenderTargetView::init(Device& device, ID3D11Texture2D* backBuffer, DXGI_FORMAT Format) {
+RenderTargetView::init(Device& device,
+                       ID3D11Texture2D* backBuffer,
+                       DXGI_FORMAT Format) {
   if (!device.getDevice()) return E_POINTER;
   if (!backBuffer) return E_POINTER;
 
@@ -110,8 +116,10 @@ RenderTargetView::update() {
  * @brief Limpia el Render Target con el color especificado y lo asigna junto con el DepthStencilView.
  */
 void
-RenderTargetView::render(DeviceContext& deviceContext, DepthStencilView& depthStencilView,
-  unsigned int numViews, const float ClearColor[4]) {
+RenderTargetView::render(DeviceContext& deviceContext,
+                         DepthStencilView& depthStencilView,
+                         unsigned int numViews,
+                         const float ClearColor[4]) {
   if (!deviceContext.getDeviceContext()) {
     ERROR("RenderTargetView", "render", "DeviceContext is nullptr.");
     return;
@@ -131,7 +139,8 @@ RenderTargetView::render(DeviceContext& deviceContext, DepthStencilView& depthSt
  * @brief Asigna el Render Target en la etapa Output-Merger sin búfer de profundidad.
  */
 void
-RenderTargetView::render(DeviceContext& deviceContext, unsigned int numViews) {
+RenderTargetView::render(DeviceContext& deviceContext,
+                         unsigned int numViews) {
   if (!deviceContext.getDeviceContext()) {
     ERROR("RenderTargetView", "render", "DeviceContext is nullptr.");
     return;

@@ -22,8 +22,8 @@
  */
 HRESULT
 Texture2D::init(Device& device,
-  const std::string& TextureName,
-  ExtensionType extensionType) {
+                const std::string& TextureName,
+                ExtensionType extensionType) {
   if (!device.getDevice()) {
     ERROR("Texture", "init", "Device is null");
     return E_POINTER;
@@ -75,12 +75,12 @@ Texture2D::init(Device& device,
  */
 HRESULT
 Texture2D::init(Device& device,
-  unsigned int width,
-  unsigned int height,
-  DXGI_FORMAT Format,
-  unsigned int BindFlags,
-  unsigned int SampleCount,
-  unsigned int QualityLevels) {
+                unsigned int width,
+                unsigned int height,
+                DXGI_FORMAT Format,
+                unsigned int BindFlags,
+                unsigned int SampleCount,
+                unsigned int QualityLevels) {
   if (!device.getDevice()) {
     ERROR("Texture", "init", "Device is null");
     return E_POINTER;
@@ -124,8 +124,8 @@ Texture2D::init(Device& device,
  */
 void
 Texture2D::render(DeviceContext& deviceContext,
-  unsigned int StartSlot,
-  unsigned int NumViews) {
+                  unsigned int StartSlot,
+                  unsigned int NumViews) {
   if (!deviceContext.getDeviceContext()) {
     ERROR("Texture", "render", "Device Context is mull.");
     return;
@@ -170,8 +170,8 @@ Texture2D::~Texture2D() noexcept {
  */
 HRESULT
 Texture2D::InitTextureFromImage(Device& device,
-  const std::string& fullPath,
-  Texture2D& texture) {
+                                const std::string& fullPath,
+                                Texture2D& texture) {
   // IMPORTANTE: Tu profesor dejó comentadas las líneas de "stb_image.h" al inicio.
   // Es muy probable que él tenga el código real para cargar la imagen que va aquí adentro.
   // Por el momento, retornaremos E_NOTIMPL (Error: No implementado) para que 

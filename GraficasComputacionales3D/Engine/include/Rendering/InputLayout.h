@@ -36,8 +36,9 @@ public:
    * @return S_OK si la creación fue exitosa, o un código de error HRESULT en caso contrario.
    */
   HRESULT
-  init(Device& device, const std::vector<D3D11_INPUT_ELEMENT_DESC>& layout,
-      ID3DBlob* vertexShaderData);
+  init(Device& device,
+       const std::vector<D3D11_INPUT_ELEMENT_DESC>& layout,
+       ID3DBlob* vertexShaderData);
 
   /**
    * @brief Actualiza el estado interno del InputLayout (reservado para uso futuro).

@@ -20,7 +20,9 @@
   * @return HRESULT S_OK si se creó correctamente, o un código de error si fallaron las validaciones.
   */
 HRESULT
-Buffer::init(Device& device, const MeshComponent& mesh, unsigned int bindFlag) {
+Buffer::init(Device& device,
+             const MeshComponent& mesh,
+             unsigned int bindFlag) {
   if (!device.getDevice()) {
     ERROR("ShaderProgram", "init", "Device is null.");
     return E_POINTER;
@@ -73,7 +75,8 @@ Buffer::init(Device& device, const MeshComponent& mesh, unsigned int bindFlag) {
  * @return HRESULT S_OK en caso de éxito, o un código de error de D3D11.
  */
 HRESULT
-Buffer::init(Device& device, unsigned int ByteWidth) {
+Buffer::init(Device& device,
+             unsigned int ByteWidth) {
   if (!device.getDevice()) {
     ERROR("ShaderProgram", "init", "Device is null.");
     return E_POINTER;

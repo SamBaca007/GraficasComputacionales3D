@@ -12,7 +12,9 @@
   * @brief Crea un ID3D11DepthStencilView configurado por defecto como textura 2D (MipSlice 0).
   */
 HRESULT
-DepthStencilView::init(Device& device, Texture2D& depthStencil, DXGI_FORMAT format) {
+DepthStencilView::init(Device& device,
+                       Texture2D& depthStencil,
+                       DXGI_FORMAT format) {
   if (!device.getDevice()) {
     ERROR("DepthStencilView", "init", "Device is null.");
     return E_POINTER;
@@ -44,8 +46,10 @@ DepthStencilView::init(Device& device, Texture2D& depthStencil, DXGI_FORMAT form
  * @brief Crea un ID3D11DepthStencilView utilizando la dimensión de vista especificada.
  */
 HRESULT
-DepthStencilView::init(Device& device, Texture2D& depthStencil, DXGI_FORMAT format,
-  D3D11_DSV_DIMENSION ViewDimension) {
+DepthStencilView::init(Device& device,
+                       Texture2D& depthStencil,
+                       DXGI_FORMAT format,
+                       D3D11_DSV_DIMENSION ViewDimension) {
   if (!device.getDevice()) {
     ERROR("DepthStencilView", "init", "Device is null.");
     return E_POINTER;

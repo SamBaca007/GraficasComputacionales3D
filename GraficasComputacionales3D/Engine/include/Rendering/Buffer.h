@@ -36,7 +36,9 @@ public:
    * @return HRESULT Código de resultado de la operación (S_OK si fue exitoso).
    */
   HRESULT
-  init(Device& device, const MeshComponent& mesh, unsigned int bindFlag);
+  init(Device& device,
+       const MeshComponent& mesh,
+       unsigned int bindFlag);
 
   /**
    * @brief Inicializa un buffer vacío especificando únicamente su tamaño.
@@ -48,7 +50,8 @@ public:
    * @return HRESULT Código de resultado de la operación (S_OK si fue exitoso).
    */
   HRESULT
-  init(Device& device, unsigned int ByteWidth);
+  init(Device& device,
+       unsigned int ByteWidth);
 
   /**
    * @brief Actualiza los datos del buffer enviando nueva información a la VRAM.
