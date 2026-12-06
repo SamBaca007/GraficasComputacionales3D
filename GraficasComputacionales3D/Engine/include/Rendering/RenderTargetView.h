@@ -97,7 +97,7 @@ public:
    */
   void
   render(DeviceContext& deviceContext, 
-         int numViews);
+         unsigned int numViews);
 
   /**
    * @brief Libera el recurso ID3D11RenderTargetView en memoria de la GPU.
