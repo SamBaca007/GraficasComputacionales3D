@@ -8,6 +8,6 @@ var class_render_target_view =
     [ "init", "class_render_target_view.html#add5e737ffa7f128b92c699199fc10f29", null ],
     [ "init", "class_render_target_view.html#a87692572b5746654e02103f252ccac52", null ],
     [ "render", "class_render_target_view.html#ad9ac3fccde4a7428aa872359a73cd78b", null ],
-    [ "render", "class_render_target_view.html#a9315dfd6ebb326b9e9e50a8345669f86", null ],
+    [ "render", "class_render_target_view.html#a5e053b963c38f91d83e8db70bd1dab55", null ],
     [ "update", "class_render_target_view.html#a66cfea699bdc7ac4b4c3560e036f3263", null ]
 ];
